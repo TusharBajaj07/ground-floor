@@ -21,16 +21,22 @@ def site(out: Path, store: Store, cards: list[Card], settings: Settings, now: da
     env.filters["longday"] = lambda d: f"{d:%A} {d.day} {d:%B}"
     env.filters["shortday"] = lambda d: f"{d.day} {d:%b}"
     env.filters["money"] = lambda a: re.sub(r"\s*(?:million|mn|m)\b", "M", a, flags=re.IGNORECASE) if a else "Undisclosed"
-    env.globals |= {"repo_url": repo_url, "now": now, "today": now.date(), "soon": [s.name for s in settings.sectors if not s.live]}
+    env.globals |= {"repo_url": repo_url, "now": now, "today": now.date()}
     out.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "site/static", out / "static", dirs_exist_ok=True)
 
     runs = store.runs()
     health = runs[-1]["sources"] if runs else []
     agent = store.read("agent_status.json", None)
-    live = {t for s in settings.sectors if s.live for t in s.topics}
-    shown = [c for c in cards if c.section is Section.PAPERS or live & set(c.topics)]
-    sections = {s.value: [c for c in shown if c.section is s] for s in Section}
+    shown: list[Card] = []
+    news = []  # one block per live domain; a company sits in the first that fits
+    for s in (s for s in settings.sectors if s.live):
+        # Every paper we read is a robotics paper, so papers sit with robotics.
+        fits = [
+            c for c in cards if c not in shown and (set(s.topics) & set(c.topics) or c.section is Section.PAPERS and s.slug == "robotics")
+        ]
+        shown += fits
+        news.append((s, {k.value: [c for c in fits if c.section is k] for k in Section}))
 
     def write(name, template, **kw):
         return (out / name).write_text(env.get_template(template).render(**kw))
@@ -38,13 +44,10 @@ def site(out: Path, store: Store, cards: list[Card], settings: Settings, now: da
     write(
         "index.html",
         "index.html",
-        launched=sections["launched"],
-        about=sections["about_to_launch"],
-        papers=sections["papers"],
-        money=sections["money"],
+        sectors=settings.sectors,
+        news=news,
         n_new=sum(c.new_today for c in shown),
         first_edition=len({r["started"][:10] for r in runs}) <= 1,
-        any_india=any(c.india for c in sections["launched"]),
         failed=[LABELS[h["source"]] for h in health if not h["ok"]],
         agent=agent,
     )

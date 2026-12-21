@@ -25,6 +25,10 @@ class Sector(BaseModel):
     topics: list[str]
     live: bool = False
 
+    @property
+    def slug(self) -> str:
+        return self.name.lower().replace(" ", "-")
+
 
 class Settings(BaseModel):
     model_config = ConfigDict(extra="forbid")

@@ -1,6 +1,6 @@
 # Day Zero
 
-New robotics companies on the day they launch, and some that haven't yet. Chips, space, defence and energy are coming next.
+Daily news on new startups in robotics, AI and deep tech: who launched, who raised and who is still in stealth. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
 
 **Live page: https://tusharbajaj07.github.io/day-zero/**
 

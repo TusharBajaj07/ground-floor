@@ -10,7 +10,7 @@ import pytest
 from dayzero import collect, publish
 from dayzero import http as http_mod
 from dayzero.http import Http
-from dayzero.models import Card, Section
+from dayzero.models import Card, Evidence, Section
 from dayzero.scorecard import same
 from dayzero.store import Store
 
@@ -153,3 +153,15 @@ def test_only_live_sections_show_companies(store, settings, tmp_path):
     page = (tmp_path / "p/index.html").read_text()
     assert "Armco" in page and "Dieco" not in page and page.count("Coming soon") == 4
     assert "Dieco" in (tmp_path / "p/cards.json").read_text()  # still collected
+
+
+def test_papers_sit_inside_robotics(store, settings, tmp_path):
+    from dayzero import render
+
+    paper = Card(id="p", section=Section.PAPERS, company="Grasping paper", headline="x", day=DAY1.date(), clue="Paper", topics=[])
+    paper.evidence = [Evidence(source="arxiv", url="https://arxiv.org/abs/1", label="arXiv")]
+    render.site(tmp_path / "p", store, [paper], settings, DAY1, REPO)
+    page = (tmp_path / "p/index.html").read_text()
+    robotics = page[page.index('<section class="news" id="robotics"') : page.index("</section>")]
+    assert "Grasping paper" in robotics
+    assert [s.name for s in settings.sectors] == ["Robotics", "Enterprise AI", "Semiconductors", "Defence", "Space"]

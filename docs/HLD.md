@@ -163,8 +163,7 @@ View counts are shown but never scored, because low-view launches are the ones o
 
 ## 8. What the reader sees
 
-- **Sections:** Robotics (just launched, just raised, not out yet) and Papers are live. Chips, Space, Defence and Energy say "Coming soon": their companies are collected and appear in the digests, but are not shown on the front page. `sectors` in the settings turns a section on.
-- **Belt:** the last 30 days of launches as boxes on a conveyor. A robot arm picks up the one being read. It is a way to browse; the list below holds the same items for keyboards, screen readers and visits without scripts.
+- **Domains:** the first screen names five domains. Robotics is live, with tabs for launches, rounds, teams not out yet and papers. Enterprise AI, Semiconductors, Defence and Space say "Coming soon". Chip, defence and space companies are already collected and appear in the digests. `sectors` in the settings turns a domain on.
 - **Filters:** India, and launches with a post to watch.
 - **Card:** name, what it does, video or post, people, clue, reason, sources, dates.
 - **Videos:** a still image that loads the X post only when clicked. This keeps the page fast and avoids loading X's scripts for every visitor.
