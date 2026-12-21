@@ -1,4 +1,4 @@
-# Early Word
+# Ground Floor
 
 New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
 
@@ -6,7 +6,7 @@ New startups in enterprise AI and deep tech: who launched and who raised, update
 
 ## Why
 
-By the time a new company reaches the funding news, everyone has seen it. The first public trace is usually smaller: a founder's launch video, a dataset uploaded from a new account, a fundraising filing. Early Word reads those places every morning and puts them on one page.
+By the time a new company reaches the funding news, everyone has seen it. The first public trace is usually smaller: a founder's launch video, a dataset uploaded from a new account, a fundraising filing. Ground Floor reads those places every morning and puts them on one page.
 
 It is not a ranking. The newest day comes first, and view counts never affect the order, because the launches worth finding are the ones few people saw.
 
