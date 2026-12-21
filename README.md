@@ -2,7 +2,7 @@
 
 New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
 
-**Live page: https://tusharbajaj07.github.io/ground-floor/**
+**Live page: https://groundfloor-daily.netlify.app/**
 
 ## Why
 
@@ -36,7 +36,7 @@ The full design is in [docs/HLD.md](docs/HLD.md).
 
 ## Does it work?
 
-There is a [scorecard](https://tusharbajaj07.github.io/ground-floor/method.html) of 11 launches we heard about elsewhere. On 22 December 2026, 5 of them could be found in our sources without searching by name. The misses are listed too. This measures coverage, not speed; the page also tracks days from launch to first sight for everything found since it went live.
+There is a [scorecard](https://groundfloor-daily.netlify.app/method.html) of 11 launches we heard about elsewhere. On 22 December 2026, 5 of them could be found in our sources without searching by name. The misses are listed too. This measures coverage, not speed; the page also tracks days from launch to first sight for everything found since it went live.
 
 ## Run it yourself
 
