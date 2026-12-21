@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% import "item.html" as x %}
+{% block title %}Day Zero, {{ d.day | longday }}{% endblock %}
+{% block body %}
+<header class="mast small"><div class="wrap"><h1><a href="index.html">Day Zero</a></h1>
+<p>{{ 'The week to' if d.kind == 'weekly' else 'Daily note for' }} {{ d.day | longday }} {{ d.day.year }}. Kept exactly as published.</p>
+{% if d.note %}<p><strong>What this week means, written by Claude.</strong> {{ d.note }}</p>{% endif %}</div></header>
+<main id="main"><section><div class="wrap">
+{% for c in d.cards %}{% if c.section != 'money' %}<div class="day"><h3><span>{{ c.day | shortday }}</span> {{ c.day.strftime('%A') }}</h3><div>{{ x.item(c) }}</div></div>{% endif %}{% endfor %}
+{% set m = d.cards | selectattr('section', 'equalto', 'money') | list %}{% if m %}<h2>Raised</h2>{{ x.rounds(m) }}{% endif %}
+</div></section></main>
+{% endblock %}

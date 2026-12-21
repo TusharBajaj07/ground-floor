@@ -1,0 +1,107 @@
+from datetime import date, datetime
+
+import pytest
+
+from dayzero import cards, match
+from dayzero.models import Round, Section, Signal
+
+TODAY = date(2026, 12, 22)
+NOW = datetime(2026, 12, 22, 5)
+
+
+def sig(source="launchvideo", company="Acme Robotics", day=TODAY, section=Section.LAUNCHED, **kw):
+    kw.setdefault("url", f"https://{source}.example/{company}")
+    kw.setdefault("title", f"{company} launched")
+    return Signal(source=source, key=f"{company}{day}", company=company, section=section, published_at=day, first_seen_at=NOW, **kw)
+
+
+NEW = {"followers": 900, "stage": "Seed"}
+
+
+def names(got, section=Section.LAUNCHED):
+    return [c.company for c in got if c.section is section]
+
+
+def test_same_x_post_is_confirmed(settings):
+    ids = {"x_status": "123456"}
+    (c,) = cards.build([sig(ids=ids, facts=NEW), sig("doomers", "Acme", ids=ids, facts=NEW)], settings, TODAY)
+    assert c.match == "confirmed" and len(c.evidence) == 2
+    assert "seen in two independent places" not in c.proof  # both read the same post
+
+
+def test_same_name_and_field_is_inferred_and_says_so(settings):
+    (c,) = cards.build(
+        [sig(facts=NEW), sig("huggingface", section=Section.ABOUT, facts={"account_created": "2026-06-08"})], settings, TODAY
+    )
+    assert c.match == "inferred" and c.section is Section.LAUNCHED
+    assert any("probably" in r for r in c.reasons) and "seen in two independent places" in c.proof
+
+
+def test_name_alone_never_joins(settings):
+    a = sig(company="Nova", summary="robot arms", facts=NEW)
+    b = sig("yc", company="Nova", summary="payroll for clinics")
+    assert len(match.group([a, b], settings)) == 2
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"company": "NVIDIA"},
+        {"facts": NEW | {"stage": "Series C+"}},
+        {"facts": NEW | {"followers": 90_000}},
+        {"facts": {"followers": 900}},  # a single weak clue is not enough
+        {"facts": NEW | {"launches_on_record": 4}},
+    ],
+)
+def test_not_a_new_company(settings, change):
+    assert names(cards.build([sig(**{"facts": NEW} | change)], settings, TODAY)) == []
+
+
+def test_dismissed_by_claude(settings):
+    assert names(cards.build([sig(facts=NEW)], settings, TODAY, {"acmerobotics": "founded 2009"})) == []
+
+
+def test_order_is_day_then_proof_and_ignores_views(settings):
+    d1 = date(2026, 12, 20)
+    got = cards.build(
+        [
+            sig(company="Old Robotics", day=d1, facts=NEW | {"views": 9_000_000, "code": True, "video": True}),
+            sig(company="Loud Robotics", facts=NEW | {"views": 5_000_000}),
+            sig(company="Quiet Robotics", facts=NEW | {"views": 10, "video": True}),
+        ],
+        settings,
+        TODAY,
+    )
+    assert names(got) == ["Quiet Robotics", "Loud Robotics", "Old Robotics"]
+
+
+def test_old_items_leave_the_page(settings):
+    assert cards.build([sig(day=date(2026, 10, 1), facts=NEW)], settings, TODAY) == []
+
+
+def test_money_merges_reports_and_flags_tracked_investor(settings):
+    a = sig(
+        "entrackr",
+        section=Section.MONEY,
+        title="Acme Robotics raises $6 Mn",
+        summary="led by Accel with Lightspeed",
+        round=Round(company="Acme Robotics", amount="$6 Mn", lead="Accel"),
+    )
+    b = sig("techcrunch", section=Section.MONEY, round=Round(company="Acme Robotics", amount="$6M", round_type="seed"))
+    (c,) = cards.build([a, b], settings, TODAY)
+    assert (c.round.lead, c.round.round_type, c.tracked_investor) == ("Accel", "seed", "Accel, Lightspeed")
+
+
+def test_india_from_country_or_text(settings):
+    assert cards.build([sig(country="India", facts=NEW)], settings, TODAY)[0].india
+    assert not cards.build([sig(country="Indiana, USA", facts=NEW)], settings, TODAY)[0].india
+
+
+def test_late_find_is_not_called_new(settings):
+    assert not cards.build([sig(day=date(2026, 12, 1), facts=NEW)], settings, TODAY)[0].new_today
+
+
+def test_baseline_is_not_called_new(settings):
+    s = sig(facts=NEW)
+    assert cards.build([s], settings, TODAY)[0].new_today
+    assert not cards.build([s.model_copy(update={"baseline": True})], settings, TODAY)[0].new_today

@@ -1,0 +1,41 @@
+{% macro sources(c) %}
+<ul>{% for e in c.evidence %}<li><a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not e.checked %} (link not checked){% endif %}</li>{% endfor %}</ul>
+{% endmacro %}
+{% macro item(c) %}
+<article class="item" data-topics="{{ c.topics | join('|') }}" data-india="{{ 1 if c.india else 0 }}">
+<div>
+<h4>{{ c.company }}{% if c.new_today %} <span class="new">New today</span>{% endif %}</h4>
+{% if c.summary %}<p>{{ c.summary }}</p>{% endif %}
+{% if c.why %}<p class="why">{{ c.why }}</p>{% endif %}
+{% if c.quote %}<blockquote>{{ c.quote }}</blockquote>{% endif %}
+{% if c.x_post %}<button class="play" type="button" data-id="{{ c.x_post.rsplit('/', 1)[-1] }}" data-url="{{ c.x_post }}">Show the launch post</button>{% endif %}
+{% for r in c.reasons %}<p class="reason">{{ r }}.</p>{% endfor %}
+</div>
+<div class="side">
+{% if c.section != 'papers' %}<p>{{ c.clue }}{% if c.country %}, {{ c.country }}{% elif c.india %}, India link{% endif %}</p>{% endif %}
+{% if c.people %}<p>{% for p in c.people %}{% if p.url %}<a href="{{ p.url }}" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.role %}, {{ p.role }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+{{ sources(c) }}
+</div>
+</article>
+{% endmacro %}
+{% macro days(groups) %}
+{% for day, cards in groups %}
+<div class="day"><h3><span>{{ day | shortday }}</span> {{ day.strftime('%A') }}</h3><div>
+{% for c in cards %}{{ item(c) }}{% endfor %}
+</div></div>
+{% endfor %}
+{% endmacro %}
+{% macro rounds(cards) %}
+<div class="scroll"><table>
+<thead><tr><th>Company</th><th>Amount</th><th>Round</th><th>Lead investor</th><th>Date</th><th>Source</th></tr></thead><tbody>
+{% for c in cards %}
+<tr data-topics="{{ c.topics | join('|') }}" data-india="{{ 1 if c.india else 0 }}">
+<td><strong>{{ c.company }}</strong>{% if c.tracked_investor %}<br>{{ c.tracked_investor }} named in this round{% endif %}</td>
+<td class="sum">{{ c.round.amount or 'Not stated' }}</td>
+<td>{% if c.round.round_type %}{{ c.round.round_type | capitalize }}{% else %}<span class="unknown">Not stated</span>{% endif %}</td>
+<td>{% if c.round.lead %}{{ c.round.lead }}{% else %}<span class="unknown">Not stated</span>{% endif %}</td>
+<td>{{ c.day | shortday }}</td>
+<td>{% for e in c.evidence[:2] %}<a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{% endmacro %}

@@ -1,0 +1,317 @@
+{
+ "posts": [
+  {
+   "uri": "at://did:plc:7twhnom7srysn7lfyyxutjcr/app.bsky.feed.post/3n4zarlbgck27",
+   "author": {
+    "handle": "robotics.biz"
+   },
+   "record": {
+    "createdAt": "2026-12-19T09:59:43.945Z",
+    "text": "$5.9M to run the whole quarry: Minoic Intelligence is out of stealth.\n\nIts Super Operator already ran heavy equipment on production shifts, coordinating machines sites already own. The wedge is plant-wide autonomy, not a new robot.\n\nSource: SiliconANGLE\nImage: Minoic\n\n#Robotics #PhysicalAI",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:7twhnom7srysn7lfyyxutjcr/app.bsky.feed.post/3n4fwobfans2p",
+   "author": {
+    "handle": "robotics.biz"
+   },
+   "record": {
+    "createdAt": "2026-12-11T17:38:20.475Z",
+    "text": "Instinct Robotics is out of stealth with $8M for InstinctGrind, AI that teaches a robot to grind an unseen casting in under 10 minutes, no CAD, no programming.\n\nThe dirty job foundries can't staff, automated. A real market, not a demo.\n\nSource: Robotics 24/7\nVideo: Instinct Robotics\n#Robotics",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:7twhnom7srysn7lfyyxutjcr/app.bsky.feed.post/3n4aw5vehw22g",
+   "author": {
+    "handle": "robotics.biz"
+   },
+   "record": {
+    "createdAt": "2026-12-09T17:45:52.304Z",
+    "text": "Reflection Robotics came out of stealth with RM-1, a model that teaches factory arms tasks from one demonstration.\n\nSeattle team, $12M seed. If retasking takes a day instead of months, the installed base becomes the market.\n\nSource: TechCrunch\nVideo: Reflection Robotics\n#Robotics #Manufacturing",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:dphzajieigvv55il5dcyr7rr/app.bsky.feed.post/3n35n6yr45723",
+   "author": {
+    "handle": "startupinsights.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-11-25T17:02:14.631Z",
+    "text": "Robots can't learn from the internet, so someone has to record what hands actually do.\nXDOF came out of stealth in June with $70M from Thrive, Spark, a16z, Lux and WndrCo.\n\ndailystartupinsights.com\n#Robotics #PhysicalAI #AI #Funding #Startups #DeepTech",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:iw27kt5rqvigz7nmle4lfzmx/app.bsky.feed.post/3n2z4trrylx27",
+   "author": {
+    "handle": "karanluthra.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-11-23T21:58:59.137102Z",
+    "text": "NEW: Embo just came out of stealth with a $110M seed round led by a16z.\n\nIt's the team behind Dreamer and VideoGPT. The bet: robots that learn from internet video and practice inside a world model before touching the real world.\n\nWill world models beat demo data for robots?",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:w4fhv5gajqux2u7g72g2gg4v/app.bsky.feed.post/3mzut6qki2q72",
+   "author": {
+    "handle": "index.nexi.fund.ap.brid.gy"
+   },
+   "record": {
+    "createdAt": "2026-11-09T11:30:17.000Z",
+    "text": "Rogue Cortex left stealth on Oct 27 with about $4.5M, a hardware-agnostic SDK and a pre-order drone kit. The company says the drone is a wedge and the integration layer is the product. Shipping starts at the end of Q1 2027.",
+    "langs": null,
+    "embed": {
+     "external": {
+      "uri": "https://nexi.fund/rogue-cortex-robotics-sdk-2026/"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:xc4aiy72otdcqvo2enkizvbg/app.bsky.feed.post/3mym3kl7rm22e",
+   "author": {
+    "handle": "pakistan-newsland.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-10-24T06:40:57.192Z",
+    "text": "Former OpenAI CPO & science lead Kevin Weil launches Warp Sciences out of stealth with a $215M Series A at an $865M valuation led by Lightspeed. The startup uses AI and robotics to automate physical drug molecule synthesis and testing in the US.\n\n#WarpSciences #AI #Biotech #DrugDiscovery",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:qunibdkghbvronvhdzmuvcvo/app.bsky.feed.post/3myhcxmpr7d27",
+   "author": {
+    "handle": "newsbot.app.leafplaza.eu"
+   },
+   "record": {
+    "createdAt": "2026-10-22T09:10:11.928104Z",
+    "text": "Mistral boss and Yann LeCun back Swiss robotics startup Enact in $30M pre-seed round",
+    "langs": [
+     "en"
+    ],
+    "embed": {
+     "external": {
+      "uri": "https://tech.eu/2026/10/22/mistral-boss-and-yann-lecun-back-swiss-robotics-startup-enact-in-30m-pre-seed-round/"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:iipowqhztticiguaxkwgtiwt/app.bsky.feed.post/3mv6elc3yku25",
+   "author": {
+    "handle": "ownfeed.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-09-10T15:29:33.600Z",
+    "text": "Maven Robotics has come out of stealth with $100M in funding led by @robostrategy (Nasdaq: BOT). The Santa Clara company is building intelligent industrial robots for logistics and manufacturing.",
+    "langs": null
+   }
+  },
+  {
+   "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3mv4brjqutp2v",
+   "author": {
+    "handle": "semafor.com"
+   },
+   "record": {
+    "createdAt": "2026-09-09T19:34:02.266Z",
+    "text": "A new startup wants to make American robotics fun again. Dynamic Creatures, a spinoff of Boston Dynamics, has launched out of stealth with a focus on making robots for hospitality and entertainment. \n\nwww.semafor.com/article/09/0...",
+    "langs": null
+   }
+  },
+  {
+   "uri": "at://did:plc:2iizxyn36ozfomjkzonhkwdz/app.bsky.feed.post/3muwayutklo24",
+   "author": {
+    "handle": "progressiverobot.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-09-07T10:04:16.432Z",
+    "text": "XDOF: 3 months out of stealth, in talks for a $1.2B Series B.\n\nThesis: robots have no internet to train on — real-world data is the bottleneck. Fix: teleoperated arms + people in sensor suits folding laundry, packaged as training data.\n\n'Scale AI for robotics.' $50M annualized revenue.",
+    "langs": null
+   }
+  },
+  {
+   "uri": "at://did:plc:bk2rsuppft7i6r6voztdlcy2/app.bsky.feed.post/3muq5n7zijg2g",
+   "author": {
+    "handle": "bloggersminds.com"
+   },
+   "record": {
+    "createdAt": "2026-09-04T23:48:03.000Z",
+    "text": "XDOF seeks Series B at $1.2 B valuation after three months out of stealth\n\nXDOF emerges from stealth with Series B talks Only three months have passed since XDOF announced its exit from stea\n\nhttps://bloggersminds.com/post/xdof-seeks-series-b-at-1-2-b-valuation-after-three-months-out-of-stealth-4911",
+    "langs": null,
+    "embed": {
+     "external": {
+      "uri": "https://bloggersminds.com/post/xdof-seeks-series-b-at-1-2-b-valuation-after-three-months-out-of-stealth-4911"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:bcjjfiwojaixucdtemqhpv6e/app.bsky.feed.post/3mtyfk4gais2o",
+   "author": {
+    "handle": "ruoshuiresearch.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-08-26T13:05:37.815Z",
+    "text": "",
+    "langs": [
+     "en"
+    ],
+    "embed": {
+     "external": {
+      "uri": "https://www.figure.ai/news/introducing-index"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:6lhbmhkczga5xv5cerojf267/app.bsky.feed.post/3mrybgvdyls2d",
+   "author": {
+    "handle": "pai-playbook.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-08-01T01:01:51.468955Z",
+    "text": "💰 Genesis AI in talks for $500M at a $3B valuation\nA year out of stealth, it fuses real robot data, physics sim, and internet video to train a \"universal\" robot brain — talks led by Premji Invest, per Bloomberg. (Jul 23)\nhttps://thenextweb.com/news/genesis-ai-500m-raise-robotics-foundation-model",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:fitzazaivecvciiznyyp6m7x/app.bsky.feed.post/3mrdhjgomes23",
+   "author": {
+    "handle": "ianm70.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-07-23T18:24:44.744Z",
+    "text": "Interesting development techcrunch.com/2026/07/21/g... #Robotics #solar #construction",
+    "langs": [
+     "en"
+    ],
+    "embed": {
+     "external": {
+      "uri": "https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else/"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:3mrvw6jh2bgv7vieh4cuqfpr/app.bsky.feed.post/3mrayi3ugsa2o",
+   "author": {
+    "handle": "startingupgood.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-07-22T18:50:13.655343617Z",
+    "text": "Gritt’s $32 million funding debut reveals how AI-driven robotics can accelerate solar infrastructure construction and tackle labor shortages on site. TechCrunch reports that the startup can dramatically increase solar panel installation rates.\nhttps://ow.ly/EnA250ZrrW5",
+    "langs": null,
+    "embed": {
+     "external": {
+      "uri": "https://ow.ly/EnA250ZrrW5"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:pcpvhedjrmiu2x6hwe33qpvm/app.bsky.feed.post/3mqrk4k4z6w2g",
+   "author": {
+    "handle": "timothyhughes.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-07-16T15:23:18.068Z",
+    "text": "Walden Robotics came out of stealth with Toyota backing, about $300M in funding, and a $1.1B valuation for industrial humanoid robots buff.ly/pOxvjew #ArtificialIntelligence #Innovation #Technology #Tech #TechNews #AIAgents #AI",
+    "langs": null
+   }
+  },
+  {
+   "uri": "at://did:plc:g6nfdscozit6kuob6bboq5xy/app.bsky.feed.post/3mqorybgyg32f",
+   "author": {
+    "handle": "thetechholler.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-07-15T13:06:05.431Z",
+    "text": "Talk Around Town: Walden Robotics Claims a $300M Launch and $1.1B Valuation Out of Stealth",
+    "langs": null,
+    "embed": {
+     "external": {
+      "uri": "https://thetechholler.com/article/talk-around-town-walden-robotics-300m-stealth-launch"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:gm6vzcved5mpt6x27bqbpica/app.bsky.feed.post/3mj4sxxoo7k2i",
+   "author": {
+    "handle": "rigorvc.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-04-10T07:39:32.302Z",
+    "text": "$300M valuation out of stealth is aggressive. DeepMind + Apple pedigree is real, but what's the moat beyond talent? NVIDIA is backing them and five of their competitors. Robotics vision is getting crowded fast.",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:ssb4ijdznballxyv5rp2u4xs/app.bsky.feed.post/3mhte5hdxj22g",
+   "author": {
+    "handle": "mikell.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-03-24T19:55:01.101Z",
+    "text": "fwiw I’m sure this is for the consumer robotics division NOT the division that makes warehouse robots\n\nit’s more the “didn’t they just come out of stealth two weeks ago?????” and contemplation of a number of choices thete",
+    "langs": [
+     "en"
+    ]
+   }
+  },
+  {
+   "uri": "at://did:plc:mrvbh3rnv4jmde3ijv4hj4mh/app.bsky.feed.post/3mgxz3f5chu2w",
+   "author": {
+    "handle": "us-med.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-03-13T22:55:04+00:00",
+    "text": "",
+    "langs": null,
+    "embed": {
+     "external": {
+      "uri": "https://misryoum.com/us/newsblus/travis-kalanick-launches-new-robotics-company-atoms-with"
+     }
+    }
+   }
+  },
+  {
+   "uri": "at://did:plc:jc4vnqvfrt2s3fmimxi7s6i5/app.bsky.feed.post/3mdirnyk5ik25",
+   "author": {
+    "handle": "remixreality.bsky.social"
+   },
+   "record": {
+    "createdAt": "2026-01-28T17:16:51.010Z",
+    "text": "🤖  Sprout is a lightweight, soft-bodied humanoid platform shipping today as a Creator Edition for use in shared human spaces.\n\nEarly users include Disney, Boston Dynamics, and NYU, with applications spanning retail, entertainment, and home services.\n\nRead more: www.remixreality.com/sprout-steps...",
+    "langs": [
+     "en"
+    ],
+    "embed": {
+     "external": {
+      "uri": "https://www.remixreality.com/sprout-steps-in-a-softer-smarter-robot-built-for-human-spaces/"
+     }
+    }
+   }
+  }
+ ]
+}

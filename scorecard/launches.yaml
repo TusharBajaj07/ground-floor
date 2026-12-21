@@ -1,0 +1,14 @@
+# Launches we learned about somewhere other than our own sources (social posts,
+# press, or by eye), so the test isn't rigged. "announced" is the earliest public
+# date we could confirm. "handle" is the Hugging Face organisation, if any.
+- {company: April Robotics, announced: 2026-11-26, learned_from: "LinkedIn feed, by eye", hf: aprilrobotics}
+- {company: Persim Labs, announced: 2026-12-16, learned_from: "X post"}
+- {company: Instinct Robotics, announced: 2026-12-10, learned_from: "Bluesky post"}
+- {company: Reflection Robotics, announced: 2026-12-09, learned_from: "TechCrunch"}
+- {company: Minoic Intelligence, announced: 2026-12-19, learned_from: "Bluesky post"}
+- {company: KrateoSky, announced: 2026-12-17, learned_from: "Bluesky post"}
+- {company: Embo, announced: 2026-11-23, learned_from: "Bluesky post"}
+- {company: Rogue Cortex, announced: 2026-10-27, learned_from: "Bluesky post"}
+- {company: Enact, announced: 2026-10-22, learned_from: "Press, via Bluesky"}
+- {company: Maven Robotics, announced: 2026-09-10, learned_from: "Bluesky post"}
+- {company: Dynamic Creatures, announced: 2026-09-09, learned_from: "Press, via Bluesky"}

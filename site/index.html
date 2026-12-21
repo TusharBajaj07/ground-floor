@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% import "item.html" as x %}
+{% block title %}Day Zero: who just launched in robotics and deep tech{% endblock %}
+{% block body %}
+<header class="mast"><div class="wrap">
+<h1>Day Zero</h1>
+<p>Robotics and deep-tech companies on the day they come out, and some that haven't yet.</p>
+<p class="status">Updated {{ now | longday }}, {{ now.strftime('%H:%M') }} India time.
+{% if first_edition %} This is the first edition, so nothing is marked new yet.{% elif n_new %} {{ n_new }} new since yesterday.{% else %} Nothing new since yesterday.{% endif %}
+{% if failed %} Could not reach {{ failed | join(', ') }} today.{% endif %}
+{% if not agent or agent.date != today | string %} Claude's web search hasn't reported today, so some descriptions are the companies' own.{% endif %}</p>
+</div></header>
+<div class="bar-hold"><div class="wrap bar">
+<nav aria-label="Sections"><a href="#launched">Just launched</a><a href="#raised">Raised</a><a href="#under">Not out yet</a><a href="#papers">Papers</a></nav>
+<div class="filters">
+{% if any_india %}<button id="india" type="button" aria-pressed="false">India only</button>{% endif %}
+<select id="topic" aria-label="Topic"><option value="">All topics</option>{% for t in topics %}<option>{{ t }}</option>{% endfor %}</select>
+</div></div></div>
+<main id="main">
+<section id="launched" data-list><div class="wrap">
+<h2>Just launched</h2>
+<p class="lede">Newest first, then by how much there is to look at. View counts don't affect the order.</p>
+{{ x.days(launched) }}
+<p class="empty nomatch" {% if launched %}hidden{% endif %}>No launches match in the last 30 days. Try another topic.</p>
+</div></section>
+<section id="raised" class="money" data-list><div class="wrap">
+<h2>Raised</h2>
+<p class="lede">Rounds reported in the last three weeks. An investor not named here may still have taken part.</p>
+{% if money %}{{ x.rounds(money) }}{% endif %}
+<p class="empty nomatch" {% if money %}hidden{% endif %}>No rounds match in the last three weeks.</p>
+</div></section>
+<svg class="waterline" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 26c100-22 200-22 300 0s200 22 300 0 200-22 300 0 200 22 300 0v18H0z"/></svg>
+<section id="under" class="under" data-list><div class="wrap">
+<h2>Not out yet</h2>
+<p class="lede">Young organisations that left a public trace: first robotics data shared, or a fundraise filed. These are guesses from a clue, not announcements.</p>
+{{ x.days(about) }}
+<p class="empty nomatch" {% if about %}hidden{% endif %}>No early signs match in the last 30 days.</p>
+</div></section>
+<section id="papers" class="under deeper papers" data-list><div class="wrap">
+<h2>Papers to watch</h2>
+<p class="lede">This week's robotics papers that come with code or a project page. Some of these teams will be companies.</p>
+{{ x.days(papers) }}
+<p class="empty nomatch" {% if papers %}hidden{% endif %}>No papers match this week.</p>
+</div></section>
+</main>
+{% endblock %}

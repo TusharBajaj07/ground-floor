@@ -1,0 +1,207 @@
+{
+ "exhaustive": {
+  "nbHits": false,
+  "typo": false
+ },
+ "exhaustiveNbHits": false,
+ "exhaustiveTypo": false,
+ "hits": [
+  {
+   "author": "abhinavsoni",
+   "created_at": "2026-12-21T21:10:41Z",
+   "num_comments": 1,
+   "objectID": "50997454",
+   "points": 1,
+   "story_text": "This project started as a side project to learn more about fine-tuning &#x2F; training &#x2F; custom reward models and understand what works and what doesn&#x27;t in changing the way a model thinks and works.<p>Chose to solve for AI slop because was getting frustrated seeing the same kind of robotic",
+   "title": "Show HN: Moonshi \u2013 A Model Trained for Writing",
+   "url": "https://moonshi.ink/"
+  },
+  {
+   "author": "matank001",
+   "created_at": "2026-12-21T19:15:34Z",
+   "num_comments": 0,
+   "objectID": "50995337",
+   "points": 2,
+   "title": "Show HN: FirstLaw \u2013 Red-teaming robot AI in simulation. Some gave a kid a knife",
+   "url": "https://github.com/matank001/firstlaw"
+  },
+  {
+   "author": "networktests",
+   "created_at": "2026-12-21T16:28:12Z",
+   "num_comments": 0,
+   "objectID": "50992847",
+   "points": 1,
+   "story_text": "NetworkTests Monitor does following:<p>- Every second: measures router, ISP&#x27;s first responding hop and three independent internet destinations.\n- Every second: measures UDP call quality, Wi-Fi and system resource conditions.\n- Every minute: performs route tracing.\n- Every 30 seconds: checks DNS",
+   "title": "Show HN: Continuous Network monitoring tool to identify issues",
+   "url": "https://networktests.com/monitor"
+  },
+  {
+   "author": "olivaresai",
+   "created_at": "2026-12-21T15:18:05Z",
+   "num_comments": 0,
+   "objectID": "50991787",
+   "points": 1,
+   "story_text": "I built Olivares AI, a single Go binary with an embedded web console that runs unmodified official AI coding tools (Claude Code, Codex, Antigravity, OpenCode, Grok Build, Cursor CLI, ACP Registry agents) and local models (Ollama, vLLM, llama.cpp) on one Linux server you own, accessed from any browse",
+   "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
+   "url": "https://olivares.ai/"
+  },
+  {
+   "author": "html5web",
+   "created_at": "2026-12-20T11:29:29Z",
+   "num_comments": 0,
+   "objectID": "50975737",
+   "points": 4,
+   "title": "Show HN: Monetize Robotics Data",
+   "url": "https://tyne.one/monetize-robotics-data"
+  },
+  {
+   "author": "codetrips_root",
+   "created_at": "2026-12-20T05:01:01Z",
+   "num_comments": 0,
+   "objectID": "50973627",
+   "points": 3,
+   "story_text": "I wanted an app for my coding&#x2F;focus time, to play ambient sounds, that would respect my privacy, without ads, tracking links and the other invasive crap you see in all the existing apps.<p>It would be hilarious, if it weren&#x27;t infuriating, that apps supposedly for relaxing and focus are fla",
+   "title": "Show HN: Soundloom \u2013 Relaxing and Focus Sounds",
+   "url": "https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809"
+  },
+  {
+   "author": "serializable",
+   "created_at": "2026-12-19T14:37:56Z",
+   "num_comments": 0,
+   "objectID": "50965387",
+   "points": 2,
+   "title": "Show HN: Eyro.ai \u2013 Open Robotics and Physics-AI Data Index",
+   "url": "https://github.com/samarkandiy/eyro.ai"
+  },
+  {
+   "author": "leoliuuu",
+   "created_at": "2026-12-18T21:41:34Z",
+   "num_comments": 3,
+   "objectID": "50957728",
+   "points": 9,
+   "story_text": "Meet your AI physicist. \nRumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumio helps bring your object to life with interactive physics for robot simulation.<p>Built for researchers, developers, and anyone working to bring intelligent ma",
+   "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+   "url": "https://tryrumio.com/assets"
+  },
+  {
+   "author": "dbishai",
+   "created_at": "2026-12-18T20:08:14Z",
+   "num_comments": 0,
+   "objectID": "50956678",
+   "points": 2,
+   "story_text": "Wanted to install a Linux distro on a server and couldn&#x27;t find an ISO writer I was happy with so decided to vibe-code (with lots of steering) my own. Built entirely in SwiftUI, follows Apple&#x27;s HID guidelines, doesn&#x27;t require root or full disk access, and comes in at 2.6 MB. My goal wa",
+   "title": "Show HN: Inscribe \u2013 A native macOS app for writing ISOs to USB drives",
+   "url": "https://dbishai.github.io/Inscribe/"
+  },
+  {
+   "author": "niko3x",
+   "created_at": "2026-12-17T18:06:30Z",
+   "num_comments": 0,
+   "objectID": "50939828",
+   "points": 3,
+   "story_text": "It is a low-latency video codec written in rust for drone and robot links. At equal quality (YUV-PSNR 6:1:1 BD-rate, 1080p60) it beats the hardware encoders (AVC&#x2F;HEVC) people use today.<p>It is wavelet based without blocks so when the bitrate drops the footage gets softer instead of breaking in",
+   "title": "Show HN: VDWT: a block-free wavelet video codec that is designed for hw accel",
+   "url": "https://github.com/niko3x/vdwt"
+  },
+  {
+   "author": "asadm",
+   "created_at": "2026-12-17T17:41:40Z",
+   "num_comments": 73,
+   "objectID": "50939404",
+   "points": 227,
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro"
+  },
+  {
+   "author": "crtd",
+   "created_at": "2026-12-17T13:23:09Z",
+   "num_comments": 1,
+   "objectID": "50935411",
+   "points": 1,
+   "title": "Show HN: UMI-101 \u2013 Teach a low-cost robot arm new tasks using only a camera",
+   "url": "https://github.com/walterjansma/umi-101"
+  },
+  {
+   "author": "NickyHeC",
+   "created_at": "2026-12-16T18:28:42Z",
+   "num_comments": 1,
+   "objectID": "50923714",
+   "points": 1,
+   "story_text": "I work from a MacBook Air and travel a lot for work.\nMade simmer cuz I don&#x27;t like walking around with a half open laptop or reconnecting my hotspot every time I sit down.<p>Keeping a closed Mac awake is solved (pmset disablesleep, Amphetamine, etc.), but in a bag, processes running unmonitored ",
+   "title": "Show HN: Simmer, keep agents running on a closed MacBook without cooking it",
+   "url": "https://github.com/NickyHeC/simmer"
+  },
+  {
+   "author": "tasn",
+   "created_at": "2026-12-16T16:26:47Z",
+   "num_comments": 0,
+   "objectID": "50921867",
+   "points": 2,
+   "story_text": "Due to slow Rust compilation times and long-running AI agents, I do most of my work on a beefy machine I ssh into rather than my laptop. That works great except for two things. Every time I suspended my laptop, I had to ssh back in and reattach tmux (I often have multiple terminal windows, each with",
+   "title": "Show HN: Dssh \u2013 Durable SSH sessions with working agent forwarding",
+   "url": "https://github.com/tasn/dssh"
+  },
+  {
+   "author": "dadado",
+   "created_at": "2026-12-16T09:27:38Z",
+   "num_comments": 0,
+   "objectID": "50916956",
+   "points": 5,
+   "story_text": "I had this Galaxy A17 sitting in my drawer for decades. Now it&#x27;s been running part of my CI. 142 runs since Dec 4. 131 passed, 1 failed, 10 cancelled. I didn&#x27;t manage to root it (One UI 8 removed OEM unlock) so the GitLab and GitHub runners live inside Termux and a proot-distro Ubuntu.<p>G",
+   "title": "Show HN: I'm done with GitHub minutes for good. Now I run CI on a spare phone",
+   "url": "https://github.com/mission-kit/mini-runner"
+  },
+  {
+   "author": "windsor",
+   "created_at": "2026-12-15T15:10:39Z",
+   "num_comments": 63,
+   "objectID": "50905886",
+   "points": 131,
+   "story_text": "When I was young and na\u00efve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<p>No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriousl",
+   "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2"
+  },
+  {
+   "author": "keivalya",
+   "created_at": "2026-12-15T14:33:32Z",
+   "num_comments": 1,
+   "objectID": "50905403",
+   "points": 3,
+   "story_text": "my dream is to make robots for everyone (ig that&#x27;s why investors hate me -- too broad market, right?)<p>but, how do you build robots for everyone when everyone wants something different?<p>let them build their own!<p>I built Mango (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;keivalya&#x2F;mango\"",
+   "title": "Show HN: Mango \u2013 open-source agentic harness for end-to-end robot design",
+   "url": "https://mango.keivalya.com/"
+  },
+  {
+   "author": "nycohub",
+   "created_at": "2026-12-15T11:52:37Z",
+   "num_comments": 1,
+   "objectID": "50903684",
+   "points": 1,
+   "title": "Show HN: Roboku \u2013 A daily deduction puzzle where every case has one solution",
+   "url": "https://play.roboku.app/?daily&utm_source=hackernews"
+  }
+ ],
+ "hitsPerPage": 20,
+ "nbHits": 18,
+ "nbPages": 1,
+ "page": 0,
+ "params": "query=robot&tags=show_hn&numericFilters=created_at_i%3E1797284152&hitsPerPage=20&advancedSyntax=true&analyticsTags=backend",
+ "processingTimeMS": 3,
+ "processingTimingsMS": {
+  "_request": {
+   "roundTrip": 19
+  },
+  "afterFetch": {
+   "format": {
+    "highlighting": 1,
+    "total": 2
+   }
+  },
+  "fetch": {
+   "query": 2,
+   "total": 3
+  },
+  "total": 4
+ },
+ "query": "robot",
+ "serverTimeMS": 6
+}

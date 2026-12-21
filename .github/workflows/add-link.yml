@@ -1,0 +1,44 @@
+name: Add a link
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  add:
+    # Anyone can open an issue on a public repository. Only the owner's are processed.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Add')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TITLE: ${{ github.event.issue.title }}
+      BODY: ${{ github.event.issue.body }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --no-dev
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin data && git worktree add data origin/data -B data
+          printf '%s\n%s\n' "$BODY" "$TITLE" > link.txt
+          if uv run --no-dev dayzero add-link --file link.txt > reply.txt; then ok=1; fi
+          cat reply.txt
+          if [ -n "${ok:-}" ]; then
+            cd data && git add -A && git commit -qm "Link from the editor" && git push -q origin data; cd ..
+            echo "It will be on the page after the next publish." >> reply.txt
+            gh issue close "$N" -R "$GITHUB_REPOSITORY" --comment "$(cat reply.txt)"
+          else
+            gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file reply.txt
+          fi

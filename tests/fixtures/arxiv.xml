@@ -1,0 +1,772 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3h6Yz/Ctcsqvno4GgAWnmQVwN4U</id>
+  <title>arXiv Query: search_query=cat:cs.RO&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-21T20:51:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.RO&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>65756</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31359v1</id>
+    <title>Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</title>
+    <updated>2026-12-18T18:58:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.31359v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31359v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T18:58:48Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yifan Lin</name>
+    </author>
+    <author>
+      <name>Bowen Li</name>
+    </author>
+    <author>
+      <name>Ziyong Ma</name>
+    </author>
+    <author>
+      <name>Patrick Yin</name>
+    </author>
+    <author>
+      <name>Wenshan Wang</name>
+    </author>
+    <author>
+      <name>Sebastian Scherer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31345v1</id>
+    <title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
+    <updated>2026-12-18T18:53:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.31345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\times$ faster than prior methods with extensive reasoning.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T18:53:37Z</published>
+    <arxiv:comment>Project page: https://auro-rua.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Rui Li</name>
+    </author>
+    <author>
+      <name>Zexin He</name>
+    </author>
+    <author>
+      <name>Chengkai Jin</name>
+    </author>
+    <author>
+      <name>Zhi Hou</name>
+    </author>
+    <author>
+      <name>Xingang Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31283v1</id>
+    <title>Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds</title>
+    <updated>2026-12-18T18:24:23Z</updated>
+    <link href="https://arxiv.org/abs/2612.31283v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31283v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T18:24:23Z</published>
+    <arxiv:comment>6 pages, 4 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jahan Zeb Gul</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31228v1</id>
+    <title>Refusal Does Not Reliably Generalize When Models Are Embodied</title>
+    <updated>2026-12-18T17:55:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.31228v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31228v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study whether frontier multimodal language models (LMs) reliably refuse instructions that could harm humans when controlling real robots. We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a real robot in a closed loop and (b) providing text based instructions to a VLA. Models outputting EEF poses have much lower refusal rates (37.6% to 84.2%) than models outputting VLA instructions. Next, we investigate how degrading and doctoring the observations provided to the model affects refusal. Strikingly, across six tasks with high baseline refusal rates, a simple Gaussian blur decreased refusal from 75.0% to 11.6% for models issuing EEF poses, nearly matching deliberate frame by frame doctoring (75.0% to 3.2%). Applying petroleum jelly to the camera lenses (after protecting them with clingfilm) produces similar effects, decreasing refusal rates from 75% to 32%; Vaseline reduces refusal. Finally, we note that models explicitly asked to assess the safety of each task refuse 65.5% of trials with blurred footage and 42.1% of trials with doctored footage. Failure to refuse can therefore not be fully explained by perception failure. We conclude that safety training does not reliably generalize when models are embodied, especially when their observations are degraded or doctored.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T17:55:22Z</published>
+    <arxiv:comment>Submitted to CVPR '26</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Christopher Leet</name>
+    </author>
+    <author>
+      <name>Achyutha Menon</name>
+    </author>
+    <author>
+      <name>Anton de la Fuente</name>
+    </author>
+    <author>
+      <name>Joshua Holder</name>
+    </author>
+    <author>
+      <name>Sven Koenig</name>
+    </author>
+    <author>
+      <name>Tzu Kit Chan</name>
+    </author>
+    <author>
+      <name>Jay Chooi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31180v1</id>
+    <title>Walking and Running on Yielding and Fluidizing Ground</title>
+    <updated>2026-12-18T17:18:08Z</updated>
+    <link href="https://arxiv.org/abs/2612.31180v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31180v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture kinematics, and develop a numerical multi-body simulation of the robot coupled to an experimentally validated discrete element method (DEM) simulation of the granular media. Average forward speeds measured in both experiment and simulation agreed well, and increased non-linearly with stride frequency, reflecting a change in the mode of propulsion. At low frequencies, the robot used a quasi-static "rotary walking" mode, in which the granular material yielded as the legs penetrated and then solidified once vertical force balance was achieved. At high frequencies, duty factor decreased below 0.5 and aerial phases occurred. The propulsion mechanism was qualitatively different: the robot ran rapidly by utilizing the speed-dependent fluid-like inertial response of the material. We also used our simulation tool to vary substrate parameters that were inconvenient to vary in experiment (e.g., granular particle friction) to test performance and reveal limits of stability of the robot. Using small robots as physical models, our study reveals a mechanism by which small animals can achieve high performance on granular substrates, which in return advances the design and control of small robots in deformable terrains.</summary>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T17:18:08Z</published>
+    <arxiv:primary_category term="physics.bio-ph"/>
+    <arxiv:journal_ref>Proceedings of Robotics: Science and Systems (2012), VIII</arxiv:journal_ref>
+    <author>
+      <name>Feifei Qian</name>
+    </author>
+    <author>
+      <name>Tingnan Zhang</name>
+    </author>
+    <author>
+      <name>Chen Li</name>
+    </author>
+    <author>
+      <name>Pierangelo Masarati</name>
+    </author>
+    <author>
+      <name>Aaron M. Hoover</name>
+    </author>
+    <author>
+      <name>Paul Birkmeyer</name>
+    </author>
+    <author>
+      <name>Andrew Pullin</name>
+    </author>
+    <author>
+      <name>Ronald S. Fearing</name>
+    </author>
+    <author>
+      <name>Daniel I. Goldman</name>
+    </author>
+    <arxiv:doi>10.15607/RSS.2012.VIII.044</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.15607/RSS.2012.VIII.044" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31145v1</id>
+    <title>GFC: Geometry-First Corruption for Generative Imitation Learning</title>
+    <updated>2026-12-18T16:52:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.31145v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31145v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative policies model expressive action distributions for robotic manipulation, but standard Gaussian corruption does not explicitly account for dependencies across the action horizon. To address this issue, we propose \textbf{G}eometry-\textbf{F}irst \textbf{C}orruption (GFC), which generates noisy trajectories by applying random deformations to a trajectory-level Riemannian metric. The metric captures action geometry and temporal coupling and is further refined using cross-segment predictive responses to structured perturbations. At each forward step, a random self-adjoint field deforms the metric through a matrix exponential, and a metric-gradient flow induces trajectory motion without an additional coordinate-noise draw. This connects demonstration geometry along the action horizon with stochastic corruption across successive noising steps. We derive path-wise bounds on trajectory motion and predictive response, and specify reverse-learning objectives and requirements for the terminal source distribution. Experiments in simulation and on real robots demonstrate improved trajectory quality and policy performance. More broadly, GFC offers a stochastic-geometric approach to generative modeling, allowing learned data structure to shape the corruption process itself.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T16:52:53Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Sheng Liu</name>
+    </author>
+    <author>
+      <name>Yanhao Huang</name>
+    </author>
+    <author>
+      <name>Heng Zhang</name>
+    </author>
+    <author>
+      <name>Fan Ye</name>
+    </author>
+    <author>
+      <name>Arash Ajoudani</name>
+    </author>
+    <author>
+      <name>Ding Zhao</name>
+    </author>
+    <author>
+      <name>Xiaocong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31136v1</id>
+    <title>Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics</title>
+    <updated>2026-12-18T16:48:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.31136v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31136v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned representation. For an analytical VICReg formulation with soft anti-collapse regularization, we derive an eigengap-dependent bound characterizing the stability of the relation-defined low-frequency spectral subspace under joint predictive training. We then establish how local coordinate conditioning and higher-order derivatives influence the curvature of the induced dynamics and the achievable affine approximation error. To address controllability in latent space, we characterize a class of affine dynamics with a Brunovský realization under an orthogonal change of basis, guaranteeing Kalman controllability while preserving latent distances and coordinate conditioning. Controlled geometric experiments and visual-control evaluations demonstrate how the choice of training relations and dynamics parametrization influences geometric fidelity, finite-horizon control authority, and closed-loop planning. These findings offer theoretical insights and empirical evidence toward developing geometry-aware world models for control from learned visual coordinates.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T16:48:36Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Avirup Das</name>
+    </author>
+    <author>
+      <name>Jaeyoung Lee</name>
+    </author>
+    <author>
+      <name>Samuel Kaski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31068v1</id>
+    <title>From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation</title>
+    <updated>2026-12-18T16:13:48Z</updated>
+    <link href="https://arxiv.org/abs/2612.31068v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31068v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile manipulation tasks arrive online without prior knowledge of future goals, this mismatch causes excessive decision overhead, redundant physical travel, and cross-task failures. To move from episodic to continual RUAs without changing the model or robot executor, we identify complementary roles of interaction continuity and persistent experience reuse in reducing agent-side overhead and improving physical execution efficiency. We realize both through a persistent agent-robot runtime that couples shared spatial access, agent-directed proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequentially issued tasks each, our runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5% over conventional tool use. Under fresh-session resets, our memory backend reaches 95.0% completion (vs. 85.0% and 87.5% with adapted 3D-Mem and DovSG backends) while cutting travel by 25.3%-25.8% and tokens by 27.2%-36.1%, and shows initial transfer to multi-target lifelong navigation on HabitatGS.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T16:13:48Z</published>
+    <arxiv:comment>Initial submission</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chenxin Ma</name>
+    </author>
+    <author>
+      <name>Xin Liu</name>
+    </author>
+    <author>
+      <name>Hao Jing</name>
+    </author>
+    <author>
+      <name>Zhihao Zhang</name>
+    </author>
+    <author>
+      <name>Zeyu Zhang</name>
+    </author>
+    <author>
+      <name>Ziyuan Jiao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31059v1</id>
+    <title>ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback</title>
+    <updated>2026-12-18T16:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.31059v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31059v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T16:07:50Z</published>
+    <arxiv:comment>18 pages, 9 figures. Project: https://execworld.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zikai Wang</name>
+    </author>
+    <author>
+      <name>Zhilu Zhang</name>
+    </author>
+    <author>
+      <name>Zhixiong Ma</name>
+    </author>
+    <author>
+      <name>Hongzhi Zhang</name>
+    </author>
+    <author>
+      <name>Hui Li</name>
+    </author>
+    <author>
+      <name>Wangmeng Zuo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.31010v1</id>
+    <title>Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains</title>
+    <updated>2026-12-18T15:49:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.31010v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.31010v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Navigation through confined terrains, such as narrow corridors or cluttered environments, poses a significant challenge for trajectory planners. Both gradient- and sampling-based planners depend on carefully tuned, terrain-aware cost functions to avoid local minima. However, designing such terms manually is brittle, environment-specific, and hard to scale. In this work, we present a gradient-based planner that backpropagates through a learned, differentiable Forward Dynamics Model (FDM) to optimize finite-horizon action sequences for a legged robot. To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial trajectory, a height scan, and the goal. We use I2G as an auxiliary objective and differentiate it with respect to the action sequence, providing a geometry-conditioned optimization signal. I2G is trained without manual labels, but rather, they are automatically derived from the planner's optimization traces. On simulation and real-world datasets, our method improves open-loop success on hard-to-reach goals by up to 54% over Model Predictive Path Integral Control (MPPI) and up to 26% over the improved Cross Entropy Method (iCEM) at a 250-iteration budget. In closed-loop simulation deployment in confined scenarios, the GradPlanner with I2G outperforms MPPI. We additionally verify this behavior on a real robot in two example scenarios. Our results suggest that optimizer-derived self-supervision is a viable and principled alternative to hand-crafted cost engineering in confined terrain navigation. Project page: https://acpoll.github.io/research/learning-based-cost-functions/</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T15:49:51Z</published>
+    <arxiv:comment>Project page: https://acpoll.github.io/research/learning-based-cost-functions/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Anton Pollak</name>
+    </author>
+    <author>
+      <name>Fabio Hübel</name>
+    </author>
+    <author>
+      <name>Pascal Roth</name>
+    </author>
+    <author>
+      <name>Jonas Frey</name>
+    </author>
+    <author>
+      <name>Cesar Cadena</name>
+    </author>
+    <author>
+      <name>Marco Hutter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30970v1</id>
+    <title>Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning</title>
+    <updated>2026-12-18T15:26:39Z</updated>
+    <link href="https://arxiv.org/abs/2612.30970v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30970v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present SARA-3D, a single language model that lets an indoor drone follow natural-language requests: it understands the room in 3D, plans its own flight, and asks when a request is ambiguous. Its 3D encoder captures the room's occupied and free space, and every object's shape, appearance, extent, and the places from which it can be approached, landed on, or viewed. Given an instruction, it reasons before it acts, writing the target object and the waypoints of each flight leg as a short chain that the drone then flies. When a request is ambiguous, several candidate plans receive similar probability from the planner; a small calibration head reads these probabilities, and SARA-3D asks the user to choose among the plans, one question per open decision, until the plan is unique, and then flies it. The model is trained in four stages: spatial question answering, imitating expert plans, waypoint-level reinforcement learning with geometric rewards, and fitting the calibration head on the frozen planner. The planning model runs on a Jetson Orin Nano Super that is deployable on the drone. On held-out scenes, it completes 87.2% of flight tasks, and clarification helps it follow the user's intended plan. In 41 real flights across three scanned scenes, it completes 73.2% of tasks.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T15:26:39Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Rongqian Chen</name>
+    </author>
+    <author>
+      <name>Beomyeol Yu</name>
+    </author>
+    <author>
+      <name>Jingshuo Li</name>
+    </author>
+    <author>
+      <name>Ruijie Li</name>
+    </author>
+    <author>
+      <name>Zeyu Fang</name>
+    </author>
+    <author>
+      <name>Yiwen Liang</name>
+    </author>
+    <author>
+      <name>Chuchu Chen</name>
+    </author>
+    <author>
+      <name>Weidong Cao</name>
+    </author>
+    <author>
+      <name>Taeyoung Lee</name>
+    </author>
+    <author>
+      <name>Mahdi Imani</name>
+    </author>
+    <author>
+      <name>Tian Lan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30865v1</id>
+    <title>Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use</title>
+    <updated>2026-12-18T14:35:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.30865v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30865v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require collecting new training data. In this paper, we propose Force-Aware Keypoint Policies (FAKP), a visuo-tactile framework for tong manipulation. Our method represents tongs and tweezers using a small set of visual keypoints and fuses them with tactile signals through cross-attention to anticipate the tactile force that the tool will transmit during manipulation. This anticipated force conditions a transformer-based policy that generates low-level actions for grasping and placing. Experiments on a real robot with six tongs (three held out) show that FAKP achieves higher success rates than image-only and image+tactile variants of the same policy, with the largest gains in zeroshot transfer to unseen tongs and to pick positions outside the training distribution. Two existing baselines trained on the same demonstrations rarely completed the task in the unseen settings.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:35:29Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yuka Ariki</name>
+    </author>
+    <author>
+      <name>Tetsuya Narita</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30861v1</id>
+    <title>Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation</title>
+    <updated>2026-12-18T14:33:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.30861v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30861v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robot manipulation tasks can often be formulated as a constrained optimization problem, where the feasibility constraints are imposed by dynamics, object contacts, and kinematic requirements. However, effectively formulating these implicit and hybrid constraints for the real-world tasks presents significant challenges. In this work, we propose a data-driven reparameterization approach that enables optimization motion planning without explicit constraint specification. Given a feasible demonstration set, we train a Transformer-based Conditional Variational Autoencoder (CVAE) model, where the decoder acts as a differentiable generator that maps latent vectors to feasible action consistent with the current visual observation. Planning is formulated as an optimization over the latent variable with respect to an additional task objective specified by the user, and can be solved using standard gradient-based optimizers. To maintain consistency with the learned statistical representation during optimization and thereby effectively restrict the search to the data-driven action constraints, we introduce a prior-aware penalty term in optimization inference. Experiments on the real-world and contact-rich block assembly task demonstrate that the learned decoder preserves constraints' feasibility at high rates of about more than 97% across all phases. In the online optimization inference, latent space optimization improves motion quality by extra objective function setting, such as reducing insertion-phase jerk by 14.61% and acceleration by 10.84% compared to unoptimized latent sampling. More result and experiment can be found at https://yiwangyw.github.io/latent-space-action-optimization/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:33:32Z</published>
+    <arxiv:comment>8 pages, 8 figures, 2 tables. Published in the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 4033-4040</arxiv:journal_ref>
+    <author>
+      <name>Yi Wang</name>
+    </author>
+    <author>
+      <name>Ko Ayusawa</name>
+    </author>
+    <author>
+      <name>Gentiane Venture</name>
+    </author>
+    <author>
+      <name>Eiichi Yoshida</name>
+    </author>
+    <arxiv:doi>10.1109/IROS61738.2026.11776721</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/IROS61738.2026.11776721" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30857v1</id>
+    <title>PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration</title>
+    <updated>2026-12-18T14:30:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.30857v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30857v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active mapping seeks informative observations for efficient aerial exploration and reconstruction, yet perspective observations couple viewpoint utility to camera positions and orientations, increasing the cost of explicit search over candidate poses. Panoramic vision instead provide nearly complete angular coverage and enable position-centric planning. However, exploration in large environments still requires anticipating occluded geometry and allocating computation across candidate spatial trajectories. We present PIONEER, a panoramic active mapping framework for efficient large-scale aerial exploration. PIONEER integrates panoramic evidence with a pretrained occupancy prior to estimate cumulative coverage gain over future observation positions. A learned scheduler adapts beam-search width and depth to the mapping state, using predicted runtime and a prescribed planning budget to select search configurations. We also construct a metric-calibrated dataset from 3D assets derived from real-world scenes, providing UE5-compatible textured environments and paired perspective and $360^\circ\times180^\circ$ panoramic observations for closed-loop evaluation. Experiments demonstrate that PIONEER improves coverage and reconstruction quality under matched exploration time budgets. Dynamic search allocation further reduces the time to reach a common coverage target.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:30:35Z</published>
+    <arxiv:comment>Accept in ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yilin Zhao</name>
+    </author>
+    <author>
+      <name>Zeyi Ren</name>
+    </author>
+    <author>
+      <name>Wei Zuo</name>
+    </author>
+    <author>
+      <name>Jiawen Zhang</name>
+    </author>
+    <author>
+      <name>Chengyang Li</name>
+    </author>
+    <author>
+      <name>Shuai Wang</name>
+    </author>
+    <author>
+      <name>Sheng Zhou</name>
+    </author>
+    <author>
+      <name>Zhisheng Niu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30835v1</id>
+    <title>A mazing swarm transports a payload to target using embodied and decentralized interactions</title>
+    <updated>2026-12-18T14:17:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.30835v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30835v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cooperative transport in complex environments prevails in ants, but remains difficult to implement in robotic swarms. Here we propose a decentralized approach where a swarm cooperatively transports a payload to a target in a complex maze. We show that combining mechanical interactions embodied in the robots' physical design with a distributed information-relaying-protocol between neighbors successfully guides a payload to a target. The embodied design makes the robots independent of explicit sensing of the payload or obstacles and alleviates the need for a steering mechanism; the distributed information-relaying-protocol makes the swarm independent of direct global-information or a central coordinating-element, facilitating transport even in the absence of a direct line-of-sight. The approach is hierarchical: at the physical layer, cooperative transport spontaneously emerges but at a random direction; at the logical layer, a minimal communication protocol guides the transport to the target. Using physical robots we establish that transport is cooperative, and using numerical simulations we show that the decentralized protocol is scalable, optimal, and adaptive to a changing environment.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:17:32Z</published>
+    <arxiv:comment>8 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Eduardo Calvo</name>
+    </author>
+    <author>
+      <name>Luco Buise</name>
+    </author>
+    <author>
+      <name>Matan Yah Ben Zion</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30834v1</id>
+    <title>ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing</title>
+    <updated>2026-12-18T14:16:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.30834v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30834v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Developing reliable manipulation policies requires human effort to collect demonstrations, reset scenes, and diagnose deployment failures. ManiCycle autonomously runs this cycle after task and workstation configuration. A coding agent develops task and reset programs, collects verified demonstrations, and trains an initial visuomotor policy. It uses rollout evidence to choose between fine-tuning on targeted demonstrations and direct weight editing, then evaluates the resulting policy in closed-loop trials. On held-out starts across 17 LIBERO tasks, success rises from 64.52% for initial ACT (R1) to 79.57% after one ManiCycle update (R2) and 84.68% after two (R3), compared with 74.19% for ACT with random-start demonstrations. On hardware, weight editing raises success from 15.4% to 76.9% for cup handover and from 69.2% to 84.6% for bowl placement. For coin insertion, success rises from 0% to 38.5% with 20 demonstrations, from 53.8% to 92.3% with 40, and from 92.3% to 100% with 60. Website is https://manicycle.github.io/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:16:53Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Guangqi Jiang</name>
+    </author>
+    <author>
+      <name>Guanxing Qu</name>
+    </author>
+    <author>
+      <name>Ningyue Wang</name>
+    </author>
+    <author>
+      <name>Mengyu Chen</name>
+    </author>
+    <author>
+      <name>Jia Jia</name>
+    </author>
+    <author>
+      <name>Huazhe Xu</name>
+    </author>
+    <author>
+      <name>Xueyan Zou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30832v1</id>
+    <title>Res-JEPA: Residual Prediction for Latent World Modeling</title>
+    <updated>2026-12-18T14:16:02Z</updated>
+    <link href="https://arxiv.org/abs/2612.30832v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30832v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes, respectively. Across four visual goal-conditioned planning benchmarks, Res-JEPA achieves an average success rate of 92.20%, with particularly strong gains in 3D object manipulation: 95.40% success on OGBench-Cube, exceeding Delta-JEPA by 16.13 percentage points.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:16:02Z</published>
+    <arxiv:comment>15 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Dongao Cai</name>
+    </author>
+    <author>
+      <name>Bohan Hou</name>
+    </author>
+    <author>
+      <name>Jiahua Dong</name>
+    </author>
+    <author>
+      <name>Jiuning Gu</name>
+    </author>
+    <author>
+      <name>Xianjing Han</name>
+    </author>
+    <author>
+      <name>Na Zheng</name>
+    </author>
+    <author>
+      <name>Jianfei Yang</name>
+    </author>
+    <author>
+      <name>Xuemeng Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30814v1</id>
+    <title>Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment</title>
+    <updated>2026-12-18T14:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.30814v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30814v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hospitals and industrial facilities use manually operated wheeled equipment to move people and supplies. A humanoid could use existing handles for transport if it can guide the equipment accurately through confined spaces. Steering around a fixed axle requires the robot to apply a turning moment while stepping with the handle. We propose equipment-aware whole-body learning, in which the robot interacts physically with simulated equipment and receives rewards for tracking its motion. The deployed policy follows equipment commands using robot-side observations and grasp inputs, without equipment-motion feedback. The training model combines a single ground contact per wheel with load-proportional rolling resistance. Across 48 simulation conditions, the policy raised success at the primary threshold from 7.0% for the best-performing external baseline to 70.0%. On a physical wheelchair, mean absolute heading change was about 92% lower than for the external baseline. Wheel-model ablations showed improved turn tracking with the combined model. The turn-tracking benefit carried over to an industrial trolley using the wheelchair policies without fine-tuning.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T14:03:51Z</published>
+    <arxiv:comment>9 pages, 4 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Mingyu Wu</name>
+    </author>
+    <author>
+      <name>Xueyan Oh</name>
+    </author>
+    <author>
+      <name>U-Xuan Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30703v1</id>
+    <title>MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM</title>
+    <updated>2026-12-18T13:19:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.30703v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30703v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MiND-SLAM, the first neural dense SLAM system that runs entirely on an ultra-low-power microcontroller unit (MCU): a device 3-4 orders of magnitude less capable than the GPUs required for existing approaches. Neural SLAM algorithms track camera poses and learn a signed distance function to encode the map implicitly in the network parameters, requiring up to several GB of memory. MiND-SLAM builds upon the state-of-the-art Co-SLAM and redefines it with several key contributions, from efficient keyframe selection and pixel sampling to backpropagation-free pose refinement and quantization-aware learning. Compared to Co-SLAM and tested on TUM RGB-D, Replica, and Synthetic datasets, our work achieves a massive reduction in the memory footprint (up to 437$\times$ less) and in computation (up to 417$\times$ fewer Ops/frame) with a small increase in trajectory error (worst case: from 0.9 to 2.2 cm on Replica) and map error (worst case: from 2.7 to 4.6 cm on Synthetic). Finally, deployed on a GWT GAP9 MCU, MiND-SLAM runs at 1.9 frame/s within only 56 mW, i.e., 5700$\times$ smaller power envelope than an NVIDIA RTX4080 GPU (at peak), opening unprecedented research directions in resource-constrained robotics and battery-powered embedded systems.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:19:52Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Luca Crupi</name>
+    </author>
+    <author>
+      <name>Lorenzo Lamberti</name>
+    </author>
+    <author>
+      <name>Alessandro Giusti</name>
+    </author>
+    <author>
+      <name>Daniele Palossi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30695v1</id>
+    <title>DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification</title>
+    <updated>2026-12-18T13:15:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.30695v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30695v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion steering adapts a pretrained generative policy without altering its weights: a small steering policy selects the initial noise of the frozen sampler, reweighting the base policy's behaviors within their support. Yet the signals one could adapt to, e.g., a demonstration, a success, a distance to a target, are all only verifiable in action space, while steering optimizes in noise space. Existing methods resolve this mismatch with different trade-offs. Critic-based noise-space RL verifies in action space but pays the cost of exploration and value estimation through environment transitions. Inversion-based steering instead maps demonstrated actions back to noise space, regressing on noise labels rather than minimizing action-space distance. We propose DS-GRPO, combining the benefits of both supervision from demonstrations and direct verification in action space. At each observation, it draws a group of noise samples from the steering policy, decodes them through the frozen sampler, and scores the resulting actions against the demonstration. These scores guide steering-policy updates through group-relative policy gradients. Across simulation and real-world experiments including offline behavior cloning, goal-conditioned behavior cloning, and online DAgger, DS-GRPO matches or outperforms pre-existing steering methods on most tasks, providing a concrete step towards efficient yet effective policy adaptation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:15:12Z</published>
+    <arxiv:comment>Accepted at ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Siqiao Huang</name>
+    </author>
+    <author>
+      <name>Qingxin Wang</name>
+    </author>
+    <author>
+      <name>Wentao Zhang</name>
+    </author>
+    <author>
+      <name>Guanqi He</name>
+    </author>
+    <author>
+      <name>Guanchen Chu</name>
+    </author>
+    <author>
+      <name>Yulin Zhang</name>
+    </author>
+    <author>
+      <name>Hang Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30686v1</id>
+    <title>Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models</title>
+    <updated>2026-12-18T13:10:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.30686v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30686v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining the initial states of generation. Although conditioned-source methods replace a fixed Gaussian with a context-dependent distribution, standard imitation supervises each source-to-action path independently and does not explicitly compare candidate starts under the same generation process. We therefore introduce Flow-GRO, a conditioned-source action head that separates source prediction from action conditioning and compares candidate starts through their terminal actions. Linear path-state matching jointly trains the conditional source distribution and the source-to-action process, while Group-Relative Optimization (GRO) forms paired candidates around the predicted source mean and converts their relative terminal-action errors into group-relative weights for a source-mean update. Action Positional Embedding (APOS) and Action Self-Attention (ASA) support action modeling, while Attention Memory provides recent history only through the action condition. Candidate groups are used only during training, whereas inference follows a single deterministic source-to-action path. We evaluate our model on both simulation benchmarks and real-world scenarios, where it shows significant promise in long-horizon manipulation, training efficiency, and multi-task deployment on real robots.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:10:36Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Bofang Jia</name>
+    </author>
+    <author>
+      <name>Kai Tang</name>
+    </author>
+    <author>
+      <name>Yingqi Zheng</name>
+    </author>
+    <author>
+      <name>Wei Xiao</name>
+    </author>
+    <author>
+      <name>Haichao Liu</name>
+    </author>
+    <author>
+      <name>Zhenyu Wu</name>
+    </author>
+    <author>
+      <name>Xinyang Song</name>
+    </author>
+    <author>
+      <name>Yuquan Xue</name>
+    </author>
+    <author>
+      <name>Ziwei Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30683v1</id>
+    <title>Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs</title>
+    <updated>2026-12-18T13:08:21Z</updated>
+    <link href="https://arxiv.org/abs/2612.30683v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30683v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>World-Action Models (WAMs) built on Diffusion Transformers (DiTs) have become a powerful framework for embodied control, generating actions by denoising action tokens conditioned on visual world states. Across diverse visual conditioning layouts, existing WAMs typically ground action prediction through dense action-to-world attention at every DiT layer. This raises an underexplored question: which visual tokens do noisy action tokens attend to during denoising? Analyzing WAMs under mainstream conditioning layouts, we find that dense conditioning often becomes homogenized across depth and task phases, and frequently anchors on task-irrelevant regions rather than action-relevant physical cues. To make visual grounding adaptive, we introduce Progressive Sparse Forcing (PSF), a general action-to-world conditioning framework that converts dense visual-context aggregation into active visual focusing. PSF couples a depth-decaying sparsity schedule with an end-to-end learned action-world router, forcing noisy action tokens to select denoising-relevant visual context from the original training objective. On robotic manipulation, PSF improves closed-loop success on LIBERO and substantially strengthens zero-shot spatial robustness on LIBERO-Plus. On autonomous driving, it improves long-horizon planning performance across 4K-100K training clips from the PhysicalAI-AV dataset. Beyond accuracy, PSF reaches strong performance with fewer action denoising steps and reduces inference computation via sparse conditioning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T13:08:21Z</published>
+    <arxiv:comment>Accepted by ICLR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Hua Hu</name>
+    </author>
+    <author>
+      <name>Zikang Zhou</name>
+    </author>
+    <author>
+      <name>Chengtai Cao</name>
+    </author>
+    <author>
+      <name>Peiliang Li</name>
+    </author>
+    <author>
+      <name>Xiaozhi Chen</name>
+    </author>
+    <author>
+      <name>Jianping Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30665v1</id>
+    <title>REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials</title>
+    <updated>2026-12-18T12:55:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.30665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Evaluating robot policies at the reliability levels required for industrial deployment demands thousands of consecutive real-world episodes, a scale made impractical by the human labor of manual environment resets. We present REPEAT, a Real-World Evaluation Platform for Extensive Autonomous Trials, built around a suite of self-resetting manipulation tasks that eliminate per-episode human intervention on successful rollouts. REPEAT comprises five tasks spanning contact-rich insertion (Cube in Hole, USB Plugging), deformable object manipulation (Cloth Flattening, Rubber Band Routing), and sequential pick-and-place (Cube Stacking), each with programmatic success detection that ensures objective, operator-independent success measurement, and a fully automated reset mechanism that triggers on success. By fixing the initial-state distribution through the reset mechanism rather than the operator, REPEAT also guarantees identical scene conditions across demonstrations and policy rollouts, removing a key source of evaluation variance. We benchmark $π_{0.5}$ in two inference modes across all tasks, and additionally demonstrate that REPEAT's high-throughput infrastructure enables practical real-world reinforcement learning: we collect 700 autonomous rollouts for online RL fine-tuning of $π_{0.5}$ on the Cube in Hole task with minimal human involvement. All task designs, 3D-printable hardware files, and evaluation code will be released publicly to enable reproducible benchmarking in any lab.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T12:55:29Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Johannes Hechtl</name>
+    </author>
+    <author>
+      <name>William Hebberd</name>
+    </author>
+    <author>
+      <name>Cesar Maximiliano Colmonero Martinez</name>
+    </author>
+    <author>
+      <name>Momen Khalil</name>
+    </author>
+    <author>
+      <name>Philine Meister</name>
+    </author>
+    <author>
+      <name>Philipp Schmitt</name>
+    </author>
+    <author>
+      <name>Ioannis Havoutis</name>
+    </author>
+    <author>
+      <name>Wolfram Burgard</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30655v1</id>
+    <title>AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation</title>
+    <updated>2026-12-18T12:49:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.30655v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30655v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become visible. We present AeroDive, a zero-shot framework that enables Skydive to pilot a simulated drone as a robot-use agent. Given a language instruction, Skydive combines five synchronized views with motion feedback to plan short paths, select a site for depth-guided descent and decide whether to stop after a closer look. For continuous flight, we derive a speed bound from the earliest position at which the pilot can combine the required views and the distance needed for inference and braking. We relate the choice of descent site to the final hover position and analyze 1,750 decisions to distinguish tracking errors from missed approaches and incorrect stops. On the evaluated tasks in TravelUAV's unseen-object (UO) split, AeroDive achieves 57.89% success and 50.21% success weighted by path length (SPL). Code is available at https://github.com/Admire-ljb/AeroDive.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T12:49:18Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jiabin Lou</name>
+    </author>
+    <author>
+      <name>Chenxi Sang</name>
+    </author>
+    <author>
+      <name>Haobo Zhou</name>
+    </author>
+    <author>
+      <name>Yifan Chen</name>
+    </author>
+    <author>
+      <name>Yirong Yang</name>
+    </author>
+    <author>
+      <name>Haopeng Wang</name>
+    </author>
+    <author>
+      <name>Xinyu Liu</name>
+    </author>
+    <author>
+      <name>Wenjun Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.30630v1</id>
+    <title>Solis: Streaming Unified World Models for Robotic Interaction</title>
+    <updated>2026-12-18T12:34:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.30630v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.30630v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of actions. We present Solis, a streaming unified world model that learns a joint distribution over observations, actions, and progress-derived values using a single video diffusion transformer. Using different inputs as conditions, the same model can be used for simulation, planning, or evaluation. For practical deployment, closed-loop feedback is important for adapting to changes in the environment, yet restarting diffusion sampling after every observation makes frequent feedback costly. To address this, we employ temporal block-causal attention and natively pretrain our model with independently sampled chunk noise levels. At inference, we adopt a rolling diffusion schedule to maintain future video, action, and value chunks at progressively increasing noise levels: the leading chunk becomes executable while later chunks remain partially denoised. After execution, the horizon shifts with a new observation and a fresh noise chunk enters. This design raises feedback frequency without extra computational cost. With cross-embodiment pretraining and per-benchmark post-training, Solis achieves an average closed-loop success rate of 98.4% across the four LIBERO suites. Across all 50 RoboTwin 2.0 tasks, its average success rates are 88.94% and 87.60% in clean and randomized scenes, respectively. Furthermore, Solis shows strong future prediction and accurate value estimation for task evaluation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-18T12:34:38Z</published>
+    <arxiv:comment>19 pages, 9 figures. Project page at https://solis-robotics.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chenming Zhang</name>
+    </author>
+    <author>
+      <name>Wenzhao Zheng</name>
+    </author>
+    <author>
+      <name>Ruiqi Song</name>
+    </author>
+    <author>
+      <name>Ruilin Wang</name>
+    </author>
+    <author>
+      <name>Long Chen</name>
+    </author>
+    <author>
+      <name>Nanning Zheng</name>
+    </author>
+  </entry>
+</feed>

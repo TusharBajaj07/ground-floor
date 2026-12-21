@@ -1,0 +1,52 @@
+# Everything Day Zero watches. Edit this file; no code changes needed.
+# A trailing * matches any ending: "robot*" covers robot, robots, robotics.
+
+user_agent: "day-zero/0.1 (daily launch reader)"
+
+topics:
+  Robotics: ["robot*", "humanoid*", "manipulation", "embodied", "physical ai", "teleoperat*", "gripper*", "quadruped*", "exoskeleton*", "actuator*", "dexterous"]
+  Drones: ["drone*", "uav*", "uas", "evtol*", "vtol*", "autonomous flight"]
+  Space: ["satellite*", "spacecraft", "launch vehicle*", "space tech", "spacetech", "aerospace", "rocket*", "orbital"]
+  Defence: ["defence", "defense", "military", "counter-uas", "munition*"]
+  Chips: ["semiconductor*", "chip", "chips", "chipmaker*", "fabless", "photonic*", "asic", "asics", "silicon", "fpga"]
+  Energy: ["battery", "batteries", "nuclear", "fusion", "grid", "solar", "geothermal"]
+  Manufacturing: ["manufacturing", "factories", "robotic factory", "cnc", "machining", "industrial automation"]
+
+# Phrases sent to the launch-video directory's search, with the current month added.
+launch_queries: ["robotics", "humanoid robot", "robot hardware India", "drone", "semiconductor chip", "satellite space", "defense hardware", "manufacturing factory", "battery energy hardware", "physical AI", "out of stealth robotics"]
+
+hn_queries: ["robot", "robotics", "drone", "hardware", "satellite", "chip"]
+
+# Bluesky posts containing "stealth" plus each of these.
+stealth_queries: ["robotics", "robot startup", "drone startup", "chip startup", "defense tech", "hardware startup", "space startup"]
+
+formd_queries: ["robotics", "humanoid", "drone", "aerospace", "semiconductor", "autonomous systems"]
+
+arxiv_query: "cat:cs.RO"
+
+# Rounds naming any of these get a flag. Coverage can't prove an investor was absent.
+tracked_investors: ["Accel", "Peak XV", "Lightspeed", "Blume", "Elevation", "Speciale Invest", "pi Ventures", "Kalaari", "Together Fund"]
+
+india_markers: ["india", "indian", "bengaluru", "bangalore", "mumbai", "delhi", "new delhi", "gurugram", "gurgaon", "noida", "pune", "hyderabad", "chennai", "kolkata", "ahmedabad", "kochi", "jaipur", "kanpur", "roorkee", "kharagpur", "guwahati", "iit", "iisc", "iiit", "bits pilani", "drdo", "isro", "artpark"]
+
+windows_days:
+  launched: 30
+  about_to_launch: 30
+  papers: 7
+  money: 21
+
+limits:
+  papers_per_day: 8
+  detail_pages_per_run: 60
+  about_to_launch: 18
+  domain_lookups_per_run: 25
+  org_lookups_per_run: 400
+
+# Turn a source off here. The reason is shown on the source health page.
+disabled_sources:
+  Inc42: "Terms of use ban automated access."
+  YourStory: "Terms page could not be read, so permission is unconfirmed."
+  Google News: "Feed terms allow personal feed readers only."
+
+# Large, well-known names that are never 'new companies'.
+established: ["meta", "google", "nvidia", "openai", "anthropic", "microsoft", "amazon", "amazon far", "apple", "tesla", "boston dynamics", "unitree", "doordash", "xpeng", "mistral ai", "black forest labs", "figure", "agility robotics", "abb", "samsung", "sony", "bytedance", "tencent", "alibaba", "xiaomi", "huawei", "hugging face", "pollen robotics", "rivian", "weride.ai", "niantic spatial", "deep robotics", "ubtech", "physical intelligence", "agibot"]

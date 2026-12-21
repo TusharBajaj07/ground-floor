@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}How Day Zero works{% endblock %}
+{% block body %}
+<header class="mast small"><div class="wrap"><h1><a href="index.html">Day Zero</a></h1><p>How it finds companies, how well it does, and what broke today.</p></div></header>
+<main id="main"><section><div class="wrap prose">
+<h2>How it works</h2>
+<p>Every morning, code reads {{ n_sources }} public sources. Claude then searches the open web for launches those sources missed and writes the short descriptions. Before anything Claude finds is shown, the code opens its links and checks that they name the company.</p>
+<p>It never logs in to LinkedIn or X, and it doesn't collect contact details.</p>
+<h2>Scorecard</h2>
+{% if score %}
+<p>We took {{ score.launches | length }} launches we learned about elsewhere and checked whether our sources list them now, without searching by name. {{ score.found }} of {{ score.launches | length }} are findable. This shows coverage. It does not prove we would have caught them on the day.</p>
+<div class="scroll"><table><thead><tr><th>Company</th><th>Announced</th><th>Findable</th><th>Where</th><th>Earlier public clue</th></tr></thead><tbody>
+{% for s in score.launches %}<tr><td><strong>{{ s.company }}</strong></td><td>{{ s.announced }}</td><td>{% if s.where %}<span class="yes">Yes</span>{% else %}No{% endif %}</td><td>{{ s.where | join(', ') or 'Missed' }}</td><td>{{ s.earlier or 'None found' }}</td></tr>{% endfor %}
+</tbody></table></div>
+<p>{% if score.live.count %}Since going live: {{ score.live.count }} launches, first seen a median of {{ score.live.median_days }} days after launch.{% else %}Live results start once there is a second day to compare with.{% endif %} Checked {{ score.checked }}.</p>
+{% else %}<p>The scorecard has not been run yet.</p>{% endif %}
+<h2>Sources today</h2>
+<div class="scroll"><table><thead><tr><th>Source</th><th>Status</th><th>Read</th><th>New</th><th>Last worked</th></tr></thead><tbody>
+{% for h in health %}<tr><td>{{ labels[h.source] }}</td><td>{{ 'Working' if h.ok else 'Failed: ' ~ h.error }}</td><td>{{ h.fetched }}</td><td>{{ h.new }}</td><td>{{ h.last_ok or 'Never' }}</td></tr>{% endfor %}
+<tr><td>Claude web search</td><td>{% if agent %}{{ agent.accepted }} accepted, {{ agent.rejected }} rejected, {{ agent.dismissed }} ruled out{% else %}Not run yet{% endif %}</td><td></td><td></td><td>{{ agent.date if agent else 'Never' }}</td></tr>
+</tbody></table></div>
+<h2>Sources left out</h2>
+<ul>{% for name, why in disabled.items() %}<li>{{ name }}: {{ why }}</li>{% endfor %}</ul>
+{% if rejected %}<h2>Claude's finds we rejected</h2><ul>{% for r in rejected %}<li>{{ r.company }}, {{ r.date }}: {{ r.reason }}</li>{% endfor %}</ul>{% endif %}
+</div></section></main>
+{% endblock %}

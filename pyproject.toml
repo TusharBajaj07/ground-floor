@@ -1,0 +1,31 @@
+[project]
+name = "dayzero"
+version = "0.1.0"
+description = "A daily reader of robotics and deep-tech companies that just launched, or look about to."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = ["httpx>=0.27", "pydantic>=2.7", "jinja2>=3.1", "pyyaml>=6.0"]
+
+[project.scripts]
+dayzero = "dayzero.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dayzero"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # the formatter handles line length

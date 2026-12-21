@@ -1,0 +1,81 @@
+# Day Zero
+
+Robotics and deep-tech companies on the day they come out, and some that haven't yet.
+
+**Live page: https://tusharbajaj07.github.io/day-zero/**
+
+## Why
+
+By the time a new company reaches the funding news, everyone has seen it. The first public trace is usually smaller: a founder's launch video, a dataset uploaded from a new account, a fundraising filing. Day Zero reads those places every morning and puts them on one page.
+
+It is not a ranking. The newest day comes first, and view counts never affect the order, because the launches worth finding are the ones few people saw.
+
+## What's on the page
+
+- **Just launched:** new companies, with the founder's own post where there is one.
+- **Raised:** recent rounds, with amount and lead investor when stated.
+- **Not out yet:** young organisations that have published robot data or filed a fundraise but, as far as we can see, haven't announced. These are guesses, and each shows its clue.
+- **Papers:** new robotics papers, those with code first.
+
+Every item links to its evidence and says why it's there.
+
+## How it works
+
+```
+ 05:13  code reads 11 public sources            -> data branch
+ 06:30  Claude searches the web for what they missed
+        and writes one-line descriptions        -> one JSON file
+ 08:47  code checks that file, builds the page  -> GitHub Pages, email note
+```
+
+Times are for India. Plain code collects and publishes; Claude only searches and judges. If Claude doesn't run, the page still updates and says so.
+
+Claude reads web pages, and a page can try to give it orders. So its output is treated as untrusted: the publisher takes one data file, checks it against a strict format, opens every evidence link, and rejects any item whose links don't name the company.
+
+The full design is in [docs/HLD.md](docs/HLD.md).
+
+## Does it work?
+
+There is a [scorecard](https://tusharbajaj07.github.io/day-zero/method.html) of 11 launches we heard about elsewhere. On 22 December 2026, 5 of them could be found in our sources without searching by name. The misses are listed too. This measures coverage, not speed; the page also tracks days from launch to first sight for everything found since it went live.
+
+## Run it yourself
+
+You need [uv](https://docs.astral.sh/uv/). No keys or accounts.
+
+```
+git clone https://github.com/TusharBajaj07/day-zero && cd day-zero
+uv sync
+uv run dayzero collect
+uv run dayzero publish --out public
+open public/index.html
+```
+
+Tests: `uv run pytest`. Topics, sources and tracked investors are in `config/settings.yaml`.
+
+To run it daily on a fork: turn on GitHub Pages with "GitHub Actions" as the source, then run the Daily workflow. For the web search step, schedule a Claude cloud task on the repository with the prompt "Follow agent/PROMPT.md", and remove all its connectors.
+
+Spotted something while scrolling? Open an issue titled "Add" with the link. Only the repository owner's issues are processed.
+
+## Choices and trade-offs
+
+| Choice | Instead of | Cost |
+|---|---|---|
+| Look for launches: posts, videos, uploads, filings | Searching profiles for "stealth" | Misses companies that stay silent |
+| Never touch LinkedIn or X while logged in | Scraping them | Depends on directories and web search to see those posts |
+| Newest first | Ranking by growth | Doesn't show what lasts |
+| Rules that explain themselves | A model's score | Thresholds are hand-tuned guesses |
+| Files in git | A database | Won't suit very large data |
+
+## Known limits
+
+- The launch directories choose what they list, and can be days late.
+- "Looks new" is inferred. Established companies with small accounts can slip through until Claude rules them out.
+- India coverage is thinner than the US, because most of the structured sources are American.
+
+## Credits
+
+Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. Fonts: Schibsted Grotesk and Newsreader, under the SIL Open Font License (`site/static/OFL-*.txt`).
+
+If you're listed and would rather not be, [open an issue](https://github.com/TusharBajaj07/day-zero/issues/new).
+
+MIT licence.
