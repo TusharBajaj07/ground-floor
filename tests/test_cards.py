@@ -123,4 +123,5 @@ def test_claude_item_joins_the_card_it_was_written_for(settings):
 
 def test_claude_links_name_the_site_they_open(settings):
     s = sig(source="agent", url="https://www.siliconangle.com/x", facts=NEW)
-    assert cards.evidence([s])[0].label.endswith("siliconangle.com")
+    assert cards.evidence([s])[0].label == "siliconangle.com"
+    assert cards.site_name("https://x.com/a/status/1") == "X post" and cards.site_name("https://techcrunch.com/a") == "techcrunch.com"

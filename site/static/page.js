@@ -18,18 +18,24 @@
   topic?.addEventListener("change", () => save({ india: india?.getAttribute("aria-pressed") === "true", topic: topic.value }));
   if (/india=|topic=/.test(location.hash)) apply(read());
 
-  let widgets;
-  const load = () => widgets ??= new Promise((ok, no) => {
-    const s = document.createElement("script"); s.src = "https://platform.twitter.com/widgets.js"; s.async = true;
-    s.onload = () => window.twttr.ready(ok); s.onerror = no; document.head.append(s);
+  // X's own post frame. No X script runs on this page, and nothing loads before the click.
+  const frames = new Map();
+  addEventListener("message", (e) => {
+    if (e.origin !== "https://platform.twitter.com") return;
+    const m = e.data?.["twttr.embed"], size = m?.method === "twttr.private.resize" && m.params?.[0];
+    const f = size && [...frames.keys()].find((x) => x.contentWindow === e.source);
+    if (!f || !(size.height > 0)) return;
+    f.style.height = Math.min(Math.ceil(size.height), 1600) + "px"; frames.get(f)?.();
   });
-  document.addEventListener("click", async (e) => {
+  document.addEventListener("click", (e) => {
     const b = e.target.closest(".play"); if (!b) return;
+    const box = document.createElement("div"), f = document.createElement("iframe"), a = document.createElement("a");
+    box.className = "post"; f.title = "Launch post on X"; f.allow = "fullscreen; encrypted-media; picture-in-picture";
+    f.src = "https://platform.twitter.com/embed/Tweet.html?dnt=true&hideThread=true&id=" + encodeURIComponent(b.dataset.id);
+    a.href = b.dataset.url; a.rel = "noopener"; a.textContent = "Open it on X";
     b.disabled = true; b.textContent = "Loading the post";
-    const box = document.createElement("div"); box.className = "post"; b.after(box);
-    try {
-      const t = await load(), el = await t.widgets.createTweet(b.dataset.id, box, { dnt: true, conversation: "none" });
-      if (!el) throw 0; b.remove();
-    } catch { b.remove(); box.innerHTML = ""; const a = document.createElement("a"); a.href = b.dataset.url; a.textContent = "The post could not load here. Open it on X"; box.append(a); }
+    const late = setTimeout(() => { b.remove(); f.remove(); frames.delete(f); a.textContent = "The post could not load here. Open it on X"; }, 10000);
+    frames.set(f, () => { clearTimeout(late); b.remove(); });
+    box.append(f, a); b.after(box);
   });
 })();

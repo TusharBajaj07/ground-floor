@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import re
 from datetime import date, timedelta
+from urllib.parse import urlsplit
 
 from .match import STRONG, Group, group, topics
 from .models import Card, Evidence, Person, Section, Signal
 from .newness import clues, is_new, rejected
 from .settings import Settings
 from .sources import LABELS
-from .text import clean, domain_of, norm_name
+from .text import clean, norm_name
 
 # Sources that read the same thing are one witness, not two.
 WITNESS = {"launchvideo": "x", "doomers": "x", "arxiv": "paper", "hf_papers": "paper", "entrackr": "press", "techcrunch": "press"}
@@ -215,6 +216,11 @@ def people(signals: list[Signal]) -> list[Person]:
     return list(seen.values())[:4]
 
 
+def site_name(url: str) -> str:
+    host = (urlsplit(url).hostname or "").removeprefix("www.")
+    return "X post" if host in ("x.com", "twitter.com") else host
+
+
 def evidence(signals: list[Signal]) -> list[Evidence]:
     out: dict[str, Evidence] = {}
     for s in signals:
@@ -223,7 +229,7 @@ def evidence(signals: list[Signal]) -> list[Evidence]:
             Evidence(
                 source=s.source,
                 url=s.url,
-                label=str(s.facts.get("label") or (domain_of(s.url) if s.source == "agent" else None) or LABELS.get(s.source, s.source)),
+                label=str(s.facts.get("label") or (site_name(s.url) if s.source == "agent" else None) or LABELS.get(s.source, s.source)),
                 checked=not s.facts.get("unchecked", False),
             ),
         )
