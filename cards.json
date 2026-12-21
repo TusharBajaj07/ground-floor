@@ -123,7 +123,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "siliconangle.com",
     "source": "agent",
     "url": "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/"
    },
@@ -324,7 +324,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "tectonicdefense.com",
     "source": "agent",
     "url": "https://www.tectonicdefense.com/1au-emerges-with-325m-multiple-prime-contracts-and-some-game-changing-laser-tech/"
    }
@@ -634,7 +634,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "techstartups.com",
     "source": "agent",
     "url": "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/"
    },
@@ -768,7 +768,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "satellitetoday.com",
     "source": "agent",
     "url": "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/"
    }
@@ -896,7 +896,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "fondo.com",
     "source": "agent",
     "url": "https://fondo.com/blog/rhem-labs-wants-its-home-robot-to-help-with-caregiving"
    },
@@ -1032,7 +1032,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "ynetnews.com",
     "source": "agent",
     "url": "https://www.ynetnews.com/business/article/sytd0ajjxe"
    }
@@ -1207,7 +1207,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "theaiinsider.tech",
     "source": "agent",
     "url": "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/"
    },
