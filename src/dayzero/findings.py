@@ -16,7 +16,7 @@ from typing import Annotated, Literal
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from .http import Http
-from .models import Person, Section, Signal
+from .models import Person, Round, Section, Signal
 from .settings import Settings
 from .text import clean, domain_of, norm_name, x_date, x_status, x_url
 
@@ -35,9 +35,15 @@ class Who(Strict):
     url: Url | None = None
 
 
+class Raised(Strict):
+    amount: str = Field(pattern=r"^(?:\$|₹|€|£)[\d.,]+ ?(?:K|M|B|crore|lakh)?$")
+    round_type: str | None = Field(None, max_length=30)
+    lead: str | None = Field(None, max_length=80)
+
+
 class Item(Strict):
-    company: str = Field(min_length=2, max_length=80)
-    section: Literal["launched", "about_to_launch", "papers"]
+    company: str = Field(min_length=2, max_length=200)  # paper titles are long
+    section: Literal["launched", "about_to_launch", "papers", "money"]
     card: str | None = Field(None, max_length=120)  # set when completing a card we already had
     what: str = Field(min_length=10, max_length=280)
     why: str = Field(min_length=10, max_length=280)
@@ -45,6 +51,7 @@ class Item(Strict):
     website: Url | None = None
     x_post: Url | None = None
     country: str | None = Field(None, max_length=60)
+    raised: Raised | None = None
     people: list[Who] = Field(default_factory=list, max_length=4)
     evidence: list[Url] = Field(min_length=1, max_length=5)
 
@@ -113,6 +120,19 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
         for p in item.people
         if clean(p.name).casefold() in seen_text
     ]
+    raised = None
+    if item.raised:  # only a figure and an investor that a page we opened also gives
+        figure = re.sub(r"[^\d.]", "", item.raised.amount)
+        if re.search(rf"(?<![\d.]){re.escape(figure)}(?![\d]|\.\d)", seen_text):
+            lead = clean(item.raised.lead, 80)
+            raised = Round(
+                company=clean(item.company, 200),
+                amount=item.raised.amount,
+                round_type=clean(item.raised.round_type, 30) or None,
+                lead=lead if lead and all(n in seen_text for n in re.split(r", | and ", lead.casefold())) else None,
+            )
+    if section is Section.MONEY and not raised:
+        raise ValueError("no page we opened gives that amount")
     ids = dict(known["ids"]) if known else {}
     post = x_url(item.x_post) if x_url(item.x_post) in good else None
     if post:
@@ -123,9 +143,9 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
     main = (good or unchecked)[0]
     return Signal(
         source="agent",
-        key=f"{norm_name(item.company)}:{today}",
+        key=f"{norm_name(item.company)}:{item.section}:{today}",
         section=section,
-        company=clean(item.company, 80),
+        company=clean(item.company, 200),
         title=clean(item.what, 120),
         url=main,
         published_at=day,
@@ -136,6 +156,7 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
         country=clean(item.country, 60) or None,
         ids=ids,
         people=people,
+        round=raised,
         facts={
             "unchecked": not good,
         }

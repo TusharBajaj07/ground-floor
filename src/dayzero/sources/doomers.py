@@ -60,7 +60,9 @@ def add_detail(s: Signal, markdown: str) -> None:
         s.facts["yc_batch"] = m.group(1)
     if m := re.search(r"announced an? (\$[\d.]+[KMB]?) ([\w-]+(?: [A-H])?) round", markdown):
         s.facts["stage"] = m.group(2)
-        lead = re.search(r"led by @?([A-Z][\w&.]*(?: [A-Z][\w&.]*){0,3})", s.quote)
-        s.round = Round(company=s.company, amount=m.group(1), round_type=m.group(2), lead=lead.group(1).rstrip(".") if lead else None)
+        lead = re.search(r"led by (@\w+|[A-Z][\w&.]*(?: [A-Z][\w&.]*){0,3})", s.quote)
+        s.round = Round(
+            company=s.company, amount=m.group(1), round_type=m.group(2), lead=lead.group(1).lstrip("@").rstrip(".") if lead else None
+        )
     if re.search(r"carries an? [\d:]+ (?:video|second)", markdown):
         s.facts["video"] = True

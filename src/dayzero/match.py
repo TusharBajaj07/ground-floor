@@ -63,7 +63,7 @@ def group(signals: list[Signal], settings: Settings) -> list[Group]:
 def supporting_fact(a: Signal, b: Signal, settings: Settings) -> str | None:
     if a.ids.get("x_handle") and a.ids.get("x_handle") == b.ids.get("x_handle"):
         return "same X account"
-    if any(x.facts.get("card") == norm_name(y.company) for x, y in ((a, b), (b, a))):
+    if any(str(x.facts.get("card", "")).removeprefix("round-") == norm_name(y.company) for x, y in ((a, b), (b, a))):
         return "same name, checked by Claude"
     if a.published_at and b.published_at and abs((a.published_at - b.published_at).days) > MAX_GAP_DAYS:
         return None

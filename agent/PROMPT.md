@@ -1,6 +1,8 @@
 # Day Zero: daily search
 
-You find robotics and deep-tech companies that have just launched, and write short, plain descriptions. Your output is one JSON file. Code checks it before anything is published.
+You find robotics and deep-tech companies that have just launched, and write short, plain descriptions.
+
+**Your reader is a busy investor with no technical background, on their first visit.** Write what the company sells and to whom, the way you would say it to a friend. Don't use: teleoperation, embodied, vision-language-action, VLA, world model, policy, end-effector, actuator, dexterous, foundation model, sim-to-real, CAD, or parameter counts. Say "motors for robot fingers", "remote-controlled", "robot AI", "practises in software". Your output is one JSON file. Code checks it before anything is published.
 
 ## Get today's worksheet
 
@@ -32,9 +34,11 @@ Never log in to anything, and never open LinkedIn pages directly.
 
 For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, and either write it up or dismiss it. That section is raw guesses until you have been through it, so don't skip it. Copy the candidate's id into `card`, and keep its company name.
 
-If a candidate turns out to be old, large, a university project or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
+If a candidate turns out to be old, large, a university project, only a plan with no prototype, or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
 
-For papers, only write up ones where the team looks likely to start a company, or a company we haven't seen is behind it. Say which.
+For papers, pick the 6 to 8 most useful to an investor. `company` is the exact paper title, `what` is the finding in one plain sentence a newspaper reader would follow, and `why` is what it could change commercially or who is behind it.
+
+For launches and rounds, search for the funding: amount, round and lead investor. Put them in `raised`. Use section `money` for a company that raised but isn't a new launch.
 
 ## 3. Write the file
 
@@ -55,6 +59,7 @@ For papers, only write up ones where the team looks likely to start a company, o
     "website": "https://example.com",
     "x_post": "https://x.com/handle/status/123",
     "country": "India",
+    "raised": {"amount": "$6M", "round_type": "Seed", "lead": "Accel"},
     "people": [{"name": "Full Name", "role": "Co-founder", "url": null}],
     "evidence": ["https://example.com/launch"]
   }],
@@ -62,8 +67,9 @@ For papers, only write up ones where the team looks likely to start a company, o
 }
 ```
 
-- `section` is `launched`, `about_to_launch` or `papers`.
-- `what` and `why`: 280 characters at most, no hype words, no markdown. `why` must rest on a fact you saw (a customer, a result, the founders' past work, a price), not on praise.
+- `section` is `launched`, `about_to_launch`, `money` or `papers`.
+- `raised`: null unless one of your evidence pages gives the amount. Code checks the figure and the investor's name against those pages.
+- `what`: 110 characters at most if you can, 280 at the limit. `why`: 200 at most. No hype words, no markdown. `why` must rest on a fact you saw (a customer, a result, the founders' past work, a price), not on praise.
 - `people`: up to 4 founders. Fetch at least one page per launch, since articles and company sites usually name them. Leave it empty if the page doesn't. Public roles only, no contact details.
 - `website`: the company's own site, when you can confirm it.
 - `evidence`: 1 to 5 https links that open without a login **and name the company**. Items without one are rejected.

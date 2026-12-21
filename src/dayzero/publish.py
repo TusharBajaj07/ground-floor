@@ -42,7 +42,7 @@ def write_agent_input(store: Store, settings: Settings, now: datetime, http: Htt
                     "needs_writing": not c.why,
                 }
                 for c in cards
-                if c.section is not Section.MONEY
+                if c.section is not Section.MONEY or c.id.removeprefix("round-") not in {x.id for x in cards}
             },
             "raised_recently": [c.company for c in cards if c.section is Section.MONEY],
         },

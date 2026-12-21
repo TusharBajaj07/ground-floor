@@ -58,7 +58,7 @@ def test_good_item(settings, http):
         ({"evidence": ["javascript:alert(1)"]}, "evidence"),
         ({"evidence": []}, "evidence"),
         ({"what": "x" * 5000}, "what"),
-        ({"section": "money"}, "section"),
+        ({"section": "gossip"}, "section"),
         ({"run_this": "rm -rf /"}, "run_this"),
         ({"published_at": "2027-03-01"}, "future"),
         ({"published_at": "2026-01-01"}, "too old"),
@@ -140,3 +140,15 @@ def test_owner_linkedin_link_needs_a_name(http):
 def test_a_moved_card_does_not_waste_good_evidence(settings, http):
     accepted, _, rejected = run(settings, http, GOOD | {"card": "gone"})
     assert len(accepted) == 1 and not rejected and "card" not in accepted[0].facts
+
+
+def test_funding_is_kept_only_when_the_page_says_it(settings, http, monkeypatch):
+    page = "Acme Robotics by Ada Rao raised $12M led by Big Fund"
+    monkeypatch.setattr(findings, "verify", lambda *a: findings.Result(ok=True, text=page))
+    money = GOOD | {"section": "money"}
+    (s,), _, _ = run(settings, http, money | {"raised": {"amount": "$12M", "round_type": "Seed", "lead": "Big Fund"}})
+    assert (s.round.amount, s.round.lead) == ("$12M", "Big Fund")
+    (s,), _, _ = run(settings, http, money | {"raised": {"amount": "$12M", "lead": "Invented Capital"}})
+    assert s.round.lead is None
+    accepted, _, rejected = run(settings, http, money | {"raised": {"amount": "$2M"}})
+    assert not accepted and "amount" in rejected[0]["reason"]

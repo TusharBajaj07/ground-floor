@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}Past digests, Day Zero{% endblock %}
 {% block body %}
-<main id="main" class="page"><div class="wrap prose">
+<main id="main" class="page wrap prose">
 <h1>Past digests</h1>
-<p class="intro">Kept exactly as published. They show what we knew and when.</p>
+<p>Kept exactly as published. They show what we knew and when.</p>
 {% if digests %}<ul>{% for d in digests %}<li><a href="{{ d.file }}">{{ 'Week to' if d.kind == 'weekly' else 'Daily note,' }} {{ d.day | longday }} {{ d.day.year }}</a>, {{ d.cards | length }} item{{ '' if d.cards | length == 1 else 's' }}</li>{% endfor %}</ul>
 {% else %}<p>The first digest appears after the first scheduled run.</p>{% endif %}
-</div></main>
+</main>
 {% endblock %}

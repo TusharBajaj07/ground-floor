@@ -1,6 +1,6 @@
 # Day Zero
 
-Daily news on new startups in robotics, AI and deep tech: who launched, who raised and who is still in stealth. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
+New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
 
 **Live page: https://tusharbajaj07.github.io/day-zero/**
 
@@ -74,7 +74,7 @@ Spotted something while scrolling? Open an issue titled "Add" with the link. Onl
 
 ## Credits
 
-Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. The fonts are trimmed, renamed copies of Hubot Sans and Mona Sans, under the SIL Open Font License (`site/static/OFL-*.txt`).
+Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. The font is a trimmed, renamed copy of Mona Sans, under the SIL Open Font License (`site/static/OFL-*.txt`).
 
 If you're listed and would rather not be, [open an issue](https://github.com/TusharBajaj07/day-zero/issues/new).
 

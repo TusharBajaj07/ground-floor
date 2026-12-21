@@ -71,7 +71,7 @@ def test_full_day(store, settings, fx, tmp_path):
     page = (tmp_path / "public/index.html").read_text()
     for name in ("Aktoria Robotics", "Neocambrian AI", "Phase Robotics", "Anyo Robotics", "Minoic Intelligence"):
         assert name in page
-    assert "first edition" in page and "New today" not in page
+    assert "New today" not in page
     assert "Aktoria" in messages["daily"] and "weekly" not in messages
     for f in ("digests.html", "method.html", "cards.json", "static/style.css"):
         assert (tmp_path / "public" / f).exists()
@@ -151,7 +151,7 @@ def test_only_live_sections_show_companies(store, settings, tmp_path):
 
     render.site(tmp_path / "p", store, [card("Armco", "Robotics"), card("Dieco", "Chips")], settings, DAY1, REPO)
     page = (tmp_path / "p/index.html").read_text()
-    assert "Armco" in page and "Dieco" not in page and page.count("Coming soon") == 4
+    assert "Armco" in page and "Dieco" not in page and page.count("coming soon") == 4
     assert "Dieco" in (tmp_path / "p/cards.json").read_text()  # still collected
 
 
@@ -162,6 +162,8 @@ def test_papers_sit_inside_robotics(store, settings, tmp_path):
     paper.evidence = [Evidence(source="arxiv", url="https://arxiv.org/abs/1", label="arXiv")]
     render.site(tmp_path / "p", store, [paper], settings, DAY1, REPO)
     page = (tmp_path / "p/index.html").read_text()
-    robotics = page[page.index('<section class="news" id="robotics"') : page.index("</section>")]
+    robotics = page[page.index('<section class="news wrap" id="robotics"') : page.index("</section>")]
     assert "Grasping paper" in robotics
+    # A changed style file gets a new address, so a browser can't reuse an old copy.
+    assert re.search(r"style\.css\?v=[0-9a-f]{10}", page) and re.search(r"page\.js\?v=[0-9a-f]{10}", page)
     assert [s.name for s in settings.sectors] == ["Robotics", "Enterprise AI", "Semiconductors", "Defence", "Space"]

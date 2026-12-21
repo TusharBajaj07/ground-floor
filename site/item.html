@@ -1,29 +1,28 @@
-{% macro sources(c) %}
-<ul class="links">{% for e in c.evidence %}<li><a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not e.checked %} (link not checked){% endif %}</li>{% endfor %}</ul>
-{% endmacro %}
+{% macro links(c, n=5) %}{% for e in c.evidence[:n] %}<a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not e.checked %} (link not checked){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}{% endmacro %}
+{% macro type(t) %}{% set t = (t or '') | lower %}{{ 'Series ' ~ t[7:] | upper if t.startswith('series ') else t }}{% endmacro %}
 {% macro body(c) %}
-{% if c.summary %}<p class="what">{{ c.summary }}</p>{% endif %}
-{% if c.why %}<p class="why">{{ c.why }}</p>{% endif %}
-{% if c.x_post %}<button class="play" type="button" data-id="{{ c.x_post.rsplit('/', 1)[-1] }}" data-url="{{ c.x_post }}"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z"/></svg>Show the launch post</button>{% endif %}
-{% if c.quote %}<blockquote>{{ c.quote }}</blockquote>{% endif %}
+{% if c.why %}<p>{{ c.why }}</p>{% endif %}
+{% if c.quote %}<blockquote>{{ c.quote | truncate(230, False, '…') }}</blockquote>{% endif %}
+{% if c.x_post %}<button class="play" type="button" data-id="{{ c.x_post.rsplit('/', 1)[-1] }}" data-url="{{ c.x_post }}"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z"/></svg><span>Show the launch post</span></button>{% endif %}
 <dl>
-{% if c.people %}<div><dt>People</dt><dd>{% for p in c.people %}{% if p.url %}<a href="{{ p.url }}" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.role %}, {{ p.role }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd></div>{% endif %}
-<div><dt>Why it's here</dt><dd>{{ c.clue }}.{% for r in c.reasons %} {{ r }}.{% endfor %}</dd></div>
-<div><dt>Sources</dt><dd>{{ sources(c) }}</dd></div>
+{% if c.round and c.round.amount %}<div><dt>Raised</dt><dd>{{ c.round.amount | money }}{% if c.round.round_type %} {{ type(c.round.round_type) }}{% endif %}{% if c.round.lead %}, led by {{ c.round.lead }}{% endif %}</dd></div>{% endif %}
+{% if c.people %}<div><dt>Founders and team</dt><dd>{% for p in c.people %}{% if p.url %}<a href="{{ p.url }}" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.role %} ({{ p.role }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+<div><dt>Read more</dt><dd>{{ links(c) }}</dd></div>
+<div><dt>How we found it</dt><dd>{{ c.clue }}.{% for r in c.reasons if not r.startswith('Evidence') %} {{ r }}.{% endfor %}</dd></div>
 </dl>
 {% endmacro %}
-{% macro where(c) %}{{ c.day | longday }}{% if c.country %}, {{ c.country }}{% elif c.india %}, India link{% endif %}{% endmacro %}
-{% macro item(c) %}
-<article class="detail flat"><h3>{{ c.company }}</h3><p class="when">{{ where(c) }}</p>{{ body(c) }}</article>
+{% macro launch(c) %}
+<li class="launch" id="l-{{ c.id }}" data-india="{{ 1 if c.india else 0 }}"><details><summary class="row">
+<time datetime="{{ c.day }}">{{ c.day | shortday }}</time>
+<span class="main"><strong>{{ c.company }}</strong>{% if c.new_today %} <span class="new">New today</span>{% endif %}<span class="what">{{ c.summary or c.quote | truncate(130, False, '…') }}</span></span>
+<span class="fact">{% if c.round and c.round.amount %}<b>{{ c.round.amount | money }}</b> {{ type(c.round.round_type) }}{% endif %}{% if c.country or c.india %}<small>{{ (c.country or 'India') | place }}</small>{% endif %}</span>
+<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg>
+</summary><div class="more-info">{{ body(c) }}</div></details></li>
 {% endmacro %}
-{% macro rounds(cards) %}
-<ul class="rounds">
-{% for c in cards %}
-<li>
-<b>{{ c.round.amount | money }}</b>
-<div><h4>{{ c.company }}</h4><p>{% if c.round.round_type %}{{ (c.round.round_type | capitalize).replace('series a', 'Series A').replace('series b', 'Series B').replace('Series a', 'Series A').replace('Series b', 'Series B').replace('Series c', 'Series C') }}{% else %}Round not stated{% endif %}, {% if c.round.lead %}led by {{ c.round.lead }}{% else %}lead not stated{% endif %}.{% set others = c.tracked_investor.split(', ') | reject('in', c.round.lead or '') | list if c.tracked_investor else [] %}{% if others %} {{ others | join(', ') }} also named.{% endif %}</p></div>
-<p class="src">{{ c.day | shortday }}<br>{% for e in c.evidence[:2] %}<a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+{% macro round(c) %}
+<li class="row flat" data-india="{{ 1 if c.india else 0 }}">
+<time datetime="{{ c.day }}">{{ c.day | shortday }}</time>
+<span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c.summary if c.why else (c.quote or c.summary) | truncate(130, False, '…') }}{% if c.why %} {{ c.why }}{% endif %}</span></span>
+<span class="fact"><b>{{ c.round.amount | money }}</b> {{ type(c.round.round_type) }}<small>{% if c.round.lead %}Led by {{ c.round.lead }}{% else %}Lead investor not named{% endif %}{% set others = c.tracked_investor.split(', ') | reject('in', c.round.lead or '') | list if c.tracked_investor else [] %}{% if others %}, with {{ others | join(', ') }}{% endif %}</small><small>{{ links(c, 1) }}</small></span>
 </li>
-{% endfor %}
-</ul>
 {% endmacro %}

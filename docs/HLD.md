@@ -164,7 +164,9 @@ View counts are shown but never scored, because low-view launches are the ones o
 ## 8. What the reader sees
 
 - **Domains:** the first screen names five domains. Robotics is live, with tabs for launches, rounds, teams not out yet and papers. Enterprise AI, Semiconductors, Defence and Space say "Coming soon". Chip, defence and space companies are already collected and appear in the digests. `sectors` in the settings turns a domain on.
-- **Filters:** India, and launches with a post to watch.
+- **Rows:** every tab uses one compact row: date, name, one plain sentence, money or place. A launch opens in place for the details.
+- **Filter:** India only.
+- **Fresh files:** style and script addresses carry a version, so a browser never pairs a new page with an old style file.
 - **Card:** name, what it does, video or post, people, clue, reason, sources, dates.
 - **Videos:** a still image that loads the X post only when clicked. This keeps the page fast and avoids loading X's scripts for every visitor.
 - **Footer pages:** source health, scorecard, past digests.

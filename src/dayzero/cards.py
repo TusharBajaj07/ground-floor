@@ -102,8 +102,14 @@ def pick(signals: list[Signal], attr: str):
     return next((v for s in signals if (v := getattr(s, attr))), None)
 
 
+def pick_id(signals: list[Signal], kind: str) -> str:
+    return next((s.ids[kind] for s in signals if s.ids.get(kind)), signals[0].id)
+
+
 def make(g: Group, section: Section, settings: Settings, today: date) -> Card:
-    ranked = sorted(g.signals, key=lambda s: VOICE.index(s.source) if s.source in VOICE else 99)
+    # Preferred source first, and within a source the latest word.
+    newest = sorted(g.signals, key=lambda s: str(s.first_seen_at or ""), reverse=True)
+    ranked = sorted(newest, key=lambda s: VOICE.index(s.source) if s.source in VOICE else 99)
     own = [s for s in ranked if s.section is section] or ranked
     lead = own[0]
     text = " ".join(f"{s.company} {s.title} {s.summary} {s.quote} {s.country or ''}" for s in ranked)
@@ -111,14 +117,18 @@ def make(g: Group, section: Section, settings: Settings, today: date) -> Card:
     first_seen = min((s.first_seen_at.date() for s in ranked if s.first_seen_at), default=None)
     fresh = [s for s in ranked if s.first_seen_at and s.first_seen_at.date() == today and not s.baseline]
     subject = section is Section.PAPERS
-    company = clean(next((s.company for s in ranked if s.source != "formd"), lead.company)) if not subject else lead.title
+    company = (
+        clean(next((s.company for s in ranked if s.source != "formd"), lead.company))
+        if not subject
+        else next((s for s in ranked if s.source != "agent"), lead).title
+    )
     quote = finish(pick(ranked, "quote") or "")
     summary = pick(own, "summary") or pick(ranked, "summary") or ""
-    if lead.source == "agent":
-        summary = lead.summary
+    if ranked[0].source == "agent":
+        summary = ranked[0].summary
     day = max(s.published_at for s in own) if subject else min(s.published_at for s in own)
     return Card(
-        id=("paper-" + lead.ids["arxiv"]) if subject else norm_name(company) or lead.id,
+        id=("paper-" + pick_id(ranked, "arxiv")) if subject else norm_name(company) or lead.id,
         section=section,
         company=company,
         headline=lead.title,
@@ -158,7 +168,14 @@ def money(g: Group, settings: Settings, today: date) -> Card | None:
     text = " ".join(f"{s.title} {s.summary} {s.quote}" for s in g.signals)
     tracked = ", ".join(t for t in settings.tracked_investors if re.search(rf"\b{re.escape(t)}\b", text, re.IGNORECASE)) or None
     return c.model_copy(
-        update={"id": "round-" + c.id, "round": best, "tracked_investor": tracked, "headline": rounds[0].title, "company": best.company}
+        update={
+            "id": "round-" + c.id,
+            "round": best,
+            "tracked_investor": tracked,
+            "headline": rounds[0].title,
+            "company": best.company,
+            "topics": sorted({t for s in g.signals for t in topics(s, settings)}),
+        }
     )
 
 
@@ -195,7 +212,7 @@ def reasons(g: Group, section: Section, proof: list[str], today: date) -> list[s
                 out.append(f"{up} upvotes on Hugging Face")
         out = list(dict.fromkeys(out))
     if proof and proof not in SHOWN_ALREADY:
-        out.append("Backed by: " + ", ".join(proof))
+        out.append("Evidence: " + ", ".join(proof))
     if g.inferred:
         out.append(f"Sources are probably about the same company ({g.inferred})")
     return out

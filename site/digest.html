@@ -2,11 +2,13 @@
 {% import "item.html" as x %}
 {% block title %}Day Zero, {{ d.day | longday }}{% endblock %}
 {% block body %}
-<main id="main" class="page"><div class="wrap">
-<h1>{{ 'The week to' if d.kind == 'weekly' else '' }} {{ d.day | longday }}</h1>
-<p class="intro">{{ 'Weekly digest' if d.kind == 'weekly' else 'Daily note' }}, {{ d.day.year }}. Kept exactly as published.</p>
-{% if d.note %}<p class="intro"><strong>What this week means, written by Claude.</strong> {{ d.note }}</p>{% endif %}
-<div class="stack">{% for c in d.cards %}{% if c.section != 'money' %}{{ x.item(c) }}{% endif %}{% endfor %}</div>
-{% set m = d.cards | selectattr('section', 'equalto', 'money') | list %}{% if m %}<h2>Just raised</h2>{{ x.rounds(m) }}{% endif %}
-</div></main>
+<main id="main" class="page wrap">
+<h1>{{ 'The week to' if d.kind == 'weekly' else '' }} {{ d.day | longday }} {{ d.day.year }}</h1>
+<p>{{ 'Weekly digest' if d.kind == 'weekly' else 'Daily note' }}, kept exactly as published.</p>
+{% if d.note %}<p><strong>What this week means, written by Claude.</strong> {{ d.note }}</p>{% endif %}
+{% for key, name in (('launched', 'Launched'), ('money', 'Raised money'), ('about_to_launch', 'Not launched yet'), ('papers', 'Papers')) %}
+{% set rows = d.cards | selectattr('section', 'equalto', key) | list %}
+{% if rows %}<h2>{{ name }}</h2><ul class="list">{% for c in rows %}{{ x.round(c) if key == 'money' else x.launch(c) }}{% endfor %}</ul>{% endif %}
+{% endfor %}
+</main>
 {% endblock %}

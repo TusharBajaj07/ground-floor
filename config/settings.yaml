@@ -42,7 +42,7 @@ windows_days:
   launched: 30
   about_to_launch: 30
   papers: 7
-  money: 21
+  money: 30
 
 limits:
   papers_per_day: 8

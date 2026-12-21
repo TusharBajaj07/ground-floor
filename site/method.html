@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block title %}How Day Zero works{% endblock %}
 {% block body %}
-<main id="main" class="page"><div class="wrap prose">
+<main id="main" class="page wrap prose">
 <h1>How it works, and how well</h1>
-<p class="intro">How it finds companies, how many it misses, and what broke today.</p>
+<p>How it finds companies, how many it misses, and what broke today.</p>
 <p>Every morning, code reads {{ n_sources }} public sources. Claude then searches the open web for launches those sources missed and writes the short descriptions. Before anything Claude finds is shown, the code opens its links and checks that they name the company.</p>
 <p>It never logs in to LinkedIn or X, and it doesn't collect contact details.</p>
 <h2>Scorecard</h2>
@@ -22,5 +22,5 @@
 <h2>Sources left out</h2>
 <ul>{% for name, why in disabled.items() %}<li>{{ name }}: {{ why }}</li>{% endfor %}</ul>
 {% if rejected %}<h2>Claude's finds we rejected</h2><ul>{% for r in rejected %}<li>{{ r.company }}, {{ r.date }}: {{ r.reason }}</li>{% endfor %}</ul>{% endif %}
-</div></main>
+</main>
 {% endblock %}
