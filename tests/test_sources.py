@@ -178,6 +178,7 @@ def test_huggingface_text_is_readable():
     }
     assert huggingface.describe(row, "Acme") == "Three bimanual demonstrations captured with handheld grippers in a kitchen."
     assert huggingface.describe({"id": "a/b", "description": "这是一个机器人数据集" * 10}, "Acme") == ""
+    assert huggingface.first_sentence("Spa-Bench failure atlas | 3 models -> wrong item. More text here to fill the line.") == ""
     assert huggingface.COPIED.search("This is a mirror of the KUAVO data")
 
 
@@ -189,3 +190,11 @@ def test_hackernews_ignores_games(settings):
         "url": "https://x.example",
     }
     assert hackernews.parse({"hits": [hit]}, settings) == []
+
+
+def test_huggingface_skips_accounts_without_a_real_name():
+    rows = [{"id": "vla-robot-sorting/act", "createdAt": "2026-12-17T00:00:00Z", "kind": "model"}]
+    org = {"_id": "69000000" + "0" * 16, "numUsers": 3, "numModels": 1, "numDatasets": 0}
+    day = date(2026, 12, 22)
+    assert huggingface.build("vla-robot-sorting", rows, org | {"fullname": "vla-robot-sorting"}, day) is None
+    assert huggingface.build("dromos", rows, org | {"fullname": "Dromos Robotics"}, day).company == "Dromos Robotics"

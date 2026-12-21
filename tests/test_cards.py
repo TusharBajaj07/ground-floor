@@ -111,3 +111,11 @@ def test_off_topic_listing_is_left_out(settings):
     off = sig(company="Vmco", title="Vmco", summary="Persistent Linux machines for agents", facts=NEW | {"sector": "chips"})
     on = sig(company="Dieco", title="Dieco", summary="A chip for robots", facts=NEW | {"sector": "chips"})
     assert [c.company for c in cards.build([off, on], settings, TODAY)] == ["Dieco"]
+
+
+def test_claude_item_joins_the_card_it_was_written_for(settings):
+    post = sig(source="bluesky", company="Minoic Intelligence", title="Minoic", summary="Out of stealth", facts=NEW)
+    agent = sig(source="agent", company="Minoic Intelligence", title="x", summary="Runs quarries.", facts={"card": "minoicintelligence"})
+    assert len(cards.build([post, agent], settings, TODAY)) == 1
+    other = agent.model_copy(update={"facts": {}})
+    assert len(match.group([post, other], settings)) == 2  # a name alone never joins

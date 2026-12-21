@@ -28,7 +28,7 @@ Use web search only. Never log in to anything, and never open LinkedIn pages dir
 
 ## 2. Complete the candidates
 
-For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Aim for all launches and the best 10 of the rest. Copy the candidate's id into `card`, and keep its company name.
+For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, and either write it up or dismiss it. That section is raw guesses until you have been through it, so don't skip it. Copy the candidate's id into `card`, and keep its company name.
 
 If a candidate turns out to be old, large, a university project or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
 
@@ -62,7 +62,8 @@ For papers, only write up ones where the team looks likely to start a company, o
 
 - `section` is `launched`, `about_to_launch` or `papers`.
 - `what` and `why`: 280 characters at most, no hype words, no markdown. `why` must rest on a fact you saw (a customer, a result, the founders' past work, a price), not on praise.
-- `people`: at most 4, and only if a page you opened names them. Public roles only, no contact details.
+- `people`: up to 4 founders. Fetch at least one page per launch, since articles and company sites usually name them. Leave it empty if the page doesn't. Public roles only, no contact details.
+- `website`: the company's own site, when you can confirm it.
 - `evidence`: 1 to 5 https links that open without a login **and name the company**. Items without one are rejected.
 - `published_at` is the real launch date. If you can't establish it, leave the item out.
 - On Mondays, set `note` to 2 to 4 sentences on what the week's launches have in common. Otherwise use null.

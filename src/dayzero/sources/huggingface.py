@@ -38,6 +38,7 @@ BOILERPLATE = re.compile(
 )
 # Someone re-uploading another group's data tells us nothing about the uploader.
 COPIED = re.compile(r"\b(?:mirror|re-?upload|unofficial|copy) of\b|not (?:an |the )?official|非官方|不是官方", re.IGNORECASE)
+HOBBY_ARM = re.compile(r"\bso-?(?:arm)?-?10[01]\b", re.IGNORECASE)  # a low-cost desk arm most learners start with
 FOREIGN = re.compile(r"[\u0400-\u04ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
 
 
@@ -89,9 +90,17 @@ def build(author: str, rows: list[dict], org: dict, today: date) -> Signal | Non
     # It must sound like a company, and either describe its data or have two people running it.
     if not COMPANY.search(name) or not (about or (org.get("numUsers") or 0) >= 2):
         return None
+    # A bare handle such as "vla-robot-sorting" means nobody filled in a name: usually a class or hobby project.
+    if re.fullmatch(r"[a-z0-9]+(?:[-_][a-z0-9]+)+", name):
+        return None
     if any(COPIED.search(r.get("description") or "") for r in rows):
         return None
+    if all(HOBBY_ARM.search(f"{r['id']} {r.get('description') or ''}") for r in rows):
+        return None
     kind = first["kind"]
+    if not about:
+        subject = re.sub(r"[-_]+", " ", first["id"].split("/")[-1])
+        about = f"Uploaded {len(rows)} robotics {kind}{'s' if len(rows) > 1 else ''}, starting with “{clean(subject, 60)}”."
     path = ("datasets/" if kind == "dataset" else "") + first["id"]
     newcomer = uploads <= len(rows)
     return Signal(
@@ -129,6 +138,6 @@ def describe(row: dict, name: str) -> str:
 
 
 def first_sentence(text: str) -> str:
-    """Dataset cards run into schemas and file sizes after a line or so."""
-    m = re.match(r".{40,200}?[.!?](?= [A-Z0-9]|$)", text)
-    return m.group(0) if m else clean(text, 200)
+    """Dataset cards run into schemas and file sizes, so keep a clean first sentence or nothing."""
+    m = re.match(r"[A-Z].{40,200}?[.!?](?= [A-Z0-9]|$)", text + ("" if text.endswith("…") else "."))
+    return "" if not m or re.search(r"[·|<>{}\[\]_]|->|https?:|\bv\d", m.group(0)) else m.group(0)

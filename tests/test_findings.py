@@ -63,7 +63,6 @@ def test_good_item(settings, http):
         ({"published_at": "2027-03-01"}, "future"),
         ({"published_at": "2026-01-01"}, "too old"),
         ({"company": "NVIDIA"}, "established"),
-        ({"card": "nope"}, "does not exist"),
     ],
 )
 def test_bad_items_are_rejected_with_a_reason(settings, http, change, reason):
@@ -136,3 +135,8 @@ def test_owner_linkedin_link_needs_a_name(http):
         links.from_text("https://www.linkedin.com/posts/abc", http, NOW)
     s = links.from_text("Company: Acme Robotics\nhttps://www.linkedin.com/posts/abc\nWe are out!", http, NOW)
     assert s.company == "Acme Robotics" and s.quote == "We are out!" and s.facts["unchecked"]
+
+
+def test_a_moved_card_does_not_waste_good_evidence(settings, http):
+    accepted, _, rejected = run(settings, http, GOOD | {"card": "gone"})
+    assert len(accepted) == 1 and not rejected and "card" not in accepted[0].facts

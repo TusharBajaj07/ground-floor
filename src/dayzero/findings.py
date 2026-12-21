@@ -98,9 +98,8 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
         raise ValueError("too old for this section")
     if settings.is_established(item.company):
         raise ValueError("established company")
+    # The card may have changed since Claude read the worksheet. The evidence still has to stand on its own.
     known = candidates.get(item.card or "")
-    if item.card and not known:
-        raise ValueError("refers to a card that does not exist")
     links = list(dict.fromkeys(([x_url(item.x_post)] if x_url(item.x_post) else []) + item.evidence))
     results = {u: verify(u, item.company, http) for u in links}
     good = [u for u, r in results.items() if r.ok]
@@ -137,7 +136,11 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
         country=clean(item.country, 60) or None,
         ids=ids,
         people=people,
-        facts={"unchecked": not good} | ({"label": "LinkedIn"} if "linkedin.com" in main else {}),
+        facts={
+            "unchecked": not good,
+        }
+        | ({"card": item.card} if known else {})
+        | ({"label": "LinkedIn"} if "linkedin.com" in main else {}),
     )
 
 
