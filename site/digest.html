@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% import "item.html" as x %}
-{% block title %}Day Zero, {{ d.day | longday }}{% endblock %}
+{% block title %}Early Word, {{ d.day | longday }}{% endblock %}
 {% block body %}
 <main id="main" class="page wrap">
 <h1>{{ 'The week to' if d.kind == 'weekly' else '' }} {{ d.day | longday }} {{ d.day.year }}</h1>

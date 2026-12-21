@@ -63,7 +63,7 @@ def markdown(cards: list[Card], page_url: str, note: str | None = None) -> str:
                 line += f" *{safe(c.why)}*"
             out.append(line)
         out.append("")
-    return "\n".join(out + [f"[Open Day Zero]({page_url})"])
+    return "\n".join(out + [f"[Open Early Word]({page_url})"])
 
 
 def safe(text: str) -> str:

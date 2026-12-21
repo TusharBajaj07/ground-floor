@@ -1,4 +1,4 @@
-# Day Zero: daily search
+# Early Word: daily search
 
 You find robotics and deep-tech companies that have just launched, and write short, plain descriptions.
 

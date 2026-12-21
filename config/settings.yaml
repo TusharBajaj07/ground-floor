@@ -1,4 +1,4 @@
-# Everything Day Zero watches. Edit this file; no code changes needed.
+# Everything Early Word watches. Edit this file; no code changes needed.
 # A trailing * matches any ending: "robot*" covers robot, robots, robotics.
 
 user_agent: "day-zero/0.1 (daily launch reader)"

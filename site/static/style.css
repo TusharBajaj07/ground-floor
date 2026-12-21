@@ -1,8 +1,8 @@
-@font-face { font-family: "Day Zero Text"; src: url(text.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Page Text"; src: url(text.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 :root { --ink: #161c2e; --muted: #596179; --line: #e2e6ee; --wash: #f5f7fa; --yellow: #ffc20e; --link: #2347c5; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: var(--ink); font: 400 1rem/1.5 "Day Zero Text", system-ui, sans-serif; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1rem/1.5 "Page Text", system-ui, sans-serif; }
 h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; } ul { list-style: none; }
 h1 { font-size: 1.625rem; font-weight: 700; line-height: 1.2; letter-spacing: -.018em; text-wrap: balance; }
 h2 { font-size: 1.125rem; font-weight: 700; } h3 { font-size: 1rem; font-weight: 700; }

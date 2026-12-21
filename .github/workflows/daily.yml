@@ -106,7 +106,7 @@ jobs:
           today=$(TZ=Asia/Kolkata date +%F)
           if [ -f messages/weekly.md ]; then
             { echo "@$OWNER"; echo; cat messages/weekly.md; } > w.md
-            gh issue create -R "$GITHUB_REPOSITORY" --title "Day Zero, week to $today" --body-file w.md --assignee "$OWNER"
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Early Word, week to $today" --body-file w.md --assignee "$OWNER"
           fi
           if [ -f messages/daily.md ]; then
             { echo "@$OWNER, new on $today:"; echo; cat messages/daily.md; } > d.md

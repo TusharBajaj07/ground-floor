@@ -1,10 +1,10 @@
-# Day Zero: High-Level Design (v1)
+# Early Word: High-Level Design (v1)
 
 Status: v1, December 2026. This describes what is built; section 14 lists what is still uncertain.
 
 ## 1. Purpose
 
-Day Zero is a daily reader for robotics and deep tech. It answers two questions:
+Early Word is a daily reader for robotics and deep tech. It answers two questions:
 
 1. **Who just launched?** Shown with the founder's own post or video.
 2. **Who looks about to launch?** Shown with the public clue that suggests it.
