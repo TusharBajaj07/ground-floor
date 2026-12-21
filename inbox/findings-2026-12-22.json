@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-22",
+ "searches": [
+  "\"today we're launching\" robotics startup December 2026",
+  "humanoid robot hand startup out of stealth December 2026",
+  "Bengaluru robotics startup unveils first robot December 2026",
+  "IIT OR IISc spinout deeptech startup launches first product December 2026",
+  "Hyderabad OR Pune startup unveils defence drone first demo December 2026",
+  "\"excited to share what we've been building\" robot site:linkedin.com India",
+  "chip startup emerges from stealth seed December 2026",
+  "new battery startup out of stealth first cells December 2026",
+  "factory automation OR machine tool startup out of stealth December 2026",
+  "satellite startup unveils first spacecraft out of stealth December 2026",
+  "\"we left our jobs to build\" robot now taking orders youtube",
+  "\"introducing\" robot data company launch x.com egocentric",
+  "Delhi OR Mumbai deep-tech startup out of stealth hardware December 2026",
+  "defence tech startup emerges from stealth December 2026",
+  "Inc42 OR Entrackr robotics startup seed December 2026 India",
+  "Indian startup emerges from stealth robotics chips space (Indian news sites)",
+  "introducing our first robot launch video (x.com, youtube.com)",
+  "Mumbai OR Pune OR Delhi startup launches first robot December 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Minoic Intelligence",
+   "section": "launched",
+   "card": "minoicintelligence",
+   "what": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+   "why": "Came out of stealth with $5.9M and says its system has already run equipment and quality control at quarries.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/",
+    "https://minoic-intelligence.reportablenews.com/pr/minoic-intelligence-comes-out-of-stealth-launches-an-ai-operator-to-run-industrial-plants"
+   ]
+  },
+  {
+   "company": "1AU",
+   "section": "launched",
+   "card": null,
+   "what": "Builds laser and microwave air-defence weapons on its own semiconductor chips.",
+   "why": "Left stealth with $325M and says it already holds several US government prime contracts; its CEO was technology chief at L3Harris.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://www.tectonicdefense.com/1au-emerges-with-325m-multiple-prime-contracts-and-some-game-changing-laser-tech/",
+    "https://www.businesswire.com/news/home/20261209458011/en/1AU-Emerges-from-Stealth-with-$325-Million-to-Deliver-Directed-Energy-Systems-for-U.S.-Defense"
+   ]
+  },
+  {
+   "company": "Persim Labs",
+   "section": "launched",
+   "card": "persimlabs",
+   "what": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+   "why": "Came out of stealth with $12M in seed funding led by Spark Capital; no product is on sale yet.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": "https://x.com/leo_chenghui/status/2133232181715796210",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://dealroom.co/news/182652-persim-labs-raises-12m-to-teach-robots-hand-skills-from-video/"
+   ]
+  },
+  {
+   "company": "Aktoria Robotics",
+   "section": "launched",
+   "card": "aktoriarobotics",
+   "what": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+   "why": "Raised a $6M seed led by Accel with Y Combinator, and says it is already profitable.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+    "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+   ]
+  },
+  {
+   "company": "Kara",
+   "section": "launched",
+   "card": "kara",
+   "what": "Grows diamond heat spreaders for AI and other high-performance chips, with diamond computing chips as the long-term goal.",
+   "why": "Announced an $8.2M seed led by Initialized and says it is shipping samples and has purchase orders.",
+   "published_at": "2026-12-14",
+   "website": null,
+   "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565",
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
+   ]
+  },
+  {
+   "company": "Aviern",
+   "section": "launched",
+   "card": "aviern",
+   "what": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
+   "why": "The Y Combinator company says it built and flew a scaled autonomous prototype in under two months.",
+   "published_at": "2026-12-11",
+   "website": null,
+   "x_post": "https://x.com/ycombinator/status/2131435373410836902",
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://interestingengineering.com/transportation/yc-backed-aviern-autonomous-cargo-aircraft",
+    "https://fondo.com/blog/aviern-is-building-cargo-planes-that-dont-need-a-pilot-onboard"
+   ]
+  },
+  {
+   "company": "Instinct Robotics",
+   "section": "launched",
+   "card": "instinctrobotics",
+   "what": "Makes an AI model that lets industrial robots grind parts they have not seen before, without CAD files or manual programming.",
+   "why": "Left stealth with $8M, founded by Carnegie Mellon robotics researchers, and says the system already runs in daily foundry production.",
+   "published_at": "2026-12-10",
+   "website": null,
+   "x_post": "https://x.com/weiyezha/status/2131087969486348660",
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://www.robotics247.com/article/instinct-robotics-launches-physical-ai-grinding-robots-for-high-mix-foundries"
+   ]
+  },
+  {
+   "company": "Reflection Robotics",
+   "section": "launched",
+   "card": "reflectionrobotics",
+   "what": "Makes a model that teaches existing factory robot arms precise assembly tasks from a single demonstration.",
+   "why": "Came out of stealth with a $12M seed; its founders did robotics and vision research at Nvidia and Meta.",
+   "published_at": "2026-12-09",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/",
+    "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/"
+   ]
+  },
+  {
+   "company": "Parallax Space",
+   "section": "launched",
+   "card": null,
+   "what": "Builds complete satellite constellations for governments and businesses that lack the in-house skills to do it.",
+   "why": "Left stealth having already flown hardware on two SpaceX rideshare missions; founders previously worked at Rocket Lab, Apex and Northrop Grumman.",
+   "published_at": "2026-12-03",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/",
+    "https://cyprusshippingnews.com/2026/12/09/parallax-space-emerges-from-stealth-following-successful-launches-on-spacex-transporter-17-and-transporter-18/"
+   ]
+  },
+  {
+   "company": "Mirdain Systems",
+   "section": "launched",
+   "card": "mirdainsystems",
+   "what": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
+   "why": "Taking deposits for a roughly $3,000 printer it expects to ship by March 2027.",
+   "published_at": "2026-12-03",
+   "website": null,
+   "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://3dprinting.com/news/mirdain-takes-reservations-for-the-mirdain-one-autonomous-3d-printer/"
+   ]
+  },
+  {
+   "company": "Proception",
+   "section": "launched",
+   "card": "proception",
+   "what": "Sells Pro-1, a two-armed robot built around its own dexterous hands.",
+   "why": "Pro-1 is priced at $65,000 with two hands, which the company also sells separately; launch lifting demos were teleoperated.",
+   "published_at": "2026-12-01",
+   "website": null,
+   "x_post": "https://x.com/JayLiStanford/status/2127810082020954478",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+    "https://www.humanoidsdaily.com/news/proception-pro-1-robot-shipping-price-interview"
+   ]
+  },
+  {
+   "company": "Oraqon Labs",
+   "section": "launched",
+   "card": "oraqonlabs",
+   "what": "Makes optical sensing systems that use AI to detect, classify and track objects for defence.",
+   "why": "Left stealth with a $23M seed after its technology was deployed on Israel's northern border.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": null,
+   "country": "Israel",
+   "people": [],
+   "evidence": [
+    "https://www.ynetnews.com/business/article/sytd0ajjxe",
+    "https://dealroom.co/news/177148-oraqon-labs-raises-23m-seed-to-detect-drones-that-jam-radar-misses/"
+   ]
+  },
+  {
+   "company": "Rhem Labs",
+   "section": "launched",
+   "card": "rhemlabs",
+   "what": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
+   "why": "Opened a free US beta, with first deliveries targeted for 2027 at $15,000 to $20,000; its capabilities are not independently verified.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": "https://x.com/jacobshenn/status/2127447642456371452",
+   "country": "United States",
+   "people": [],
+   "evidence": [
+    "https://fondo.com/blog/rhem-labs-wants-its-home-robot-to-help-with-caregiving",
+    "https://www.originofbots.com/news/rhosie-the-home-care-robot-with-no-one-at-the-controls-opens-a-free-us-beta-ahead-of-its-2027-debut"
+   ]
+  },
+  {
+   "company": "Verne Robotics",
+   "section": "launched",
+   "card": "vernerobotics",
+   "what": "Makes Ardan, a wheeled two-armed work robot that learns tasks from workers' demonstrations.",
+   "why": "Told Forbes it will lease the robot for under $8 an hour of use; wider deliveries are expected in 2027.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": "https://x.com/VerneRobotics/status/2127417389834740215",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://runtimewire.com/article/startup-spotlight-verne-robotics-rents-robot-labor-by-the-hour"
+   ]
+  },
+  {
+   "company": "April Robotics",
+   "section": "launched",
+   "card": "aprilrobotics",
+   "what": "Sells sensor gloves and software that teach a robot arm an industrial task from one human demonstration.",
+   "why": "A team of three that began taking orders within about eight months, on a $575,000 seed; no performance figures are published.",
+   "published_at": "2026-11-26",
+   "website": null,
+   "x_post": "https://x.com/april_robotics/status/2125880141888774389",
+   "country": "Switzerland",
+   "people": [],
+   "evidence": [
+    "https://glitchwire.com/news/april-robotics-ships-sensorized-gloves-and-transfer-system-for-one-shot-robot-tr/"
+   ]
+  },
+  {
+   "company": "Lute",
+   "section": "launched",
+   "card": "lute",
+   "what": "Builds robot AI models that use touch as well as vision, for retail and warehouse work.",
+   "why": "Raised $20M across pre-seed and seed; its CEO was previously head of AI at PolyAI and co-founded K-Scale Labs.",
+   "published_at": "2026-11-25",
+   "website": null,
+   "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722",
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/",
+    "https://unite.ai/lute-raises-20m-across-pre-seed-and-seed-to-scale-physical-ai"
+   ]
+  },
+  {
+   "company": "Embo",
+   "section": "launched",
+   "card": "embo",
+   "what": "Building a single world model, pretrained on internet video, to act as the brain for humanoid robots.",
+   "why": "Raised a $110M seed led by Andreessen Horowitz with Nvidia taking part, though no robot results are public yet.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "people": [],
+   "evidence": [
+    "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/",
+    "https://unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Callosum",
+   "reason": "came out of stealth in February 2026; this is a later product release"
+  },
+  {
+   "company": "Flexion",
+   "reason": "founded 2024; raised a $50M Series A in November 2025"
+  },
+  {
+   "company": "Dedalus Labs",
+   "reason": "cloud virtual machines for software agents, not hardware, chips or robot models"
+  },
+  {
+   "company": "End User",
+   "reason": "a video game, not a company making hardware, chips, data or models"
+  },
+  {
+   "company": "Samna",
+   "reason": "still in stealth; press reports of fundraising, no launch"
+  }
+ ]
+}
