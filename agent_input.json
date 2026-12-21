@@ -1,22 +1,53 @@
 {
  "candidates": {
+  "1au": {
+   "clue": "Found by Claude's web search",
+   "company": "1AU",
+   "day": "2026-12-16",
+   "ids": {},
+   "links": [
+    "https://www.tectonicdefense.com/1au-emerges-with-325m-multiple-prime-contracts-and-some-game-changing-laser-tech/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Builds laser and microwave air-defence weapons on its own semiconductor chips.",
+   "x_post": null
+  },
   "aktoriarobotics": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Aktoria Robotics",
    "day": "2026-12-16",
    "ids": {
     "x_status": "2133022647214895243"
    },
    "links": [
+    "https://x.com/karanwalia_ai/status/2133022647214895243",
     "https://www.launchvideo.com/directory/aktoria-robotics",
     "https://doomers.ai/launches/aktoria-robotics",
     "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
    "section": "launched",
-   "summary": "Builds data infrastructure for robotics labs and deployed robot operators",
+   "summary": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
    "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+  },
+  "amazonfrontierairobotics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Amazon Frontier AI & Robotics",
+   "day": "2026-12-15",
+   "ids": {
+    "hf": "amazon-far"
+   },
+   "links": [
+    "https://huggingface.co/Amazon-FAR/Ora-BF16"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 3 robotics models, starting with “Ora BF16”.",
+   "x_post": null
   },
   "antropirobotics": {
    "clue": "Launch video on X",
@@ -59,47 +90,32 @@
     "x_status": "2125880141888774389"
    },
    "links": [
+    "https://x.com/april_robotics/status/2125880141888774389",
     "https://doomers.ai/launches/april-robotics"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "In under 6 months, we built a way to teach any robot a task by doing it once with your own hands. 🧤🤖 Today we're launching April Gloves and unveiling April Transfer.",
    "section": "launched",
-   "summary": "",
+   "summary": "Sells sensor gloves and software that teach a robot arm an industrial task from one human demonstration.",
    "x_post": "https://x.com/april_robotics/status/2125880141888774389"
   },
   "aviern": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Aviern",
    "day": "2026-12-11",
    "ids": {
     "x_status": "2131435373410836902"
    },
    "links": [
+    "https://x.com/ycombinator/status/2131435373410836902",
     "https://www.launchvideo.com/directory/aviern-2",
     "https://doomers.ai/launches/aviern-almost-american-lives"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck. Aviern (F26) is building unmanned cargo planes to fly freight to those smaller airports, and to resupply the military where…",
    "section": "launched",
-   "summary": "Unmanned cargo planes that fly freight to smaller airports and military bases",
+   "summary": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
    "x_post": "https://x.com/ycombinator/status/2131435373410836902"
-  },
-  "callosum": {
-   "clue": "Launch video on X",
-   "company": "Callosum",
-   "day": "2026-12-16",
-   "ids": {
-    "x_status": "2133219498727444807"
-   },
-   "links": [
-    "https://www.launchvideo.com/directory/callosum",
-    "https://doomers.ai/launches/callosum"
-   ],
-   "needs_writing": true,
-   "quote": "Today we are introducing Arbor. Arbor is built to make compute orders of magnitude more efficient and productive than it has ever been. It gets more from the chips you already run, and unlocks the full potential of the next generation of advanced heterogeneous chips. It gives…",
-   "section": "launched",
-   "summary": "Makes existing chips more productive and unlocks next-generation heterogeneous chips",
-   "x_post": "https://x.com/CallosumAI/status/2133219498727444807"
   },
   "chirp": {
    "clue": "Launch video on X",
@@ -117,21 +133,23 @@
    "summary": "Aims to expand US industrial capacity for embodied AI platforms",
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
-  "cleanslaterobotics": {
-   "clue": "US fundraise filing",
-   "company": "Cleanslate Robotics, Inc.",
-   "day": "2026-11-25",
+  "embo": {
+   "clue": "Launch post on X",
+   "company": "Embo",
+   "day": "2026-11-23",
    "ids": {
-    "cik": "2166655"
+    "x_status": "2127454824325410938"
    },
    "links": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
+    "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/",
+    "https://doomers.ai/launches/embo-cortex-model-cortex",
+    "https://doomers.ai/launches/embo"
    ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
-   "x_post": null
+   "needs_writing": false,
+   "quote": "Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world's largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions.",
+   "section": "launched",
+   "summary": "Building a single world model, pretrained on internet video, to act as the brain for humanoid robots.",
+   "x_post": "https://x.com/danijar/status/2127454824325410938"
   },
   "ergodexai": {
    "clue": "Added to YC's directory",
@@ -166,23 +184,6 @@
    "summary": "Uploaded 1 robotics dataset, starting with “LotusTea”.",
    "x_post": null
   },
-  "flexion": {
-   "clue": "Launch video on X",
-   "company": "Flexion",
-   "day": "2026-12-03",
-   "ids": {
-    "x_status": "2128534739661255030"
-   },
-   "links": [
-    "https://www.launchvideo.com/directory/flexion",
-    "https://doomers.ai/launches/flexion"
-   ],
-   "needs_writing": true,
-   "quote": "Introducing FUSE, a new paradigm of robot learning. FUSE trains robots using RL in simulation and achieves 96%+ accuracy on real world tasks at hundredths of the cost of existing methods. We’ve deployed over a dozen robot embodiments across several Fortune 500 customers…",
-   "section": "launched",
-   "summary": "Trains robots with simulation RL, reaching 96%+ accuracy on real-world tasks",
-   "x_post": "https://x.com/FlexionAI/status/2128534739661255030"
-  },
   "generalintelligencelabs": {
    "clue": "Launch post on X",
    "company": "General Intelligence Labs",
@@ -200,20 +201,21 @@
    "x_post": "https://x.com/gi_labs/status/2128993154947064023"
   },
   "instinctrobotics": {
-   "clue": "Reported leaving stealth",
+   "clue": "Launch post on X",
    "company": "Instinct Robotics",
    "day": "2026-12-10",
    "ids": {
     "x_status": "2131087969486348660"
    },
    "links": [
+    "https://x.com/weiyezha/status/2131087969486348660",
     "https://bsky.app/profile/robotics.biz/post/3n4fwobfans2p",
     "https://doomers.ai/launches/instinct-robotics"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "We're three Carnegie Mellon PhDs and a robotics professor who spent the last 8 years building physical AI. Today, we're coming out of stealth with $8M in funding to introduce Instinct Robotics. The world’s first physical AI model that can teach an industrial robot how to work…",
    "section": "launched",
-   "summary": "Instinct Robotics is out of stealth with $8M for InstinctGrind, AI that teaches a robot to grind an unseen casting in under 10 minutes, no CAD, no programming.",
+   "summary": "Makes an AI model that lets industrial robots grind parts they have not seen before, without CAD files or manual programming.",
    "x_post": "https://x.com/weiyezha/status/2131087969486348660"
   },
   "intelligence": {
@@ -233,21 +235,21 @@
    "x_post": null
   },
   "kara": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Kara",
    "day": "2026-12-14",
    "ids": {
     "x_status": "2132534683472900565"
    },
    "links": [
+    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
     "https://www.launchvideo.com/directory/kara",
-    "https://doomers.ai/launches/kara",
-    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    "https://doomers.ai/launches/kara"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today, we’re announcing our $8.2M seed round, led by @Initialized, with participation from @ycombinator, and angels like @paulg, @MattBellamy, and @JasonMiller to build the future of computing with diamond. For over half a century, silicon has been the foundation of modern…",
    "section": "launched",
-   "summary": "Builds future computing hardware using diamond instead of silicon",
+   "summary": "Grows diamond heat spreaders for AI and other high-performance chips, with diamond computing chips as the long-term goal.",
    "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
   },
   "krateosky": {
@@ -272,26 +274,28 @@
     "x_status": "2125609202378821722"
    },
    "links": [
+    "https://x.com/pfbudzianowski/status/2125609202378821722",
     "https://doomers.ai/launches/lute"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
    "section": "launched",
-   "summary": "",
+   "summary": "Builds robot AI models that use touch as well as vision, for retail and warehouse work.",
    "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
   },
   "minoicintelligence": {
    "clue": "Reported leaving stealth",
    "company": "Minoic Intelligence",
-   "day": "2026-12-19",
+   "day": "2026-12-17",
    "ids": {},
    "links": [
+    "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/",
     "https://bsky.app/profile/robotics.biz/post/3n4zarlbgck27"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "$5.9M to run the whole quarry: Minoic Intelligence is out of stealth. Its Super Operator already ran heavy equipment on production shifts, coordinating machines sites already own. The wedge is plant-wide autonomy, not a new robot.",
+   "summary": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
    "x_post": null
   },
   "mirdainsystems": {
@@ -302,12 +306,13 @@
     "x_status": "2128534690630193366"
    },
    "links": [
+    "https://x.com/hasnainbaig06/status/2128534690630193366",
     "https://doomers.ai/launches/mirdain-systems"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today we're launching Mirdain Systems backed by @ycombinator (W27) and @fdotinc: a fully autonomous 3D printer, made in America. Give it any model and it handles slicing, monitors for defects, and adjusts the print in real time. When it’s done, it removes the finished parts,",
    "section": "launched",
-   "summary": "",
+   "summary": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
    "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366"
   },
   "mondiorobotics": {
@@ -376,6 +381,20 @@
    "quote": "",
    "section": "launched",
    "summary": "Embodied super-intelligence that learns and behaves like humans",
+   "x_post": null
+  },
+  "oraqonlabs": {
+   "clue": "Found by Claude's web search",
+   "company": "Oraqon Labs",
+   "day": "2026-11-30",
+   "ids": {},
+   "links": [
+    "https://www.ynetnews.com/business/article/sytd0ajjxe"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes optical sensing systems that use AI to detect, classify and track objects for defence.",
    "x_post": null
   },
   "paper-2612.23820": {
@@ -826,6 +845,20 @@
    "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper…",
    "x_post": null
   },
+  "parallaxspace": {
+   "clue": "Found by Claude's web search",
+   "company": "Parallax Space",
+   "day": "2026-12-03",
+   "ids": {},
+   "links": [
+    "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Builds complete satellite constellations for governments and businesses that lack the in-house skills to do it.",
+   "x_post": null
+  },
   "persimlabs": {
    "clue": "Launch post on X",
    "company": "Persim Labs",
@@ -834,12 +867,13 @@
     "x_status": "2133232181715796210"
    },
    "links": [
+    "https://x.com/leo_chenghui/status/2133232181715796210",
     "https://doomers.ai/launches/persim-labs"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today, @PersimLabs is coming out of stealth. We’ve built the most precise human-to-simulation engine, and as a result, can perform highly dexterous tasks including playing piano, pipetting, and screwing in a lightbulb. A few months ago, we started with a vision to bring…",
    "section": "launched",
-   "summary": "",
+   "summary": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
    "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
   },
   "phaserobotics": {
@@ -859,21 +893,38 @@
    "summary": "Small precision actuators for robot hands",
    "x_post": null
   },
+  "physicalai2026toyblockscollection_nchu": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Physical AI 2026 Toy Blocks Collection_NCHU",
+   "day": "2026-12-17",
+   "ids": {
+    "hf": "physical-ai26-toy-blocks"
+   },
+   "links": [
+    "https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-bluelift-20261217"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 2 robotics models, starting with “toy blocks act bluelift 20261217”.",
+   "x_post": null
+  },
   "proception": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Proception",
    "day": "2026-12-01",
    "ids": {
     "x_status": "2127810082020954478"
    },
    "links": [
+    "https://x.com/JayLiStanford/status/2127810082020954478",
     "https://www.launchvideo.com/directory/proception",
     "https://doomers.ai/launches/proception"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Five months ago, we shipped our first ProHands. The #1 question since: \"Love the hands. Can we get them on a robot?\" Meet Pro-1. A two-armed robot built around what matters most: the hands.",
    "section": "launched",
-   "summary": "A two-armed robot built around dexterous hands",
+   "summary": "Sells Pro-1, a two-armed robot built around its own dexterous hands.",
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
   },
   "rebeldotrobotics": {
@@ -898,12 +949,13 @@
    "day": "2026-12-09",
    "ids": {},
    "links": [
+    "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/",
     "https://bsky.app/profile/robotics.biz/post/3n4aw5vehw22g"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Reflection Robotics came out of stealth with RM-1, a model that teaches factory arms tasks from one demonstration.",
+   "summary": "Makes a model that teaches existing factory robot arms precise assembly tasks from a single demonstration.",
    "x_post": null
   },
   "rek": {
@@ -931,12 +983,13 @@
     "x_status": "2127447642456371452"
    },
    "links": [
+    "https://fondo.com/blog/rhem-labs-wants-its-home-robot-to-help-with-caregiving",
     "https://doomers.ai/launches/rhem-labs"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Companies are selling human labor disguised as robots. Meet Rhosie, the world's first autonomous care robot. If a human ever pilots Rhosie, she's yours for free.",
    "section": "launched",
-   "summary": "",
+   "summary": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
    "x_post": "https://x.com/jacobshenn/status/2127447642456371452"
   },
   "roaddataai": {
@@ -955,19 +1008,136 @@
    "summary": "Continuous Driving (LeRobot) Real-world continuous dashcam driving through New York City in the rain, as a LeRobot dataset pairing each camera frame with the car's speed and turn rate.",
    "x_post": null
   },
-  "samna": {
-   "clue": "Reported leaving stealth",
-   "company": "Samna",
-   "day": "2026-12-14",
+  "round-astrmintelligencelabs": {
+   "clue": "Funding news",
+   "company": "ASTRM Intelligence Labs",
+   "day": "2026-12-15",
    "ids": {},
    "links": [
-    "https://bsky.app/profile/hamzafaisal.bsky.social/post/3n4lxanaam227",
-    "https://paktechstan.com/article/graphcore-s-co-founder-is-back-with-samna-a-stealth-startup-to-wire-1-000-ai-chips-into-one-pod"
+    "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
    ],
    "needs_writing": true,
    "quote": "",
-   "section": "launched",
-   "summary": "Graphcore's founder sold his chip company to SoftBank. Now he's back — not with a chip, but with optical wiring to link 1,000+ AI chips in one pod. Samna is stealth, seeking hundreds of millions.",
+   "section": "money",
+   "summary": "Bengaluru-based defence technology startup ASTRM Intelligence Labs has raised $8.3 million in a funding round led by Elevation Capital, with participation from Mukesh Bansal’s Meraki Labs. The fresh…",
+   "x_post": null
+  },
+  "round-dynolt": {
+   "clue": "Funding news",
+   "company": "Dynolt",
+   "day": "2026-12-16",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Bengaluru-based power electronics design and manufacturing startup Dynolt has raised $5 million in a pre-Series A funding round led by existing investor Transition VC. The round comprises a mix of…",
+   "x_post": null
+  },
+  "round-mecka": {
+   "clue": "Launch post on X",
+   "company": "Mecka",
+   "day": "2026-12-08",
+   "ids": {
+    "x_status": "2130358491034554688"
+   },
+   "links": [
+    "https://doomers.ai/launches/mecka"
+   ],
+   "needs_writing": true,
+   "quote": "Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever…",
+   "section": "money",
+   "summary": "",
+   "x_post": "https://x.com/joshavata/status/2130358491034554688"
+  },
+  "round-nuvacore": {
+   "clue": "Launch post on X",
+   "company": "NUVACORE",
+   "day": "2026-11-30",
+   "ids": {
+    "x_status": "2127387663217074234"
+   },
+   "links": [
+    "https://doomers.ai/launches/nuvacore-series-a"
+   ],
+   "needs_writing": true,
+   "quote": "Today we're sharing that NUVACORE is finalizing a Series A of over $200M, valuing the company in excess of $2.2B upon closing, to build next-gen CPU technology for the agentic AI era. Grateful to @coatuemgmt for leading the round and @arm for their planned investment.",
+   "section": "money",
+   "summary": "",
+   "x_post": "https://x.com/NUVACOREAI/status/2127387663217074234"
+  },
+  "round-primeminute": {
+   "clue": "Funding news",
+   "company": "Prime Minute",
+   "day": "2026-12-11",
+   "ids": {},
+   "links": [
+    "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+   "x_post": null
+  },
+  "round-spacerelays": {
+   "clue": "Funding news",
+   "company": "SpaceRelays",
+   "day": "2026-12-16",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Spacetech startup SpaceRelays has raised Rs 8.58 crore in a pre-seed funding round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also participated in the round. The fresh…",
+   "x_post": null
+  },
+  "round-terrafirma": {
+   "clue": "Launch post on X",
+   "company": "TerraFirma",
+   "day": "2026-12-01",
+   "ids": {
+    "x_status": "2127803329870807143"
+   },
+   "links": [
+    "https://doomers.ai/launches/terrafirma-series-b"
+   ],
+   "needs_writing": true,
+   "quote": "Today, TerraFirma is announcing a $290M Series B at a $2.9B valuation, led by @felicis. This is not a science experiment. Robotic construction is already working at scale: - 80+ robotic machines deployed, with 100+ more on the way - 18+ contracts completed or underway across…",
+   "section": "money",
+   "summary": "",
+   "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
+  },
+  "round-unmannd": {
+   "clue": "Funding news",
+   "company": "Unmannd",
+   "day": "2026-12-15",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Defence technology startup Unmannd has raised Rs 47.65 crore or approximately $5.2 million in a seed funding round led by an existing investor Accel with participation from existing from Speciale…",
+   "x_post": null
+  },
+  "round-worldmechanics": {
+   "clue": "Funding news",
+   "company": "World Mechanics",
+   "day": "2026-12-09",
+   "ids": {},
+   "links": [
+    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
    "x_post": null
   },
   "se3labs": {
@@ -1042,12 +1212,13 @@
     "x_status": "2127417389834740215"
    },
    "links": [
+    "https://x.com/VerneRobotics/status/2127417389834740215",
     "https://doomers.ai/launches/verne-robotics"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Meet Ardan, a robot built for the work that keeps businesses running. Designed to feel welcome everywhere that work happens. A robot you’ll want to hug.",
    "section": "launched",
-   "summary": "",
+   "summary": "Makes Ardan, a wheeled two-armed work robot that learns tasks from workers' demonstrations.",
    "x_post": "https://x.com/VerneRobotics/status/2127417389834740215"
   },
   "xenserobotics": {
