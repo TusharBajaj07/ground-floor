@@ -1577,46 +1577,6 @@
   "x_post": null
  },
  {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "Physical AI 2026 Toy Blocks Collection_NCHU",
-  "country": null,
-  "day": "2026-12-17",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-bluelift-20261217"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Physical AI 2026 Toy Blocks Collection_NCHU is sharing robotics models",
-  "id": "physicalai2026toyblockscollection_nchu",
-  "ids": {
-   "hf": "physical-ai26-toy-blocks"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Dec 2026"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 2 robotics models, starting with “toy blocks act bluelift 20261217”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
   "clue": "US fundraise filing",
   "company": "Anyo Robotics Inc.",
   "country": "Dover, DE, USA",
@@ -1738,46 +1698,6 @@
  },
  {
   "clue": "Shared robotics data on Hugging Face",
-  "company": "Amazon Frontier AI & Robotics",
-  "country": null,
-  "day": "2026-12-15",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/Amazon-FAR/Ora-BF16"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Amazon Frontier AI & Robotics is sharing robotics models",
-  "id": "amazonfrontierairobotics",
-  "ids": {
-   "hf": "amazon-far"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Sep 2025"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 3 robotics models, starting with “Ora BF16”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
   "company": "SE3 Labs",
   "country": null,
   "day": "2026-12-15",
@@ -1809,6 +1729,46 @@
   "round": null,
   "section": "about_to_launch",
   "summary": "Uploaded 2 robotics datasets, starting with “real robodojo eval gpt 6 3 astra zeroshot”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "US fundraise filing",
+  "company": "Cleanslate Robotics, Inc.",
+  "country": "Hoffman Estates, IL, USA",
+  "day": "2026-11-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "US Form D filing",
+    "source": "formd",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Cleanslate Robotics, Inc. filed notice of a private fundraise",
+  "id": "cleanslaterobotics",
+  "ids": {
+   "cik": "2166655"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "fundraise filing"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: filed a first notice of a private fundraise"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
   "topics": [
    "Robotics"
   ],
