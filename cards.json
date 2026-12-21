@@ -169,7 +169,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/karanwalia_ai/status/2133022647214895243"
    },
@@ -236,7 +236,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/leo_chenghui/status/2133232181715796210"
    },
@@ -416,7 +416,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "techcrunch.com",
     "source": "agent",
     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
    },
@@ -523,7 +523,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/ycombinator/status/2131435373410836902"
    },
@@ -579,7 +579,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/weiyezha/status/2131087969486348660"
    },
@@ -720,7 +720,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/hasnainbaig06/status/2128534690630193366"
    },
@@ -842,7 +842,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/JayLiStanford/status/2127810082020954478"
    },
@@ -944,7 +944,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/VerneRobotics/status/2127417389834740215"
    },
@@ -1066,7 +1066,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/april_robotics/status/2125880141888774389"
    },
@@ -1114,7 +1114,7 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Claude web search",
+    "label": "X post",
     "source": "agent",
     "url": "https://x.com/pfbudzianowski/status/2125609202378821722"
    },
