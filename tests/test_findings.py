@@ -152,3 +152,10 @@ def test_funding_is_kept_only_when_the_page_says_it(settings, http, monkeypatch)
     assert s.round.lead is None
     accepted, _, rejected = run(settings, http, money | {"raised": {"amount": "$2M"}})
     assert not accepted and "amount" in rejected[0]["reason"]
+
+
+@pytest.mark.parametrize("amount", ["Rs 77 crore", "₹77 crore", "Rs. 77 crore"])
+def test_rupee_amounts_are_accepted(settings, http, monkeypatch, amount):
+    monkeypatch.setattr(findings, "verify", lambda *a: findings.Result(ok=True, text="Acme Robotics raised INR 77 crore"))
+    (s,), _, _ = run(settings, http, GOOD | {"section": "money", "raised": {"amount": amount}})
+    assert s.round.amount == amount

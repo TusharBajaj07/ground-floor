@@ -36,7 +36,7 @@ class Who(Strict):
 
 
 class Raised(Strict):
-    amount: str = Field(pattern=r"^(?:\$|₹|€|£)[\d.,]+ ?(?:K|M|B|crore|lakh)?$")
+    amount: str = Field(pattern=r"^(?:\$|₹ ?|Rs\.? ?|€|£)[\d.,]+ ?(?:K|M|B|crore|lakh)?$")
     round_type: str | None = Field(None, max_length=30)
     lead: str | None = Field(None, max_length=80)
 
@@ -122,7 +122,7 @@ def accept(item: Item, settings: Settings, http: Http, now: datetime, candidates
     ]
     raised = None
     if item.raised:  # only a figure and an investor that a page we opened also gives
-        figure = re.sub(r"[^\d.]", "", item.raised.amount)
+        figure = re.sub(r"[^\d.]", "", item.raised.amount).strip(".")
         if re.search(rf"(?<![\d.]){re.escape(figure)}(?![\d]|\.\d)", seen_text):
             lead = clean(item.raised.lead, 80)
             raised = Round(
