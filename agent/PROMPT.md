@@ -20,7 +20,9 @@ Look for **the founder's own post or video, or the company's launch page**, from
 - Places: at least 4 searches aimed at India (Bengaluru, Mumbai, Delhi, Hyderabad, Pune, IIT and IISc spinouts)
 - Sites: some searches limited to linkedin.com, x.com and youtube.com, some open
 
-Use web search only. Never log in to anything, and never open LinkedIn pages directly.
+Search first, then open pages. If pages won't open here, rely on search results that name the company, say so at the end, and still cover every section.
+
+Never log in to anything, and never open LinkedIn pages directly.
 
 **Keep** a company only if all are true: it launched or first showed its product in the last 30 days, it is young (roughly two years or less, seed stage or earlier, or just out of stealth), and it makes something physical or the chips, data or models behind it.
 

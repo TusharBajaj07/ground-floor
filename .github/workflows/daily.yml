@@ -38,7 +38,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.again.outputs.page_url }}
     steps:
       # Always run code from main. A findings branch supplies one data file and nothing else.
       - uses: actions/checkout@v4
@@ -76,6 +76,7 @@ jobs:
             if [ -n "$file" ]; then git show "FETCH_HEAD:$file" | head -c 250000 > inbox/findings.json; fi
           fi
       - name: Publish
+        id: publish
         run: >
           uv run --no-dev dayzero publish --out public --messages messages --findings inbox/findings.json
           --repo-url "https://github.com/${{ github.repository }}"
@@ -89,7 +90,15 @@ jobs:
           path: public
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub sometimes can't see an upload it accepted a second ago.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: again
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
       - name: Send digests
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }} # a failed deploy must not lose the note
         env:
           OWNER: ${{ github.repository_owner }}
         run: |
