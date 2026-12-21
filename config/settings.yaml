@@ -12,6 +12,15 @@ topics:
   Energy: ["battery", "batteries", "nuclear", "fusion", "grid", "solar", "geothermal"]
   Manufacturing: ["manufacturing", "factories", "robotic factory", "cnc", "machining", "industrial automation"]
 
+# The site's sections, in order. Papers always follow the live ones. A section that
+# isn't live says "Coming soon"; its companies are still collected, just not shown.
+sectors:
+  - {name: Robotics, topics: [Robotics, Drones], live: true}
+  - {name: Chips, topics: [Chips]}
+  - {name: Space, topics: [Space]}
+  - {name: Defence, topics: [Defence]}
+  - {name: Energy, topics: [Energy]}
+
 # Phrases sent to the launch-video directory's search, with the current month added.
 launch_queries: ["robotics", "humanoid robot", "robot hardware India", "drone", "semiconductor chip", "satellite space", "defense hardware", "manufacturing factory", "battery energy hardware", "physical AI", "out of stealth robotics"]
 

@@ -163,8 +163,9 @@ View counts are shown but never scored, because low-view launches are the ones o
 
 ## 8. What the reader sees
 
-- **Sections:** Just launched, Raised, Not out yet, Papers. Launches are grouped by day.
-- **Filters:** India and topic.
+- **Sections:** Robotics (just launched, just raised, not out yet) and Papers are live. Chips, Space, Defence and Energy say "Coming soon": their companies are collected and appear in the digests, but are not shown on the front page. `sectors` in the settings turns a section on.
+- **Belt:** the last 30 days of launches as boxes on a conveyor. A robot arm picks up the one being read. It is a way to browse; the list below holds the same items for keyboards, screen readers and visits without scripts.
+- **Filters:** India, and launches with a post to watch.
 - **Card:** name, what it does, video or post, people, clue, reason, sources, dates.
 - **Videos:** a still image that loads the X post only when clicked. This keeps the page fast and avoids loading X's scripts for every visitor.
 - **Footer pages:** source health, scorecard, past digests.

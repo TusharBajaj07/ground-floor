@@ -10,6 +10,7 @@ import pytest
 from dayzero import collect, publish
 from dayzero import http as http_mod
 from dayzero.http import Http
+from dayzero.models import Card, Section
 from dayzero.scorecard import same
 from dayzero.store import Store
 
@@ -140,3 +141,15 @@ def test_page_escapes_hostile_text(store, settings, fx, tmp_path):
 
 def test_scorecard_names():
     assert same("Embo", "Embo AI") and same("Persim Labs", "Persim Labs") and not same("Enact", "Ena")
+
+
+def test_only_live_sections_show_companies(store, settings, tmp_path):
+    from dayzero import render
+
+    def card(name, topic, section=Section.LAUNCHED):
+        return Card(id=name.lower(), section=section, company=name, headline=name, day=DAY1.date(), clue="Launch post", topics=[topic])
+
+    render.site(tmp_path / "p", store, [card("Armco", "Robotics"), card("Dieco", "Chips")], settings, DAY1, REPO)
+    page = (tmp_path / "p/index.html").read_text()
+    assert "Armco" in page and "Dieco" not in page and page.count("Coming soon") == 4
+    assert "Dieco" in (tmp_path / "p/cards.json").read_text()  # still collected

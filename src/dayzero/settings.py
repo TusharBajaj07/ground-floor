@@ -18,11 +18,20 @@ class Limits(BaseModel):
     org_lookups_per_run: int = 80
 
 
+class Sector(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    name: str
+    topics: list[str]
+    live: bool = False
+
+
 class Settings(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     user_agent: str
     topics: dict[str, list[str]]
+    sectors: list[Sector]
     launch_queries: list[str]
     hn_queries: list[str]
     stealth_queries: list[str]

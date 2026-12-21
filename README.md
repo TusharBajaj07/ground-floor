@@ -1,6 +1,6 @@
 # Day Zero
 
-Robotics and deep-tech companies on the day they come out, and some that haven't yet.
+New robotics companies on the day they launch, and some that haven't yet. Chips, space, defence and energy are coming next.
 
 **Live page: https://tusharbajaj07.github.io/day-zero/**
 
@@ -74,7 +74,7 @@ Spotted something while scrolling? Open an issue titled "Add" with the link. Onl
 
 ## Credits
 
-Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. Fonts: Schibsted Grotesk and Newsreader, under the SIL Open Font License (`site/static/OFL-*.txt`).
+Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. The fonts are trimmed, renamed copies of Hubot Sans and Mona Sans, under the SIL Open Font License (`site/static/OFL-*.txt`).
 
 If you're listed and would rather not be, [open an issue](https://github.com/TusharBajaj07/day-zero/issues/new).
 

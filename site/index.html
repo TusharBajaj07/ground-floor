@@ -1,46 +1,51 @@
 {% extends "base.html" %}
 {% import "item.html" as x %}
-{% block title %}Day Zero: who just launched in robotics and deep tech{% endblock %}
+{% block title %}Day Zero: new robotics companies, the day they launch{% endblock %}
 {% block body %}
-<header class="mast"><div class="wrap">
-<h1>Day Zero</h1>
-<p>Robotics and deep-tech companies on the day they come out, and some that haven't yet.</p>
+<div class="hero"><div class="wrap">
+<h1>New robotics companies, on day zero.</h1>
+<p>Who launched, in the founder's own post or video. Newest first, never ranked by views.</p>
+</div>
+<div id="stage" class="stage" data-today="{{ today }}" hidden><svg aria-hidden="true"></svg></div>
+<div class="deck"><div class="wrap">
+<div id="caption" class="caption" hidden><div class="step"><button id="older" type="button" aria-label="Older launch"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6"/></svg></button><button id="newer" type="button" aria-label="Newer launch"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6"/></svg></button></div>
+<p><strong></strong><span></span></p><a href="#robotics">Read more</a></div>
 <p class="status">Updated {{ now | longday }}, {{ now.strftime('%H:%M') }} India time.
 {% if first_edition %} This is the first edition, so nothing is marked new yet.{% elif n_new %} {{ n_new }} new since yesterday.{% else %} Nothing new since yesterday.{% endif %}
 {% if failed %} Could not reach {{ failed | join(', ') }} today.{% endif %}
 {% if not agent or agent.date != today | string %} Claude's web search hasn't reported today, so some descriptions are the companies' own.{% endif %}</p>
-</div></header>
-<div class="bar-hold"><div class="wrap bar">
-<nav aria-label="Sections"><a href="#launched">Just launched</a><a href="#raised">Raised</a><a href="#under">Not out yet</a><a href="#papers">Papers</a></nav>
-<div class="filters">
-{% if any_india %}<button id="india" type="button" aria-pressed="false">India only</button>{% endif %}
-<select id="topic" aria-label="Topic"><option value="">All topics</option>{% for t in topics %}<option>{{ t }}</option>{% endfor %}</select>
 </div></div></div>
 <main id="main">
-<section id="launched" data-list><div class="wrap">
-<h2>Just launched</h2>
-<p class="lede">Newest first, then by how much there is to look at. View counts don't affect the order.</p>
-{{ x.days(launched) }}
-<p class="empty nomatch" {% if launched %}hidden{% endif %}>No launches match in the last 30 days. Try another topic.</p>
+<section id="robotics" class="reader"><div class="wrap">
+<div class="head"><h2>Just launched</h2>
+<div class="filters" hidden>{% if any_india %}<button id="india" type="button" aria-pressed="false">India</button>{% endif %}<button id="video" type="button" aria-pressed="false">Has a launch post</button></div></div>
+<div class="panes">
+<div><ol id="list">
+{% for c in launched %}
+<li class="launch" id="l-{{ c.id }}" data-day="{{ c.day }}" data-india="{{ 1 if c.india else 0 }}" data-video="{{ 1 if c.x_post else 0 }}">
+<details><summary><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="row"><span class="name">{{ c.company }}</span>{% if c.new_today %} <span class="new">New today</span>{% endif %}<span class="line">{{ (c.summary or c.quote) | truncate(96, False, '…') }}</span></span></summary>
+<article class="detail"><h3>{{ c.company }}</h3><p class="when">{{ x.where(c) }}</p>{{ x.body(c) }}</article></details></li>
+{% endfor %}
+</ol></div>
+<div id="pane" class="pane" role="region" aria-label="Selected launch" hidden></div>
+</div>
+<p class="empty" id="none" {% if launched %}hidden{% endif %}>No launches match in the last 30 days.</p>
 </div></section>
-<section id="raised" class="money" data-list><div class="wrap">
-<h2>Raised</h2>
-<p class="lede">Rounds reported in the last three weeks. An investor not named here may still have taken part.</p>
-{% if money %}{{ x.rounds(money) }}{% endif %}
-<p class="empty nomatch" {% if money %}hidden{% endif %}>No rounds match in the last three weeks.</p>
+<section class="pair"><div class="wrap">
+<div><h2>Just raised</h2>{% if money %}{{ x.rounds(money) }}<p class="note">Newest first, including rounds announced with a launch.</p>{% else %}<p class="empty">No robotics rounds reported lately.</p>{% endif %}</div>
+<div><h2>Not out yet</h2><p class="note">Young teams that left a public trace but haven't announced. These are guesses from a clue.</p>
+<ul class="quiet" data-cut="6">{% for c in about %}<li><h4>{{ c.company }}</h4><p>{{ c.summary }}</p><p class="src">{{ c.day | shortday }}, {% for e in c.evidence[:2] %}<a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></li>{% endfor %}</ul>
+{% if not about %}<p class="empty">No early signs in the last 30 days.</p>{% endif %}</div>
 </div></section>
-<svg class="waterline" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 26c100-22 200-22 300 0s200 22 300 0 200-22 300 0 200 22 300 0v18H0z"/></svg>
-<section id="under" class="under" data-list><div class="wrap">
-<h2>Not out yet</h2>
-<p class="lede">Young organisations that left a public trace: first robotics data shared, or a fundraise filed. These are guesses from a clue, not announcements.</p>
-{{ x.days(about) }}
-<p class="empty nomatch" {% if about %}hidden{% endif %}>No early signs match in the last 30 days.</p>
+<section id="papers" class="papers"><div class="wrap">
+<div class="head"><h2>Paper watch</h2><p class="note">This week's robotics papers that come with code or a project page. Some of these teams will be companies.</p></div>
+<ul class="sheets" data-cut="6">{% for c in papers %}<li><h3><a href="{{ c.evidence[0].url }}" rel="noopener">{{ c.company }}</a></h3>
+<p>{{ c.why or c.summary }}</p>
+<p class="src">{{ c.day | shortday }}{% for e in c.evidence[1:3] %}, <a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% endfor %}</p></li>{% endfor %}</ul>
+{% if not papers %}<p class="empty">No papers this week.</p>{% endif %}
 </div></section>
-<section id="papers" class="under deeper papers" data-list><div class="wrap">
-<h2>Papers to watch</h2>
-<p class="lede">This week's robotics papers that come with code or a project page. Some of these teams will be companies.</p>
-{{ x.days(papers) }}
-<p class="empty nomatch" {% if papers %}hidden{% endif %}>No papers match this week.</p>
-</div></section>
+<div class="next">
+{% for s in soon %}<section id="{{ s | lower }}" class="{{ s | lower }}">{% include "art/" ~ (s | lower) ~ ".svg" ignore missing %}<div><h2>{{ s }}</h2><p>Coming soon</p></div></section>{% endfor %}
+</div>
 </main>
 {% endblock %}

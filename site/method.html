@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 {% block title %}How Day Zero works{% endblock %}
 {% block body %}
-<header class="mast small"><div class="wrap"><h1><a href="index.html">Day Zero</a></h1><p>How it finds companies, how well it does, and what broke today.</p></div></header>
-<main id="main"><section><div class="wrap prose">
-<h2>How it works</h2>
+<main id="main" class="page"><div class="wrap prose">
+<h1>How it works, and how well</h1>
+<p class="intro">How it finds companies, how many it misses, and what broke today.</p>
 <p>Every morning, code reads {{ n_sources }} public sources. Claude then searches the open web for launches those sources missed and writes the short descriptions. Before anything Claude finds is shown, the code opens its links and checks that they name the company.</p>
 <p>It never logs in to LinkedIn or X, and it doesn't collect contact details.</p>
 <h2>Scorecard</h2>
 {% if score %}
-<p>We took {{ score.launches | length }} launches we learned about elsewhere and checked whether our sources list them now, without searching by name. {{ score.found }} of {{ score.launches | length }} are findable. This shows coverage. It does not prove we would have caught them on the day.</p>
+<p>We took {{ score.launches | length }} launches we learned about elsewhere and checked whether our sources list them now, without searching by name. {{ score.found }} of {{ score.launches | length }} are findable. Finding one in the same place we first read about it counts as a miss. This shows coverage. It does not prove we would have caught them on the day.</p>
 <div class="scroll"><table><thead><tr><th>Company</th><th>Announced</th><th>Findable</th><th>Where</th><th>Earlier public clue</th></tr></thead><tbody>
 {% for s in score.launches %}<tr><td><strong>{{ s.company }}</strong></td><td>{{ s.announced }}</td><td>{% if s.where %}<span class="yes">Yes</span>{% else %}No{% endif %}</td><td>{{ s.where | join(', ') or 'Missed' }}</td><td>{{ s.earlier or 'None found' }}</td></tr>{% endfor %}
 </tbody></table></div>
@@ -22,5 +22,5 @@
 <h2>Sources left out</h2>
 <ul>{% for name, why in disabled.items() %}<li>{{ name }}: {{ why }}</li>{% endfor %}</ul>
 {% if rejected %}<h2>Claude's finds we rejected</h2><ul>{% for r in rejected %}<li>{{ r.company }}, {{ r.date }}: {{ r.reason }}</li>{% endfor %}</ul>{% endif %}
-</div></section></main>
+</div></main>
 {% endblock %}

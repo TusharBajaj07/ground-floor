@@ -4,17 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}Day Zero{% endblock %}</title>
-<meta name="description" content="Robotics and deep-tech companies on the day they come out, and some that haven't yet. Updated daily.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; frame-src https://platform.twitter.com; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f4550'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23f6b80c' stroke-width='5'/%3E%3C/svg%3E">
-<link rel="preload" href="static/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="New robotics companies on the day they launch, with the founder's own post or video. Updated daily.">
+<meta property="og:title" content="Day Zero"><meta property="og:description" content="New robotics companies on the day they launch, with the founder's own post or video.">
+<meta name="theme-color" content="#e4e8f0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; frame-src https://platform.twitter.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161c2e'/%3E%3Crect x='8' y='8' width='16' height='16' rx='2' fill='%23ffc20e'/%3E%3C/svg%3E">
+<link rel="preload" href="static/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="static/text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to the list</a>
+<a class="skip" href="#main">Skip to the launches</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="2"/><path d="M1 7h18"/></svg>Day Zero</a>
+<nav aria-label="Sections"><a href="index.html#robotics">Robotics</a><a href="index.html#papers">Papers</a>{% for s in soon %}<a class="soon" href="index.html#{{ s | lower }}">{{ s }}<small>soon</small></a>{% endfor %}</nav>
+</div></header>
 {% block body %}{% endblock %}
 <footer><div class="wrap">
-<p><a href="index.html">Today</a>, <a href="digests.html">past digests</a>, <a href="method.html">how it works and how well</a>, <a href="{{ repo_url }}">source code</a></p>
+<nav aria-label="More"><a href="digests.html">Past digests</a><a href="method.html">How it works, and how well</a><a href="{{ repo_url }}">Source code</a></nav>
 <p>Launch dates and posts come partly from <a href="https://www.launchvideo.com/directory">launchvideo.com</a> and <a href="https://doomers.ai/launches">doomers.ai</a>. Headlines belong to the publications they link to.</p>
 <p>Only public, professional information is shown. To have something about you removed, <a href="{{ repo_url }}/issues/new?title=Removal+request">open a request</a>.</p>
 </div></footer>
