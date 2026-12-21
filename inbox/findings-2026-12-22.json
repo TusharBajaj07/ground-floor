@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-22",
+ "note": null,
+ "searches": [
+  "company names from the front page, one search each, to check facts and funding"
+ ],
+ "items": [
+  {
+   "company": "KrateoSky",
+   "section": "launched",
+   "card": "krateosky",
+   "what": "Builds self-flying drones in the US for business and defence customers.",
+   "why": "Came out of stealth with a US factory and a stake in Black Swift Technologies, whose drones already fly for NASA and NOAA.",
+   "published_at": "2026-12-20",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Scott Wine",
+     "role": "CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/"
+   ]
+  },
+  {
+   "company": "Phase Robotics",
+   "section": "launched",
+   "card": "phaserobotics",
+   "what": "Makes the small, precise motors that move robot fingers.",
+   "why": "In Y Combinator's Winter 2027 batch. It supplies robot makers instead of building a whole robot.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://www.ycombinator.com/companies/phase-robotics",
+    "https://huntscreens.com/products/phase-robotics"
+   ]
+  },
+  {
+   "company": "CHIRP",
+   "section": "launched",
+   "card": "chirp",
+   "what": "Makes robot parts in the US as an alternative to Chinese suppliers.",
+   "why": "Says it is building factories in Southern California and Central Texas. It hasn't said how much it makes or who buys.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": "https://x.com/gbtechnologia/status/2133658273190461827",
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://digg.com/ai/97luvjin"
+   ]
+  },
+  {
+   "company": "Minoic Intelligence",
+   "section": "launched",
+   "card": "minoicintelligence",
+   "what": "Runs the heavy machines at quarries and industrial plants with AI.",
+   "why": "Came out of stealth with $5.9M and says its system has already run equipment and quality checks at quarries.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$5.9M",
+    "round_type": "Seed",
+    "lead": null
+   },
+   "people": [],
+   "evidence": [
+    "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/"
+   ]
+  },
+  {
+   "company": "Aktoria Robotics",
+   "section": "launched",
+   "card": "aktoriarobotics",
+   "what": "Records people controlling robots and sells that data to robot companies.",
+   "why": "Backed by Accel and Y Combinator, and says it is already profitable.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243",
+   "country": "India",
+   "raised": {
+    "amount": "$6M",
+    "round_type": "Seed",
+    "lead": "Accel"
+   },
+   "people": [],
+   "evidence": [
+    "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+   ]
+  },
+  {
+   "company": "Persim Labs",
+   "section": "launched",
+   "card": "persimlabs",
+   "what": "Teaches robots fine hand skills by watching ordinary videos of people.",
+   "why": "Its demos include playing piano and screwing in a light bulb. Nothing is on sale yet.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": "https://x.com/leo_chenghui/status/2133232181715796210",
+   "country": null,
+   "raised": {
+    "amount": "$12M",
+    "round_type": "Seed",
+    "lead": "Spark Capital"
+   },
+   "people": [],
+   "evidence": [
+    "https://theaiinsider.tech/2026/12/17/persim-labs-raises-12m-in-seed-funding-to-train-robots-using-human-videos-and-simulation/"
+   ]
+  },
+  {
+   "company": "Neocambrian AI",
+   "section": "launched",
+   "card": "neocambrianai",
+   "what": "Records human hand movements in India and trains robot AI on them.",
+   "why": "Released its first robot AI, trained only on its own data. It says it runs India's first robotics data factory.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860",
+   "country": "India",
+   "raised": null,
+   "people": [
+    {
+     "name": "Abhinav Kukreja",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/news/neocambrian-ai-launches-india-focused-robotics-data-factory-for-physical-ai-models-11874142"
+   ]
+  },
+  {
+   "company": "Instinct Robotics",
+   "section": "launched",
+   "card": "instinctrobotics",
+   "what": "Lets factory robots grind parts they have never seen, with no programming.",
+   "why": "Founded by Carnegie Mellon researchers, who say it already runs daily in a working foundry. Valor Equity Partners invested.",
+   "published_at": "2026-12-10",
+   "website": null,
+   "x_post": "https://x.com/weiyezha/status/2131087969486348660",
+   "country": "United States",
+   "raised": {
+    "amount": "$8M",
+    "round_type": null,
+    "lead": null
+   },
+   "people": [],
+   "evidence": [
+    "https://www.robotics247.com/article/instinct-robotics-launches-physical-ai-grinding-robots-for-high-mix-foundries",
+    "https://doomers.ai/launches/instinct-robotics"
+   ]
+  },
+  {
+   "company": "Reflection Robotics",
+   "section": "launched",
+   "card": "reflectionrobotics",
+   "what": "Teaches the robot arms factories already own a new assembly job from one demonstration.",
+   "why": "Its founders did robotics and vision research at Nvidia and Meta.",
+   "published_at": "2026-12-09",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$12M",
+    "round_type": "Seed",
+    "lead": "Cota Capital and Fusion Fund"
+   },
+   "people": [],
+   "evidence": [
+    "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/",
+    "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/"
+   ]
+  },
+  {
+   "company": "General Intelligence Labs",
+   "section": "launched",
+   "card": "generalintelligencelabs",
+   "what": "Sells headsets, wrist cameras and gloves that record how people move, to train robots.",
+   "why": "Launched three headsets and three add-ons at once. The launch post gives no prices or customers.",
+   "published_at": "2026-12-04",
+   "website": null,
+   "x_post": "https://x.com/gi_labs/status/2128993154947064023",
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://doomers.ai/launches/general-intelligence-labs"
+   ]
+  },
+  {
+   "company": "Nutation Research",
+   "section": "launched",
+   "card": "nutationresearch",
+   "what": "Building robot AI that is meant to learn the way people do.",
+   "why": "In Y Combinator's Fall 2026 batch. We found no public product yet.",
+   "published_at": "2026-12-02",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://www.ycombinator.com/companies/nutation-research"
+   ]
+  },
+  {
+   "company": "Proception",
+   "section": "launched",
+   "card": "proception",
+   "what": "Sells a two-armed robot built around its own human-like hands.",
+   "why": "Priced at $65,000 with two hands. The lifting demos in the launch were remote-controlled by a person.",
+   "published_at": "2026-12-01",
+   "website": null,
+   "x_post": "https://x.com/JayLiStanford/status/2127810082020954478",
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://doomers.ai/launches/proception"
+   ]
+  },
+  {
+   "company": "TensorWorld",
+   "section": "launched",
+   "card": "tensorworld",
+   "what": "Simulates how objects move when a robot touches them, so robots can practise in software.",
+   "why": "Started in July 2026 and reported to have raised over $100M before showing a product.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411",
+   "country": "China",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://www.qbitai.com/2026/11/513865.html",
+    "https://digg.com/ai/tv2bdmh7"
+   ]
+  },
+  {
+   "company": "April Robotics",
+   "section": "launched",
+   "card": "aprilrobotics",
+   "what": "Sells sensor gloves that teach a robot arm a factory job from one human demonstration.",
+   "why": "A team of three, taking orders within about eight months on a $575,000 seed. No performance figures are public.",
+   "published_at": "2026-11-26",
+   "website": null,
+   "x_post": "https://x.com/april_robotics/status/2125880141888774389",
+   "country": "Switzerland",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://doomers.ai/launches/april-robotics"
+   ]
+  },
+  {
+   "company": "Lute",
+   "section": "launched",
+   "card": "lute",
+   "what": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
+   "why": "The CEO was head of AI at PolyAI. The company started in January 2026.",
+   "published_at": "2026-11-25",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$20M",
+    "round_type": "Seed",
+    "lead": "OTB Ventures and FORWARD.one"
+   },
+   "people": [],
+   "evidence": [
+    "https://techfundingnews.com/lute-raises-20m-from-otb-ventures-and-forward-one-to-give-robots-a-sense-of-touch/",
+    "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
+   ]
+  },
+  {
+   "company": "Embo",
+   "section": "launched",
+   "card": "embo",
+   "what": "Builds an AI brain for humanoid robots that learns from internet video.",
+   "why": "Nvidia also invested. No robot results are public yet.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$110M",
+    "round_type": "Seed",
+    "lead": "Andreessen Horowitz"
+   },
+   "people": [],
+   "evidence": [
+    "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/"
+   ]
+  },
+  {
+   "company": "Antropi Robotics",
+   "section": "launched",
+   "card": "antropirobotics",
+   "what": "Runs a robot-operated factory that ships custom metal parts in under seven days.",
+   "why": "Says it became profitable in six months without outside funding. In Y Combinator.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": null,
+   "people": [
+    {
+     "name": "Naman Gupta",
+     "role": "Founder",
+     "url": null
+    },
+    {
+     "name": "Shubh Agarwal",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://dealroom.co/news/164723-antropi-exits-stealth-with-autonomous-cnc-factories-bootstrapped-to-prof/"
+   ]
+  },
+  {
+   "company": "World Mechanics",
+   "section": "money",
+   "card": "round-worldmechanics",
+   "what": "Shows why a robot's AI makes the decisions it does.",
+   "why": "Early partners are in surgery and security. The CEO is a former Meta AI researcher.",
+   "published_at": "2026-12-09",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$30M",
+    "round_type": "Pre-seed",
+    "lead": "Andreessen Horowitz"
+   },
+   "people": [
+    {
+     "name": "Sonia Joseph",
+     "role": "CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/"
+   ]
+  },
+  {
+   "company": "Mecka",
+   "section": "money",
+   "card": "round-mecka",
+   "what": "Records people doing everyday tasks and sells the data to train robots.",
+   "why": "Valued at $1.4B, two months after its last round. It reported a $100M yearly revenue pace in June.",
+   "published_at": "2026-12-08",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$126M",
+    "round_type": "Series C",
+    "lead": "Lightspeed Venture Partners"
+   },
+   "people": [],
+   "evidence": [
+    "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/"
+   ]
+  },
+  {
+   "company": "TerraFirma",
+   "section": "money",
+   "card": "round-terrafirma",
+   "what": "Digs and moves earth on building sites with robot-driven machines.",
+   "why": "Valued at $2.9B. It works as the contractor and expects over $90M of revenue in 2026.",
+   "published_at": "2026-12-01",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$290M",
+    "round_type": "Series B",
+    "lead": "Felicis"
+   },
+   "people": [],
+   "evidence": [
+    "https://theaiinsider.tech/2026/12/02/terrafirma-raises-290m-series-b-to-expand-robotic-construction-operations/",
+    "https://www.unite.ai/terrafirma-raises-290m-series-b-at-2-9b-valuation-to-expand-robotic-fleet/"
+   ]
+  },
+  {
+   "company": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+   "section": "papers",
+   "card": "paper-2612.30218",
+   "what": "A robot finds its way around any building using off-the-shelf AI and a memory of where it has been.",
+   "why": "It combines existing AI models with a memory, and the code is public.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.30218"
+   ]
+  },
+  {
+   "company": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+   "section": "papers",
+   "card": "paper-2612.30279",
+   "what": "AI that grades robots often marks a near-miss as a success.",
+   "why": "Many labs use such AI to train and score robots, so claimed success rates deserve a second look.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.30279"
+   ]
+  },
+  {
+   "company": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+   "section": "papers",
+   "card": "paper-2612.30624",
+   "what": "A robot's AI adjusts itself when its arm or gripper is replaced.",
+   "why": "Today a hardware change can break the software, which makes robots costly to upgrade.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.30624"
+   ]
+  },
+  {
+   "company": "Benchmarking Embodied Fluid Intelligence",
+   "section": "papers",
+   "card": "paper-2612.29393",
+   "what": "Apple built 283 physical puzzles to test how fast AI works out an unfamiliar place.",
+   "why": "It gives a common yardstick for AI that has to act in the real world.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.29393"
+   ]
+  },
+  {
+   "company": "PEAR-Go: Learning to Use Robots Efficiently",
+   "section": "papers",
+   "card": "paper-2612.29072",
+   "what": "A cheaper way to train general AI models to control robots.",
+   "why": "The National University of Singapore team targets training cost. It was among the week's most upvoted robotics papers.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.29072"
+   ]
+  },
+  {
+   "company": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "section": "papers",
+   "card": "paper-2612.27404",
+   "what": "A test of whether robots can cook alongside a real person.",
+   "why": "Most robot tests leave people out, yet home and restaurant robots will have to share the kitchen.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.27404"
+   ]
+  },
+  {
+   "company": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+   "section": "papers",
+   "card": "paper-2612.27557",
+   "what": "AI rewrites warehouse traffic software to suit robots of different sizes.",
+   "why": "Until now each new robot type needed that work done by hand.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.27557"
+   ]
+  },
+  {
+   "company": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+   "section": "papers",
+   "card": "paper-2612.26945",
+   "what": "A robot hand catches thrown objects using one ordinary camera.",
+   "why": "It shows quick reactions without expensive sensors.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.26945"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "SpAItial AI",
+   "reason": "came out of stealth in May 2025"
+  },
+  {
+   "company": "REK",
+   "reason": "the robot is only a plan; its founder says the launch video was AI-generated"
+  }
+ ]
+}
