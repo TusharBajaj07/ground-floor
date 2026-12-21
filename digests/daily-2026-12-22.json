@@ -1,0 +1,667 @@
+{
+ "cards": [
+  {
+   "clue": "Reported leaving stealth",
+   "company": "KrateoSky",
+   "country": null,
+   "day": "2026-12-20",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Bluesky post by roboticsnewsdaily.bsky.social",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/roboticsnewsdaily.bsky.social/post/3n52qxyvz6x2r"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "KrateoSky came out of stealth",
+   "id": "krateosky",
+   "ids": {},
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [],
+   "quote": "",
+   "reasons": [
+    "Looks new: just out of stealth"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "KrateoSky exits stealth to lead US autonomous aerial robotics sector",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Added to YC's directory",
+   "company": "Phase Robotics",
+   "country": "San Francisco, CA, USA",
+   "day": "2026-12-18",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Y Combinator directory",
+     "source": "yc",
+     "url": "https://www.ycombinator.com/companies/phase-robotics"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Phase Robotics joined YC's Winter 2027 batch",
+   "id": "phaserobotics",
+   "ids": {
+    "domain": "phaserobotics.cc",
+    "yc": "phase-robotics"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Mar 2026, in YC's Winter 2027 batch"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Small precision actuators for robot hands",
+   "topics": [
+    "Manufacturing",
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Launch video on X",
+   "company": "CHIRP",
+   "country": null,
+   "day": "2026-12-17",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/chirp"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "CHIRP launched",
+   "id": "chirp",
+   "ids": {
+    "x_status": "2133658273190461827"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: seed stage"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Aims to expand US industrial capacity for embodied AI platforms",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
+  },
+  {
+   "clue": "Reported leaving stealth",
+   "company": "Minoic Intelligence",
+   "country": null,
+   "day": "2026-12-17",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Claude web search",
+     "source": "agent",
+     "url": "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/"
+    },
+    {
+     "checked": true,
+     "label": "Bluesky post by robotics.biz",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/robotics.biz/post/3n4zarlbgck27"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+   "id": "minoicintelligence",
+   "ids": {},
+   "india": false,
+   "match": "inferred",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: just out of stealth",
+    "Backed by: seen in two independent places",
+    "Sources are probably about the same company (same name, checked by Claude)"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "Came out of stealth with $5.9M and says its system has already run equipment and quality control at quarries.",
+   "x_post": null
+  },
+  {
+   "clue": "Launch post on X",
+   "company": "Aktoria Robotics",
+   "country": "India",
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Claude web search",
+     "source": "agent",
+     "url": "https://x.com/karanwalia_ai/status/2133022647214895243"
+    },
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/aktoria-robotics"
+    },
+    {
+     "checked": true,
+     "label": "doomers.ai",
+     "source": "doomers",
+     "url": "https://doomers.ai/launches/aktoria-robotics"
+    },
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+   "id": "aktoriarobotics",
+   "ids": {
+    "x_status": "2133022647214895243"
+   },
+   "india": true,
+   "match": "inferred",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "launch post or video",
+    "raised $6 Mn",
+    "seen in two independent places"
+   ],
+   "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
+   "reasons": [
+    "Looks new: seed stage, in YC's S26 batch, small account (1,411 followers)",
+    "Backed by: launch post or video, raised $6 Mn, seen in two independent places",
+    "Sources are probably about the same company (same name, both in robotics)"
+   ],
+   "round": {
+    "amount": "$6M",
+    "company": "Aktoria Robotics",
+    "lead": "Accel",
+    "round_type": "Seed"
+   },
+   "section": "launched",
+   "summary": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "Raised a $6M seed led by Accel with Y Combinator, and says it is already profitable.",
+   "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+  },
+  {
+   "clue": "Launch post on X",
+   "company": "Persim Labs",
+   "country": null,
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Claude web search",
+     "source": "agent",
+     "url": "https://x.com/leo_chenghui/status/2133232181715796210"
+    },
+    {
+     "checked": true,
+     "label": "doomers.ai",
+     "source": "doomers",
+     "url": "https://doomers.ai/launches/persim-labs"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+   "id": "persimlabs",
+   "ids": {
+    "x_status": "2133232181715796210"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "launch post or video",
+    "seen in two independent places"
+   ],
+   "quote": "Today, @PersimLabs is coming out of stealth. We’ve built the most precise human-to-simulation engine, and as a result, can perform highly dexterous tasks including playing piano, pipetting, and screwing in a lightbulb. A few months ago, we started with a vision to bring…",
+   "reasons": [
+    "Looks new: small account (2,058 followers), introduces itself in its post",
+    "Backed by: launch post or video, seen in two independent places"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "Came out of stealth with $12M in seed funding led by Spark Capital; no product is on sale yet.",
+   "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
+  },
+  {
+   "clue": "Launch video on X",
+   "company": "SpAItial AI",
+   "country": null,
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/spaitial-ai-5"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "SpAItial AI launched Proxima-1",
+   "id": "spaitialai",
+   "ids": {
+    "x_status": "2133201132121903410"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: seed stage"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Turns phone videos of any space into simulation-ready 3D worlds for robots",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": "https://x.com/SpAItial_AI/status/2133201132121903410"
+  },
+  {
+   "clue": "Funding news",
+   "company": "Aktoria Robotics",
+   "country": "India",
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "doomers.ai",
+     "source": "doomers",
+     "url": "https://doomers.ai/launches/aktoria-robotics"
+    },
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+   "id": "round-aktoriarobotics",
+   "ids": {
+    "x_status": "2133022647214895243"
+   },
+   "india": true,
+   "match": "inferred",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "launch post or video",
+    "raised $6 Mn",
+    "seen in two independent places"
+   ],
+   "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
+   "reasons": [
+    "Backed by: launch post or video, raised $6 Mn, seen in two independent places",
+    "Sources are probably about the same company (same name, both in robotics)"
+   ],
+   "round": {
+    "amount": "$6 Mn",
+    "company": "Aktoria Robotics",
+    "lead": "Accel",
+    "round_type": "seed"
+   },
+   "section": "money",
+   "summary": "Robotics startup Aktoria Robotics has raised $6 million in a seed funding round led by Accel, with participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors. The fresh…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": "Accel",
+   "why": "",
+   "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+  },
+  {
+   "clue": "Funding news",
+   "company": "Dynolt",
+   "country": "India",
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+   "id": "round-dynolt",
+   "ids": {},
+   "india": true,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "raised $5 Mn"
+   ],
+   "quote": "",
+   "reasons": [
+    "Backed by: raised $5 Mn"
+   ],
+   "round": {
+    "amount": "$5 Mn",
+    "company": "Dynolt",
+    "lead": "Transition VC",
+    "round_type": "pre-Series A"
+   },
+   "section": "money",
+   "summary": "Bengaluru-based power electronics design and manufacturing startup Dynolt has raised $5 million in a pre-Series A funding round led by existing investor Transition VC. The round comprises a mix of…",
+   "topics": [
+    "Manufacturing"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Funding news",
+   "company": "SpaceRelays",
+   "country": "India",
+   "day": "2026-12-16",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+   "id": "round-spacerelays",
+   "ids": {},
+   "india": true,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "raised Rs 8.58 Cr"
+   ],
+   "quote": "",
+   "reasons": [
+    "Backed by: raised Rs 8.58 Cr"
+   ],
+   "round": {
+    "amount": "Rs 8.58 Cr",
+    "company": "SpaceRelays",
+    "lead": "Campus Fund",
+    "round_type": "pre-seed"
+   },
+   "section": "money",
+   "summary": "Spacetech startup SpaceRelays has raised Rs 8.58 crore in a pre-seed funding round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also participated in the round. The fresh…",
+   "topics": [
+    "Space"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Funding news",
+   "company": "ASTRM Intelligence Labs",
+   "country": "India",
+   "day": "2026-12-15",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+   "id": "round-astrmintelligencelabs",
+   "ids": {},
+   "india": true,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "raised $8.3 Mn"
+   ],
+   "quote": "",
+   "reasons": [
+    "Backed by: raised $8.3 Mn"
+   ],
+   "round": {
+    "amount": "$8.3 Mn",
+    "company": "ASTRM Intelligence Labs",
+    "lead": "Elevation Capital",
+    "round_type": null
+   },
+   "section": "money",
+   "summary": "Bengaluru-based defence technology startup ASTRM Intelligence Labs has raised $8.3 million in a funding round led by Elevation Capital, with participation from Mukesh Bansal’s Meraki Labs. The fresh…",
+   "topics": [
+    "Defence"
+   ],
+   "tracked_investor": "Elevation",
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
+   "country": null,
+   "day": "2026-12-21",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Nanjing BSR Intelligence Technology Co., Ltd. uploaded its first robotics dataset",
+   "id": "nanjingbsrintelligencetechnology",
+   "ids": {
+    "hf": "bsr-nimi"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "public dataset or model"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Dec 2026"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics dataset, starting with “BSR KINEFORCE”.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Simplexity Robotics",
+   "country": null,
+   "day": "2026-12-20",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/simplexityrobotics/DRAM-PI05-RMBench"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Simplexity Robotics uploaded its first robotics model",
+   "id": "simplexityrobotics",
+   "ids": {
+    "hf": "simplexityrobotics"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "public dataset or model"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Nov 2026"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “DRAM PI05 RMBench”.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "EvoPhys AI",
+   "country": null,
+   "day": "2026-12-18",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/datasets/EvoPhys-AI/LotusTea"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "EvoPhys AI is sharing robotics datasets",
+   "id": "evophysai",
+   "ids": {
+    "hf": "evophys-ai"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "public dataset or model"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Dec 2026"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics dataset, starting with “LotusTea”.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "US fundraise filing",
+   "company": "Mondio Robotics, Inc.",
+   "country": "San Antonio, TX, USA",
+   "day": "2026-12-18",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "US Form D filing",
+     "source": "formd",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170828&type=D"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "headline": "Mondio Robotics, Inc. filed notice of a private fundraise",
+   "id": "mondiorobotics",
+   "ids": {
+    "cik": "2170828"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "fundraise filing"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: filed a first notice of a private fundraise"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-22",
+ "kind": "daily",
+ "note": null
+}

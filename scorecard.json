@@ -1,0 +1,99 @@
+{
+ "checked": "2026-12-22",
+ "found": 5,
+ "launches": [
+  {
+   "announced": "2026-11-26",
+   "company": "April Robotics",
+   "earlier": "Hugging Face dataset dated 16 Feb, 283 days before (may have been private then)",
+   "learned_from": "LinkedIn feed, by eye",
+   "where": [
+    "doomers.ai",
+    "launchvideo.com"
+   ]
+  },
+  {
+   "announced": "2026-12-16",
+   "company": "Persim Labs",
+   "earlier": null,
+   "learned_from": "X post",
+   "where": [
+    "doomers.ai"
+   ]
+  },
+  {
+   "announced": "2026-12-10",
+   "company": "Instinct Robotics",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": [
+    "doomers.ai"
+   ]
+  },
+  {
+   "announced": "2026-12-09",
+   "company": "Reflection Robotics",
+   "earlier": null,
+   "learned_from": "TechCrunch",
+   "where": [
+    "Bluesky"
+   ]
+  },
+  {
+   "announced": "2026-12-19",
+   "company": "Minoic Intelligence",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": []
+  },
+  {
+   "announced": "2026-12-17",
+   "company": "KrateoSky",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": []
+  },
+  {
+   "announced": "2026-11-23",
+   "company": "Embo",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": [
+    "doomers.ai",
+    "launchvideo.com"
+   ]
+  },
+  {
+   "announced": "2026-10-27",
+   "company": "Rogue Cortex",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": []
+  },
+  {
+   "announced": "2026-10-22",
+   "company": "Enact",
+   "earlier": null,
+   "learned_from": "Press, via Bluesky",
+   "where": []
+  },
+  {
+   "announced": "2026-09-10",
+   "company": "Maven Robotics",
+   "earlier": null,
+   "learned_from": "Bluesky post",
+   "where": []
+  },
+  {
+   "announced": "2026-09-09",
+   "company": "Dynamic Creatures",
+   "earlier": null,
+   "learned_from": "Press, via Bluesky",
+   "where": []
+  }
+ ],
+ "live": {
+  "count": 0,
+  "median_days": null
+ }
+}

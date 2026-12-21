@@ -1,0 +1,3934 @@
+[
+ {
+  "clue": "Reported leaving stealth",
+  "company": "KrateoSky",
+  "country": null,
+  "day": "2026-12-20",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Bluesky post by roboticsnewsdaily.bsky.social",
+    "source": "bluesky",
+    "url": "https://bsky.app/profile/roboticsnewsdaily.bsky.social/post/3n52qxyvz6x2r"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "KrateoSky came out of stealth",
+  "id": "krateosky",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: just out of stealth"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "KrateoSky exits stealth to lead US autonomous aerial robotics sector",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Added to YC's directory",
+  "company": "Phase Robotics",
+  "country": "San Francisco, CA, USA",
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Y Combinator directory",
+    "source": "yc",
+    "url": "https://www.ycombinator.com/companies/phase-robotics"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Phase Robotics joined YC's Winter 2027 batch",
+  "id": "phaserobotics",
+  "ids": {
+   "domain": "phaserobotics.cc",
+   "yc": "phase-robotics"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Mar 2026, in YC's Winter 2027 batch"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Small precision actuators for robot hands",
+  "topics": [
+   "Manufacturing",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "CHIRP",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/chirp"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "CHIRP launched",
+  "id": "chirp",
+  "ids": {
+   "x_status": "2133658273190461827"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: seed stage"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Aims to expand US industrial capacity for embodied AI platforms",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
+ },
+ {
+  "clue": "Reported leaving stealth",
+  "company": "Minoic Intelligence",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/"
+   },
+   {
+    "checked": true,
+    "label": "Bluesky post by robotics.biz",
+    "source": "bluesky",
+    "url": "https://bsky.app/profile/robotics.biz/post/3n4zarlbgck27"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+  "id": "minoicintelligence",
+  "ids": {},
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: just out of stealth",
+   "Backed by: seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Came out of stealth with $5.9M and says its system has already run equipment and quality control at quarries.",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Aktoria Robotics",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/karanwalia_ai/status/2133022647214895243"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/aktoria-robotics"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/aktoria-robotics"
+   },
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+  "id": "aktoriarobotics",
+  "ids": {
+   "x_status": "2133022647214895243"
+  },
+  "india": true,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $6 Mn",
+   "seen in two independent places"
+  ],
+  "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
+  "reasons": [
+   "Looks new: seed stage, in YC's S26 batch, small account (1,411 followers)",
+   "Backed by: launch post or video, raised $6 Mn, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": {
+   "amount": "$6M",
+   "company": "Aktoria Robotics",
+   "lead": "Accel",
+   "round_type": "Seed"
+  },
+  "section": "launched",
+  "summary": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Raised a $6M seed led by Accel with Y Combinator, and says it is already profitable.",
+  "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Persim Labs",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/leo_chenghui/status/2133232181715796210"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/persim-labs"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+  "id": "persimlabs",
+  "ids": {
+   "x_status": "2133232181715796210"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Today, @PersimLabs is coming out of stealth. We’ve built the most precise human-to-simulation engine, and as a result, can perform highly dexterous tasks including playing piano, pipetting, and screwing in a lightbulb. A few months ago, we started with a vision to bring…",
+  "reasons": [
+   "Looks new: small account (2,058 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Came out of stealth with $12M in seed funding led by Spark Capital; no product is on sale yet.",
+  "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "SpAItial AI",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/spaitial-ai-5"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "SpAItial AI launched Proxima-1",
+  "id": "spaitialai",
+  "ids": {
+   "x_status": "2133201132121903410"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: seed stage"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Turns phone videos of any space into simulation-ready 3D worlds for robots",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/SpAItial_AI/status/2133201132121903410"
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "1AU",
+  "country": "United States",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://www.tectonicdefense.com/1au-emerges-with-325m-multiple-prime-contracts-and-some-game-changing-laser-tech/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Builds laser and microwave air-defence weapons on its own semiconductor chips.",
+  "id": "1au",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "launched",
+  "summary": "Builds laser and microwave air-defence weapons on its own semiconductor chips.",
+  "topics": [
+   "Chips",
+   "Defence"
+  ],
+  "tracked_investor": null,
+  "why": "Left stealth with $325M and says it already holds several US government prime contracts; its CEO was technology chief at L3Harris.",
+  "x_post": null
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "Neocambrian AI",
+  "country": "India",
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/neocambrian-ai"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/neocambrian-ai/Neocambrian-UMI-1000"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/neocambrian-ai"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Neocambrian AI launched Cambrian-0",
+  "id": "neocambrianai",
+  "ids": {
+   "hf": "neocambrian-ai",
+   "x_status": "2132897908630638860"
+  },
+  "india": true,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "public dataset or model",
+   "seen in two independent places"
+  ],
+  "quote": "How far can human data take us towards general-purpose robotics? Today, we're proud to introduce Cambrian-0. Our 5B vision-language-action model, pre-trained only on handheld-gripper data, exclusively from our data corpus.",
+  "reasons": [
+   "Looks new: seed stage, small account (2,138 followers), Hugging Face account opened Jun 2026",
+   "Backed by: launch post or video, public dataset or model, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "A 5B vision-language-action robot model pre-trained only on handheld-gripper data",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Kara",
+  "country": "United States",
+  "day": "2026-12-14",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/kara"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/kara"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Grows diamond heat spreaders for AI and other high-performance chips, with diamond computing chips as the long-term…",
+  "id": "kara",
+  "ids": {
+   "x_status": "2132534683472900565"
+  },
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $8.2M",
+   "seen in two independent places"
+  ],
+  "quote": "Today, we’re announcing our $8.2M seed round, led by @Initialized, with participation from @ycombinator, and angels like @paulg, @MattBellamy, and @JasonMiller to build the future of computing with diamond. For over half a century, silicon has been the foundation of modern…",
+  "reasons": [
+   "Looks new: seed stage, small account (677 followers)",
+   "Backed by: launch post or video, raised $8.2M, seen in two independent places",
+   "Sources are probably about the same company (same name, both in chips)"
+  ],
+  "round": {
+   "amount": "$8.2M",
+   "company": "Kara",
+   "lead": "Initialized",
+   "round_type": "Seed"
+  },
+  "section": "launched",
+  "summary": "Grows diamond heat spreaders for AI and other high-performance chips, with diamond computing chips as the long-term goal.",
+  "topics": [
+   "Chips"
+  ],
+  "tracked_investor": null,
+  "why": "Announced an $8.2M seed led by Initialized and says it is shipping samples and has purchase orders.",
+  "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "REK",
+  "country": null,
+  "day": "2026-12-13",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/rek"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/rek"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "REK launched BR0",
+  "id": "rek",
+  "ids": {
+   "x_status": "2131905778285949139"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "In 2026 we were the world's most viral sport. In 2027 we create our own robot. Introducing BR0™ - Battle Robot Zero 🇺🇸",
+  "reasons": [
+   "Looks new: seed stage, introduces itself in its post"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "A humanoid robot built to compete in combat sport",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/cixliv/status/2131905778285949139"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Aviern",
+  "country": "United States",
+  "day": "2026-12-11",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/ycombinator/status/2131435373410836902"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/aviern-2"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/aviern-almost-american-lives"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
+  "id": "aviern",
+  "ids": {
+   "x_status": "2131435373410836902"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck. Aviern (F26) is building unmanned cargo planes to fly freight to those smaller airports, and to resupply the military where…",
+  "reasons": [
+   "Looks new: seed stage",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
+  "topics": [
+   "Defence",
+   "Drones",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "The Y Combinator company says it built and flew a scaled autonomous prototype in under two months.",
+  "x_post": "https://x.com/ycombinator/status/2131435373410836902"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Instinct Robotics",
+  "country": "United States",
+  "day": "2026-12-10",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/weiyezha/status/2131087969486348660"
+   },
+   {
+    "checked": true,
+    "label": "Bluesky post by robotics.biz",
+    "source": "bluesky",
+    "url": "https://bsky.app/profile/robotics.biz/post/3n4fwobfans2p"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/instinct-robotics"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes an AI model that lets industrial robots grind parts they have not seen before, without CAD files or manual…",
+  "id": "instinctrobotics",
+  "ids": {
+   "x_status": "2131087969486348660"
+  },
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "We're three Carnegie Mellon PhDs and a robotics professor who spent the last 8 years building physical AI. Today, we're coming out of stealth with $8M in funding to introduce Instinct Robotics. The world’s first physical AI model that can teach an industrial robot how to work…",
+  "reasons": [
+   "Looks new: small account (2,739 followers), introduces itself in its post, just out of stealth",
+   "Backed by: launch post or video, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes an AI model that lets industrial robots grind parts they have not seen before, without CAD files or manual programming.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Left stealth with $8M, founded by Carnegie Mellon robotics researchers, and says the system already runs in daily foundry production.",
+  "x_post": "https://x.com/weiyezha/status/2131087969486348660"
+ },
+ {
+  "clue": "Reported leaving stealth",
+  "company": "Reflection Robotics",
+  "country": "United States",
+  "day": "2026-12-09",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/"
+   },
+   {
+    "checked": true,
+    "label": "Bluesky post by robotics.biz",
+    "source": "bluesky",
+    "url": "https://bsky.app/profile/robotics.biz/post/3n4aw5vehw22g"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes a model that teaches existing factory robot arms precise assembly tasks from a single demonstration.",
+  "id": "reflectionrobotics",
+  "ids": {},
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: just out of stealth",
+   "Backed by: seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes a model that teaches existing factory robot arms precise assembly tasks from a single demonstration.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Came out of stealth with a $12M seed; its founders did robotics and vision research at Nvidia and Meta.",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "General Intelligence Labs",
+  "country": null,
+  "day": "2026-12-04",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/general-intelligence-labs"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "General Intelligence Labs launched on X",
+  "id": "generalintelligencelabs",
+  "ids": {
+   "x_status": "2128993154947064023"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "Today we're launching the EGO2 Series: 3 new egocentric headsets + 3 add-ons (wrist cameras, tactile gloves, UMI Rail) for robot-learning data. More modalities, in one synchronized capture. 🧵",
+  "reasons": [
+   "Looks new: small account (1,059 followers), introduces itself in its post"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/gi_labs/status/2128993154947064023"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Mirdain Systems",
+  "country": null,
+  "day": "2026-12-03",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/hasnainbaig06/status/2128534690630193366"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/mirdain-systems"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
+  "id": "mirdainsystems",
+  "ids": {
+   "x_status": "2128534690630193366"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Today we're launching Mirdain Systems backed by @ycombinator (W27) and @fdotinc: a fully autonomous 3D printer, made in America. Give it any model and it handles slicing, monitors for defects, and adjusts the print in real time. When it’s done, it removes the finished parts,",
+  "reasons": [
+   "Looks new: in YC's W27 batch, small account (1,003 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Taking deposits for a roughly $3,000 printer it expects to ship by March 2027.",
+  "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366"
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Parallax Space",
+  "country": "United States",
+  "day": "2026-12-03",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Builds complete satellite constellations for governments and businesses that lack the in-house skills to do it.",
+  "id": "parallaxspace",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "launched",
+  "summary": "Builds complete satellite constellations for governments and businesses that lack the in-house skills to do it.",
+  "topics": [
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "Left stealth having already flown hardware on two SpaceX rideshare missions; founders previously worked at Rocket Lab, Apex and Northrop Grumman.",
+  "x_post": null
+ },
+ {
+  "clue": "Added to YC's directory",
+  "company": "Nutation Research",
+  "country": "San Francisco, CA, USA",
+  "day": "2026-12-02",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Y Combinator directory",
+    "source": "yc",
+    "url": "https://www.ycombinator.com/companies/nutation-research"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Nutation Research joined YC's Fall 2026 batch",
+  "id": "nutationresearch",
+  "ids": {
+   "domain": "nutationresearch.com",
+   "yc": "nutation-research"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Jul 2026, in YC's Fall 2026 batch"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Embodied super-intelligence that learns and behaves like humans",
+  "topics": [
+   "Manufacturing",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Proception",
+  "country": null,
+  "day": "2026-12-01",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/JayLiStanford/status/2127810082020954478"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/proception"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/proception"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Sells Pro-1, a two-armed robot built around its own dexterous hands.",
+  "id": "proception",
+  "ids": {
+   "x_status": "2127810082020954478"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Five months ago, we shipped our first ProHands. The #1 question since: \"Love the hands. Can we get them on a robot?\" Meet Pro-1. A two-armed robot built around what matters most: the hands.",
+  "reasons": [
+   "Looks new: seed stage, small account (2,180 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Sells Pro-1, a two-armed robot built around its own dexterous hands.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Pro-1 is priced at $65,000 with two hands, which the company also sells separately; launch lifting demos were teleoperated.",
+  "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Rhem Labs",
+  "country": "United States",
+  "day": "2026-11-30",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://fondo.com/blog/rhem-labs-wants-its-home-robot-to-help-with-caregiving"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/rhem-labs"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
+  "id": "rhemlabs",
+  "ids": {
+   "x_status": "2127447642456371452"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Companies are selling human labor disguised as robots. Meet Rhosie, the world's first autonomous care robot. If a human ever pilots Rhosie, she's yours for free.",
+  "reasons": [
+   "Looks new: small account (431 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Opened a free US beta, with first deliveries targeted for 2027 at $15,000 to $20,000; its capabilities are not independently verified.",
+  "x_post": "https://x.com/jacobshenn/status/2127447642456371452"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Verne Robotics",
+  "country": null,
+  "day": "2026-11-30",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/VerneRobotics/status/2127417389834740215"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/verne-robotics"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes Ardan, a wheeled two-armed work robot that learns tasks from workers' demonstrations.",
+  "id": "vernerobotics",
+  "ids": {
+   "x_status": "2127417389834740215"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Meet Ardan, a robot built for the work that keeps businesses running. Designed to feel welcome everywhere that work happens. A robot you’ll want to hug.",
+  "reasons": [
+   "Looks new: small account (2,916 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes Ardan, a wheeled two-armed work robot that learns tasks from workers' demonstrations.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Told Forbes it will lease the robot for under $8 an hour of use; wider deliveries are expected in 2027.",
+  "x_post": "https://x.com/VerneRobotics/status/2127417389834740215"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "TensorWorld",
+  "country": null,
+  "day": "2026-11-30",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/tensorworld"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "TensorWorld launched on X",
+  "id": "tensorworld",
+  "ids": {
+   "x_status": "2127225895069098411"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "Introducing TensorOrbit, an end-to-end AI world simulator with world-leading physical fidelity. Given a photo of a scene and a robot’s gripper trajectory, TensorOrbit predicts how objects move, deform, or slip as the robot interacts with them. For the first time, an AI world…",
+  "reasons": [
+   "Looks new: small account (507 followers), introduces itself in its post"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411"
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Oraqon Labs",
+  "country": "Israel",
+  "day": "2026-11-30",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://www.ynetnews.com/business/article/sytd0ajjxe"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Makes optical sensing systems that use AI to detect, classify and track objects for defence.",
+  "id": "oraqonlabs",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes optical sensing systems that use AI to detect, classify and track objects for defence.",
+  "topics": [
+   "Defence"
+  ],
+  "tracked_investor": null,
+  "why": "Left stealth with a $23M seed after its technology was deployed on Israel's northern border.",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "April Robotics",
+  "country": "Switzerland",
+  "day": "2026-11-26",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/april_robotics/status/2125880141888774389"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/april-robotics"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Sells sensor gloves and software that teach a robot arm an industrial task from one human demonstration.",
+  "id": "aprilrobotics",
+  "ids": {
+   "x_status": "2125880141888774389"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "In under 6 months, we built a way to teach any robot a task by doing it once with your own hands. 🧤🤖 Today we're launching April Gloves and unveiling April Transfer.",
+  "reasons": [
+   "Looks new: small account (1,455 followers), introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Sells sensor gloves and software that teach a robot arm an industrial task from one human demonstration.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "A team of three that began taking orders within about eight months, on a $575,000 seed; no performance figures are published.",
+  "x_post": "https://x.com/april_robotics/status/2125880141888774389"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Lute",
+  "country": null,
+  "day": "2026-11-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://x.com/pfbudzianowski/status/2125609202378821722"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/lute"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Builds robot AI models that use touch as well as vision, for retail and warehouse work.",
+  "id": "lute",
+  "ids": {
+   "x_status": "2125609202378821722"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $20M",
+   "seen in two independent places"
+  ],
+  "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
+  "reasons": [
+   "Looks new: seed stage, small account (3,040 followers), introduces itself in its post",
+   "Backed by: launch post or video, raised $20M, seen in two independent places"
+  ],
+  "round": {
+   "amount": "$20M",
+   "company": "Lute",
+   "lead": null,
+   "round_type": "Seed"
+  },
+  "section": "launched",
+  "summary": "Builds robot AI models that use touch as well as vision, for retail and warehouse work.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Raised $20M across pre-seed and seed; its CEO was previously head of AI at PolyAI and co-founded K-Scale Labs.",
+  "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
+ },
+ {
+  "clue": "Added to YC's directory",
+  "company": "Ergodex AI",
+  "country": "San Francisco, CA, USA",
+  "day": "2026-11-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Y Combinator directory",
+    "source": "yc",
+    "url": "https://www.ycombinator.com/companies/ergodex-ai"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Ergodex AI joined YC's Fall 2026 batch",
+  "id": "ergodexai",
+  "ids": {
+   "domain": "ergodex.ai",
+   "yc": "ergodex-ai"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Apr 2025, in YC's Fall 2026 batch"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Full-stack AI-native Agentic chip design",
+  "topics": [
+   "Chips"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Embo",
+  "country": null,
+  "day": "2026-11-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Claude web search",
+    "source": "agent",
+    "url": "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/embo-cortex-model-cortex"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/embo"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Building a single world model, pretrained on internet video, to act as the brain for humanoid robots.",
+  "id": "embo",
+  "ids": {
+   "x_status": "2127454824325410938"
+  },
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world's largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions.",
+  "reasons": [
+   "Looks new: introduces itself in its post",
+   "Backed by: launch post or video, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Building a single world model, pretrained on internet video, to act as the brain for humanoid robots.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Raised a $110M seed led by Andreessen Horowitz with Nvidia taking part, though no robot results are public yet.",
+  "x_post": "https://x.com/danijar/status/2127454824325410938"
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "Antropi Robotics",
+  "country": "India",
+  "day": "2026-11-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/antropi-robotics"
+   },
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/antropi-robotics-bengaluru-based-autonomous-cnc"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Antropi Robotics launched Factory OS",
+  "id": "antropirobotics",
+  "ids": {
+   "x_status": "2124888098211525055"
+  },
+  "india": true,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "🚨 Bengaluru-based Antropi Robotics (@antropirobotics) has launched its first autonomous CNC factory. Robots load CNC machines, cameras inspect parts and its Factory OS runs production. It is already shipping precision metal parts in under 7 days, with a 24-hour target.",
+  "reasons": [
+   "Looks new: seed stage"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Robots run a CNC factory that ships precision metal parts within days",
+  "topics": [
+   "Manufacturing",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/RuntimeBRT/status/2124888098211525055"
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Nanjing BSR Intelligence Technology Co., Ltd. uploaded its first robotics dataset",
+  "id": "nanjingbsrintelligencetechnology",
+  "ids": {
+   "hf": "bsr-nimi"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Dec 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 1 robotics dataset, starting with “BSR KINEFORCE”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "Simplexity Robotics",
+  "country": null,
+  "day": "2026-12-20",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/simplexityrobotics/DRAM-PI05-RMBench"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Simplexity Robotics uploaded its first robotics model",
+  "id": "simplexityrobotics",
+  "ids": {
+   "hf": "simplexityrobotics"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Nov 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 1 robotics model, starting with “DRAM PI05 RMBench”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "EvoPhys AI",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/EvoPhys-AI/LotusTea"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "EvoPhys AI is sharing robotics datasets",
+  "id": "evophysai",
+  "ids": {
+   "hf": "evophys-ai"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Dec 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 1 robotics dataset, starting with “LotusTea”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "US fundraise filing",
+  "company": "Mondio Robotics, Inc.",
+  "country": "San Antonio, TX, USA",
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "US Form D filing",
+    "source": "formd",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170828&type=D"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Mondio Robotics, Inc. filed notice of a private fundraise",
+  "id": "mondiorobotics",
+  "ids": {
+   "cik": "2170828"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "fundraise filing"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: filed a first notice of a private fundraise"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "RebelDot Robotics",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/RebelDot/fr3-pick-place-cube-pi0"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "RebelDot Robotics is sharing robotics models",
+  "id": "rebeldotrobotics",
+  "ids": {
+   "hf": "rebeldot"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Jun 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 5 robotics models, starting with “fr3 pick place cube pi0”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "intelligence++",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "intelligence++ is sharing robotics datasets",
+  "id": "intelligence",
+  "ids": {
+   "hf": "ipplab"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Oct 2025"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 1 robotics dataset, starting with “DirectAct MultiRoute”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "US fundraise filing",
+  "company": "Anyo Robotics Inc.",
+  "country": "Dover, DE, USA",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "US Form D filing",
+    "source": "formd",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170372&type=D"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Anyo Robotics Inc. filed notice of a private fundraise",
+  "id": "anyorobotics",
+  "ids": {
+   "cik": "2170372"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "fundraise filing"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: filed a first notice of a private fundraise"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "RoadData.AI",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/roaddata-ai/continuous-driving-lerobot"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "RoadData.AI is sharing robotics datasets",
+  "id": "roaddataai",
+  "ids": {
+   "hf": "roaddata-ai"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Oct 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Continuous Driving (LeRobot) Real-world continuous dashcam driving through New York City in the rain, as a LeRobot dataset pairing each camera frame with the car's speed and turn rate.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "XenseRobotics",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/Xense/Assemble_Keycaps_1209"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "XenseRobotics is sharing robotics datasets",
+  "id": "xenserobotics",
+  "ids": {
+   "hf": "xense"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Nov 2025"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 4 robotics datasets, starting with “Assemble Keycaps 1209”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "SE3 Labs",
+  "country": null,
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "SE3 Labs is sharing robotics datasets",
+  "id": "se3labs",
+  "ids": {
+   "hf": "se3labs"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Oct 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Uploaded 2 robotics datasets, starting with “real robodojo eval gpt 6 3 astra zeroshot”.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "US fundraise filing",
+  "company": "Cleanslate Robotics, Inc.",
+  "country": "Hoffman Estates, IL, USA",
+  "day": "2026-11-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "US Form D filing",
+    "source": "formd",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Cleanslate Robotics, Inc. filed notice of a private fundraise",
+  "id": "cleanslaterobotics",
+  "ids": {
+   "cik": "2166655"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "fundraise filing"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: filed a first notice of a private fundraise"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.30655"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Admire-ljb/AeroDive"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+  "id": "paper-2612.30655",
+  "ids": {
+   "arxiv": "2612.30655"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Jiabin Lou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Chenxi Sang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Wenjun Wu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become visible. We present AeroDive, a zero-shot framework that enables Skydive to pilot a simulated drone as a robot-use agent…",
+  "topics": [
+   "Drones",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.30218"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/I-ESC/Etak"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+  "id": "paper-2612.30218",
+  "ids": {
+   "arxiv": "2612.30218"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yuxuan Yan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Shiqi Jiang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yuanchao Shu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.31059"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/ExecWorld/execworld"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.31059"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://execworld.github.io/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+  "id": "paper-2612.31059",
+  "ids": {
+   "arxiv": "2612.31059"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Zikai Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhilu Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Wangmeng Zuo",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "1 upvotes on Hugging Face",
+   "Backed by: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.30279"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Keviny2007/nearmiss"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+  "id": "paper-2612.30279",
+  "ids": {
+   "arxiv": "2612.30279"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Kevin Yang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Kanpat Vesessook",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Aaron Zhang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Vision-language models (VLMs) are increasingly used as reward models for robot manipulation, where they filter and rerank a policy's rollouts. They are typically evaluated on how well they separate successful rollouts from failed ones. Most failures in these evaluations are…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.30215"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/ZYT-AIM/WorldWalker"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+  "id": "paper-2612.30215",
+  "ids": {
+   "arxiv": "2612.30215"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yang Zhou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zixuan Huang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From ZYT AI Team",
+   "2 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.29957"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Haidarshow/Canvas-VLN"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+  "id": "paper-2612.29957",
+  "ids": {
+   "arxiv": "2612.29957"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Hansheng Liang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Junyuan Liang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ruifang Zhai",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajectories as disposable action outputs, while…",
+  "topics": [],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.31345"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://auro-rua.github.io/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+  "id": "paper-2612.31345",
+  "ids": {
+   "arxiv": "2612.31345"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Rui Li",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zexin He",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xingang Pan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.30624"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://crossttt.github.io/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+  "id": "paper-2612.30624",
+  "ids": {
+   "arxiv": "2612.30624"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Shengzhe Gan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zijian Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Fangneng Zhan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28238"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/ModalityDance/Depth-MOPD"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+  "id": "paper-2612.28238",
+  "ids": {
+   "arxiv": "2612.28238"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Runyang You",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhiyuan Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From ModalityDance",
+   "4 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from…",
+  "topics": [
+   "Energy"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Benchmarking Embodied Fluid Intelligence",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.29393"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/apple-aiml-research/ml-flint"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Benchmarking Embodied Fluid Intelligence",
+  "id": "paper-2612.29393",
+  "ids": {
+   "arxiv": "2612.29393"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Boyang Deng",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Carl Vondrick",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Apple",
+   "14 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.28978"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Linqi-Han/ForceLab"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+  "id": "paper-2612.28978",
+  "ids": {
+   "arxiv": "2612.28978"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Linqi Han",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yifu Yuan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jianye Hao",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28879"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/WZDTHU/NativeRUA"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "id": "paper-2612.28879",
+  "ids": {
+   "arxiv": "2612.28879"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Zidong Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Bolun Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Riemann Dynamics",
+   "21 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "PEAR-Go: Learning to Use Robots Efficiently",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.29072"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/czg1225/PEAR-Go"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.29072"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "PEAR-Go: Learning to Use Robots Efficiently",
+  "id": "paper-2612.29072",
+  "ids": {
+   "arxiv": "2612.29072"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Zigeng Chen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhenxiong Tan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xinchao Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From National University of Singapore",
+   "49 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28983"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.28983"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://zoushilong1024.github.io/Pelican-Sim2.0/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+  "id": "paper-2612.28983",
+  "ids": {
+   "arxiv": "2612.28983"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Shilong Zou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Qinghua Xing",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xiaozhu Ju",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From X-Humanoid",
+   "14 upvotes on Hugging Face",
+   "Backed by: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28590"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/UNIA0735/roboforcing-code"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "id": "paper-2612.28590",
+  "ids": {
+   "arxiv": "2612.28590"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Runjia Qian",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yunhan Zhou",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Riemann Dynamics",
+   "22 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.29012"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Pampaj7/TETHER"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+  "id": "paper-2612.29012",
+  "ids": {
+   "arxiv": "2612.29012"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Leonardo Pampaloni",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Andreas Møgelmose",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.27404"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/worv-ai/COOK-E"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27404"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://worv-ai.github.io/COOK-E/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "id": "paper-2612.27404",
+  "ids": {
+   "arxiv": "2612.27404"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Jin Hyeon Kim",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Seonghu Jeon",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yunsung Lee",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From maum-ai",
+   "51 upvotes on Hugging Face",
+   "Backed by: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27557"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/eyal-weiss/refit"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+  "id": "paper-2612.27557",
+  "ids": {
+   "arxiv": "2612.27557"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Eyal Weiss",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yulun Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jiaoyang Li",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27525"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/michigan-traffic-lab/LOFT-Sim"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+  "id": "paper-2612.27525",
+  "ids": {
+   "arxiv": "2612.27525"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Xingyi He",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xingmin Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Henry X. Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Urban air mobility (UAM) is emerging in cities, with early deployments operating repeated routes. As UAM grows from isolated flights into dense, high-tempo services, the prevailing trajectory-based operating model, which provides operational safety by coordinating each…",
+  "topics": [],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27082"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://lauyihong.github.io/act2see/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+  "id": "paper-2612.27082",
+  "ids": {
+   "arxiv": "2612.27082"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yifeng Liu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yuzhen Chen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Fangneng Zhan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27229"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://orangesodahub.github.io/Cardea/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+  "id": "paper-2612.27229",
+  "ids": {
+   "arxiv": "2612.27229"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Xiuyu Yang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Haoyu Zhen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Chuang Gan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.26425"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+  "id": "paper-2612.26425",
+  "ids": {
+   "arxiv": "2612.26425"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Qin Zhao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Haobo Li",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Robbyant",
+   "14 upvotes on Hugging Face",
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.26945"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://richadoxy.github.io/monocatch/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+  "id": "paper-2612.26945",
+  "ids": {
+   "arxiv": "2612.26945"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Xiyue Dong",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ke Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Renjing Xu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed RGB camera, MonoCatch predicts where and when to intercept the object. Its…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.27471"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://hydrofoooil.github.io/COHERE/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+  "id": "paper-2612.27471",
+  "ids": {
+   "arxiv": "2612.27471"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Ting Mao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Bin Qiu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ping Luo",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+  "country": null,
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.24235"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/Wrioste/ARISE"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+  "id": "paper-2612.24235",
+  "ids": {
+   "arxiv": "2612.24235"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Mu Huang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yubin Hu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Robbyant",
+   "13 upvotes on Hugging Face",
+   "Backed by: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+  "country": null,
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.23820"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://xjh19971.github.io/RotSTHN/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+  "id": "paper-2612.23820",
+  "ids": {
+   "arxiv": "2612.23820"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Jiuhong Xiao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ning Zhang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From New York University",
+   "1 upvotes on Hugging Face",
+   "Backed by: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a…",
+  "topics": [
+   "Drones",
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "Aktoria Robotics",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/aktoria-robotics"
+   },
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+  "id": "round-aktoriarobotics",
+  "ids": {
+   "x_status": "2133022647214895243"
+  },
+  "india": true,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $6 Mn",
+   "seen in two independent places"
+  ],
+  "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
+  "reasons": [
+   "Backed by: launch post or video, raised $6 Mn, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": {
+   "amount": "$6 Mn",
+   "company": "Aktoria Robotics",
+   "lead": "Accel",
+   "round_type": "seed"
+  },
+  "section": "money",
+  "summary": "Robotics startup Aktoria Robotics has raised $6 million in a seed funding round led by Accel, with participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors. The fresh…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": "Accel",
+  "why": "",
+  "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+ },
+ {
+  "clue": "Funding news",
+  "company": "Dynolt",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+  "id": "round-dynolt",
+  "ids": {},
+  "india": true,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised $5 Mn"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised $5 Mn"
+  ],
+  "round": {
+   "amount": "$5 Mn",
+   "company": "Dynolt",
+   "lead": "Transition VC",
+   "round_type": "pre-Series A"
+  },
+  "section": "money",
+  "summary": "Bengaluru-based power electronics design and manufacturing startup Dynolt has raised $5 million in a pre-Series A funding round led by existing investor Transition VC. The round comprises a mix of…",
+  "topics": [
+   "Manufacturing"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "SpaceRelays",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+  "id": "round-spacerelays",
+  "ids": {},
+  "india": true,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised Rs 8.58 Cr"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised Rs 8.58 Cr"
+  ],
+  "round": {
+   "amount": "Rs 8.58 Cr",
+   "company": "SpaceRelays",
+   "lead": "Campus Fund",
+   "round_type": "pre-seed"
+  },
+  "section": "money",
+  "summary": "Spacetech startup SpaceRelays has raised Rs 8.58 crore in a pre-seed funding round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also participated in the round. The fresh…",
+  "topics": [
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "ASTRM Intelligence Labs",
+  "country": "India",
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+  "id": "round-astrmintelligencelabs",
+  "ids": {},
+  "india": true,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised $8.3 Mn"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised $8.3 Mn"
+  ],
+  "round": {
+   "amount": "$8.3 Mn",
+   "company": "ASTRM Intelligence Labs",
+   "lead": "Elevation Capital",
+   "round_type": null
+  },
+  "section": "money",
+  "summary": "Bengaluru-based defence technology startup ASTRM Intelligence Labs has raised $8.3 million in a funding round led by Elevation Capital, with participation from Mukesh Bansal’s Meraki Labs. The fresh…",
+  "topics": [
+   "Defence"
+  ],
+  "tracked_investor": "Elevation",
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "Unmannd",
+  "country": "India",
+  "day": "2026-12-15",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+  "id": "round-unmannd",
+  "ids": {},
+  "india": true,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised Rs 48 Cr"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised Rs 48 Cr"
+  ],
+  "round": {
+   "amount": "Rs 48 Cr",
+   "company": "Unmannd",
+   "lead": "Speciale Invest and Accel",
+   "round_type": "seed"
+  },
+  "section": "money",
+  "summary": "Defence technology startup Unmannd has raised Rs 47.65 crore or approximately $5.2 million in a seed funding round led by an existing investor Accel with participation from existing from Speciale…",
+  "topics": [
+   "Defence"
+  ],
+  "tracked_investor": "Accel",
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "Kara",
+  "country": null,
+  "day": "2026-12-14",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/kara"
+   },
+   {
+    "checked": true,
+    "label": "TechCrunch",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Kara launched on X",
+  "id": "round-kara",
+  "ids": {
+   "x_status": "2132534683472900565"
+  },
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $8.2M",
+   "seen in two independent places"
+  ],
+  "quote": "Today, we’re announcing our $8.2M seed round, led by @Initialized, with participation from @ycombinator, and angels like @paulg, @MattBellamy, and @JasonMiller to build the future of computing with diamond. For over half a century, silicon has been the foundation of modern…",
+  "reasons": [
+   "Backed by: launch post or video, raised $8.2M, seen in two independent places",
+   "Sources are probably about the same company (same name, both in chips)"
+  ],
+  "round": {
+   "amount": "$8.2M",
+   "company": "Kara",
+   "lead": "Initialized",
+   "round_type": "Seed"
+  },
+  "section": "money",
+  "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+  "topics": [
+   "Chips"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
+ },
+ {
+  "clue": "Funding news",
+  "company": "Prime Minute",
+  "country": null,
+  "day": "2026-12-11",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "TechCrunch",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+  "id": "round-primeminute",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised $24.5M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised $24.5M"
+  ],
+  "round": {
+   "amount": "$24.5M",
+   "company": "Prime Minute",
+   "lead": null,
+   "round_type": null
+  },
+  "section": "money",
+  "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+  "topics": [
+   "Defence"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Funding news",
+  "company": "World Mechanics",
+  "country": null,
+  "day": "2026-12-09",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "TechCrunch",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "id": "round-worldmechanics",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "raised $30 million"
+  ],
+  "quote": "",
+  "reasons": [
+   "Backed by: raised $30 million"
+  ],
+  "round": {
+   "amount": "$30 million",
+   "company": "World Mechanics",
+   "lead": null,
+   "round_type": null
+  },
+  "section": "money",
+  "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Mecka",
+  "country": null,
+  "day": "2026-12-08",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/mecka"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Mecka launched on X",
+  "id": "round-mecka",
+  "ids": {
+   "x_status": "2130358491034554688"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $126M"
+  ],
+  "quote": "Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever…",
+  "reasons": [
+   "Backed by: launch post or video, raised $126M"
+  ],
+  "round": {
+   "amount": "$126M",
+   "company": "Mecka",
+   "lead": null,
+   "round_type": "Series C"
+  },
+  "section": "money",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/joshavata/status/2130358491034554688"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "TerraFirma",
+  "country": null,
+  "day": "2026-12-01",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/terrafirma-series-b"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "TerraFirma launched on X",
+  "id": "round-terrafirma",
+  "ids": {
+   "x_status": "2127803329870807143"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $290M"
+  ],
+  "quote": "Today, TerraFirma is announcing a $290M Series B at a $2.9B valuation, led by @felicis. This is not a science experiment. Robotic construction is already working at scale: - 80+ robotic machines deployed, with 100+ more on the way - 18+ contracts completed or underway across…",
+  "reasons": [
+   "Backed by: launch post or video, raised $290M"
+  ],
+  "round": {
+   "amount": "$290M",
+   "company": "TerraFirma",
+   "lead": null,
+   "round_type": "Series B"
+  },
+  "section": "money",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "NUVACORE",
+  "country": null,
+  "day": "2026-11-30",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/nuvacore-series-a"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "NUVACORE launched on X",
+  "id": "round-nuvacore",
+  "ids": {
+   "x_status": "2127387663217074234"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $200M"
+  ],
+  "quote": "Today we're sharing that NUVACORE is finalizing a Series A of over $200M, valuing the company in excess of $2.2B upon closing, to build next-gen CPU technology for the agentic AI era. Grateful to @coatuemgmt for leading the round and @arm for their planned investment.",
+  "reasons": [
+   "Backed by: launch post or video, raised $200M"
+  ],
+  "round": {
+   "amount": "$200M",
+   "company": "NUVACORE",
+   "lead": null,
+   "round_type": "Series A"
+  },
+  "section": "money",
+  "summary": "",
+  "topics": [],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/NUVACOREAI/status/2127387663217074234"
+ },
+ {
+  "clue": "Launch post on X",
+  "company": "Lute",
+  "country": null,
+  "day": "2026-11-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/lute"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Lute launched on X",
+  "id": "round-lute",
+  "ids": {
+   "x_status": "2125609202378821722"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "launch post or video",
+   "raised $20M"
+  ],
+  "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
+  "reasons": [
+   "Backed by: launch post or video, raised $20M"
+  ],
+  "round": {
+   "amount": "$20M",
+   "company": "Lute",
+   "lead": null,
+   "round_type": "Seed"
+  },
+  "section": "money",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "",
+  "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
+ }
+]
