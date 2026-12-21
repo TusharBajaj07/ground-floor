@@ -47,6 +47,7 @@ class Settings(BaseModel):
     limits: Limits = Limits()
     disabled_sources: dict[str, str] = {}
     established: list[str] = []
+    established_groups: list[str] = []
 
     def topics_in(self, text: str) -> list[str]:
         return [name for name, terms in self.topics.items() if has_term(text, terms)]
@@ -55,7 +56,9 @@ class Settings(BaseModel):
         return has_term(text, self.india_markers) is not None
 
     def is_established(self, company: str) -> bool:
-        return norm_name(company) in {norm_name(e) for e in self.established}
+        name = norm_name(company)
+        first = norm_name(company.split()[0]) if company.split() else ""
+        return name in {norm_name(e) for e in self.established} or first in self.established_groups
 
 
 def load(path: Path | None = None) -> Settings:

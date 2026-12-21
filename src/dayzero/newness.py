@@ -10,6 +10,7 @@ from datetime import date
 
 from .match import Group
 from .settings import Settings
+from .sources.huggingface import ACADEMIC
 
 INTRO = re.compile(
     r"\b(?:out of stealth|introducing|we'?re launching|today,? we(?:'re| are)? (?:launch|introduc|announc|unveil)\w*"
@@ -38,6 +39,8 @@ def rejected(g: Group, settings: Settings, dismissed: dict[str, str]) -> str | N
             return "several launches already"
         if re.search(r"universit|institute of tech", s.company, re.IGNORECASE):
             return "a university, not a company"
+        if s.source == "huggingface" and ACADEMIC.search(s.company):
+            return "a class or research project"
     return None
 
 

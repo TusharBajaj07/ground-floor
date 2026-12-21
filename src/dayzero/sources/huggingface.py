@@ -24,7 +24,8 @@ MAX_AGE_DAYS = 548  # 18 months
 MAX_UPLOADS = 80  # beyond this it is a benchmark or a data dump
 ACADEMIC = re.compile(
     r"universit|institut|college|school|academy|laborat|\bcourse|hackathon|student|\bclub\b|\bteam\b|benchmark|\bbench\b"
-    r"|challenge|competition|community|projects?\b|group\b|workshop|tutorial|\btest|sjtu|\btum\b|robotum|\bhit\b|\bucu\b|\bmit\b|\beth\b|\bagent\b|^open|(?:fall|spring|winter|summer) ?20|20\d\d (?:fall|spring)",
+    r"|challenge|competition|community|projects?\b|group\b|workshop|tutorial|\btest|sjtu|\btum\b|robotum|\bhit\b|\bucu\b|\bmit\b|\beth\b|\bagent\b|^open|(?:fall|spring|winter|summer) ?20"
+    r"|collection|\b20[2-9]\d\b",
     re.IGNORECASE,
 )
 COMPANY = re.compile(

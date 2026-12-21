@@ -59,3 +59,6 @@ disabled_sources:
 
 # Large, well-known names that are never 'new companies'.
 established: ["meta", "google", "nvidia", "openai", "anthropic", "microsoft", "amazon", "amazon far", "apple", "tesla", "boston dynamics", "unitree", "doordash", "xpeng", "mistral ai", "black forest labs", "figure", "agility robotics", "abb", "samsung", "sony", "bytedance", "tencent", "alibaba", "xiaomi", "huawei", "hugging face", "pollen robotics", "rivian", "weride.ai", "niantic spatial", "deep robotics", "ubtech", "physical intelligence", "agibot", "x square robot", "engineai", "brainco", "smartdoll land", "kandinskylab.ai", "leju robotics", "galbot", "fourier", "robotera"]
+
+# Any name starting with one of these is a division of that company ("Amazon Frontier AI & Robotics").
+established_groups: ["amazon", "google", "nvidia", "microsoft", "openai", "samsung", "huawei", "alibaba", "tencent", "bytedance", "xiaomi", "tesla"]

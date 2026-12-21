@@ -125,3 +125,17 @@ def test_claude_links_name_the_site_they_open(settings):
     s = sig(source="agent", url="https://www.siliconangle.com/x", facts=NEW)
     assert cards.evidence([s])[0].label == "siliconangle.com"
     assert cards.site_name("https://x.com/a/status/1") == "X post" and cards.site_name("https://techcrunch.com/a") == "techcrunch.com"
+
+
+@pytest.mark.parametrize(
+    "name, shown",
+    [
+        ("Amazon Frontier AI & Robotics", False),
+        ("Physical AI 2026 Toy Blocks Collection_NCHU", False),
+        ("Simplexity Robotics", True),
+        ("Tesla Motors Robotics", False),
+    ],
+)
+def test_divisions_and_class_projects_are_not_startups(settings, name, shown):
+    got = cards.build([sig("huggingface", name, section=Section.ABOUT, facts={"account_created": "2026-11-17"})], settings, TODAY)
+    assert names(got, Section.ABOUT) == ([name] if shown else [])
