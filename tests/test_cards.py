@@ -119,3 +119,8 @@ def test_claude_item_joins_the_card_it_was_written_for(settings):
     assert len(cards.build([post, agent], settings, TODAY)) == 1
     other = agent.model_copy(update={"facts": {}})
     assert len(match.group([post, other], settings)) == 2  # a name alone never joins
+
+
+def test_claude_links_name_the_site_they_open(settings):
+    s = sig(source="agent", url="https://www.siliconangle.com/x", facts=NEW)
+    assert cards.evidence([s])[0].label.endswith("siliconangle.com")

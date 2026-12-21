@@ -30,9 +30,9 @@
 <thead><tr><th>Company</th><th>Amount</th><th>Round</th><th>Lead investor</th><th>Date</th><th>Source</th></tr></thead><tbody>
 {% for c in cards %}
 <tr data-topics="{{ c.topics | join('|') }}" data-india="{{ 1 if c.india else 0 }}">
-<td><strong>{{ c.company }}</strong>{% if c.tracked_investor %}<br>{{ c.tracked_investor }} named in this round{% endif %}</td>
+<td><strong>{{ c.company }}</strong>{% set others = c.tracked_investor.split(', ') | reject('in', c.round.lead or '') | list if c.tracked_investor else [] %}{% if others %}<br>{{ others | join(', ') }} named in this round{% endif %}</td>
 <td class="sum">{{ c.round.amount or 'Not stated' }}</td>
-<td>{% if c.round.round_type %}{{ c.round.round_type | capitalize }}{% else %}<span class="unknown">Not stated</span>{% endif %}</td>
+<td>{% if c.round.round_type %}{{ (c.round.round_type | capitalize).replace('series a', 'Series A').replace('series b', 'Series B').replace('Series a', 'Series A').replace('Series b', 'Series B').replace('Series c', 'Series C') }}{% else %}<span class="unknown">Not stated</span>{% endif %}</td>
 <td>{% if c.round.lead %}{{ c.round.lead }}{% else %}<span class="unknown">Not stated</span>{% endif %}</td>
 <td>{{ c.day | shortday }}</td>
 <td>{% for e in c.evidence[:2] %}<a href="{{ e.url }}" rel="noopener">{{ e.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>

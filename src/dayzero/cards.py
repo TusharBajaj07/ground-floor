@@ -10,7 +10,7 @@ from .models import Card, Evidence, Person, Section, Signal
 from .newness import clues, is_new, rejected
 from .settings import Settings
 from .sources import LABELS
-from .text import clean, norm_name
+from .text import clean, domain_of, norm_name
 
 # Sources that read the same thing are one witness, not two.
 WITNESS = {"launchvideo": "x", "doomers": "x", "arxiv": "paper", "hf_papers": "paper", "entrackr": "press", "techcrunch": "press"}
@@ -223,7 +223,7 @@ def evidence(signals: list[Signal]) -> list[Evidence]:
             Evidence(
                 source=s.source,
                 url=s.url,
-                label=str(s.facts.get("label") or LABELS.get(s.source, s.source)),
+                label=str(s.facts.get("label") or (domain_of(s.url) if s.source == "agent" else None) or LABELS.get(s.source, s.source)),
                 checked=not s.facts.get("unchecked", False),
             ),
         )
