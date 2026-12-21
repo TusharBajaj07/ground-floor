@@ -313,6 +313,55 @@
  },
  {
   "clue": "Found by Claude's web search",
+  "company": "Lore Space",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "orbital-wire.com",
+    "source": "agent",
+    "url": "https://orbital-wire.com/commercial-spaceflight/lore-space-raises-10-million-mars-mission/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+  "id": "lorespace",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Lauren Lyons",
+    "role": "Founder",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $10M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $10M"
+  ],
+  "round": {
+   "amount": "$10M",
+   "company": "Lore Space",
+   "lead": "Kindred Ventures",
+   "round_type": "Pre-seed"
+  },
+  "section": "launched",
+  "summary": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+  "topics": [
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "Founded by a former SpaceX engineer and Firefly Aerospace operating chief; it lists paying-payload partners for a first Mars flight aimed at late 2028.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
   "company": "1AU",
   "country": "United States",
   "day": "2026-12-16",
@@ -1167,18 +1216,18 @@
  {
   "clue": "Added to YC's directory",
   "company": "Ergodex AI",
-  "country": "San Francisco, CA, USA",
+  "country": "United States",
   "day": "2026-11-25",
   "evidence": [
    {
     "checked": true,
-    "label": "Y Combinator directory",
-    "source": "yc",
+    "label": "ycombinator.com",
+    "source": "agent",
     "url": "https://www.ycombinator.com/companies/ergodex-ai"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Ergodex AI joined YC's Fall 2026 batch",
+  "headline": "Software that uses AI agents to help design computer chips and check that the designs work.",
   "id": "ergodexai",
   "ids": {
    "domain": "ergodex.ai",
@@ -1187,20 +1236,29 @@
   "india": false,
   "match": "confirmed",
   "new_today": false,
-  "people": [],
-  "proof": [],
+  "people": [
+   {
+    "name": "Yugesh Kothari",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [
+   "seen in two independent places"
+  ],
   "quote": "",
   "reasons": [
-   "Looks new: website registered Apr 2025, in YC's Fall 2026 batch"
+   "Looks new: website registered Apr 2025, in YC's Fall 2026 batch",
+   "Evidence: seen in two independent places"
   ],
   "round": null,
   "section": "launched",
-  "summary": "Full-stack AI-native Agentic chip design",
+  "summary": "Software that uses AI agents to help design computer chips and check that the designs work.",
   "topics": [
    "Chips"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "A Y Combinator company of about 12 people aimed at chip design and testing, a slow and costly step in making any new chip.",
   "x_post": null
  },
  {
@@ -1339,18 +1397,18 @@
  {
   "clue": "Shared robotics data on Hugging Face",
   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
-  "country": null,
+  "country": "China",
   "day": "2026-12-21",
   "evidence": [
    {
     "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
+    "label": "huggingface.co",
+    "source": "agent",
     "url": "https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Nanjing BSR Intelligence Technology Co., Ltd. uploaded its first robotics dataset",
+  "headline": "Sells recordings of human movement, including the force of each step, for training robots.",
   "id": "nanjingbsrintelligencetechnology",
   "ids": {
    "hf": "bsr-nimi"
@@ -1360,60 +1418,22 @@
   "new_today": false,
   "people": [],
   "proof": [
-   "public dataset or model"
+   "public dataset or model",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: Hugging Face account opened Dec 2026"
+   "Looks new: Hugging Face account opened Dec 2026",
+   "Evidence: public dataset or model, seen in two independent places"
   ],
   "round": null,
   "section": "about_to_launch",
-  "summary": "Uploaded 1 robotics dataset, starting with “BSR KINEFORCE”.",
+  "summary": "Sells recordings of human movement, including the force of each step, for training robots.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "Simplexity Robotics",
-  "country": null,
-  "day": "2026-12-20",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/simplexityrobotics/DRAM-PI05-RMBench"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Simplexity Robotics uploaded its first robotics model",
-  "id": "simplexityrobotics",
-  "ids": {
-   "hf": "simplexityrobotics"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Nov 2026"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 1 robotics model, starting with “DRAM PI05 RMBench”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
+  "why": "It released a free sample of walking data and offers commercial licences; the sample covers only one person so far.",
   "x_post": null
  },
  {
@@ -1424,15 +1444,22 @@
   "evidence": [
    {
     "checked": true,
+    "label": "evophys.com",
+    "source": "agent",
+    "url": "https://evophys.com/"
+   },
+   {
+    "checked": true,
     "label": "Hugging Face",
     "source": "huggingface",
     "url": "https://huggingface.co/datasets/EvoPhys-AI/LotusTea"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "EvoPhys AI is sharing robotics datasets",
+  "headline": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
   "id": "evophysai",
   "ids": {
+   "domain": "evophys.com",
    "hf": "evophys-ai"
   },
   "india": false,
@@ -1440,148 +1467,36 @@
   "new_today": false,
   "people": [],
   "proof": [
-   "public dataset or model"
+   "public dataset or model",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: Hugging Face account opened Dec 2026"
+   "Looks new: Hugging Face account opened Dec 2026",
+   "Evidence: public dataset or model, seen in two independent places"
   ],
   "round": null,
   "section": "about_to_launch",
-  "summary": "Uploaded 1 robotics dataset, starting with “LotusTea”.",
+  "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "US fundraise filing",
-  "company": "Mondio Robotics, Inc.",
-  "country": "San Antonio, TX, USA",
-  "day": "2026-12-18",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "US Form D filing",
-    "source": "formd",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170828&type=D"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Mondio Robotics, Inc. filed notice of a private fundraise",
-  "id": "mondiorobotics",
-  "ids": {
-   "cik": "2170828"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "fundraise filing"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: filed a first notice of a private fundraise"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "RebelDot Robotics",
-  "country": null,
-  "day": "2026-12-18",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/RebelDot/fr3-pick-place-cube-pi0"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "RebelDot Robotics is sharing robotics models",
-  "id": "rebeldotrobotics",
-  "ids": {
-   "hf": "rebeldot"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Jun 2026"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 5 robotics models, starting with “fr3 pick place cube pi0”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "intelligence++",
-  "country": null,
-  "day": "2026-12-17",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "intelligence++ is sharing robotics datasets",
-  "id": "intelligence",
-  "ids": {
-   "hf": "ipplab"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Oct 2025"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 1 robotics dataset, starting with “DirectAct MultiRoute”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
+  "why": "It has published its own models and a public test of how well such AI remembers changes to objects.",
   "x_post": null
  },
  {
   "clue": "US fundraise filing",
   "company": "Anyo Robotics Inc.",
-  "country": "Dover, DE, USA",
+  "country": "Singapore",
   "day": "2026-12-16",
   "evidence": [
+   {
+    "checked": true,
+    "label": "anyorobotics.ai",
+    "source": "agent",
+    "url": "https://anyorobotics.ai/"
+   },
    {
     "checked": true,
     "label": "US Form D filing",
@@ -1590,118 +1505,63 @@
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Anyo Robotics Inc. filed notice of a private fundraise",
+  "headline": "Records skilled workers to train robots, remotely supervises robot fleets, and sells and services robots.",
   "id": "anyorobotics",
   "ids": {
-   "cik": "2170372"
+   "cik": "2170372",
+   "domain": "anyorobotics.ai"
   },
   "india": false,
   "match": "confirmed",
   "new_today": false,
-  "people": [],
-  "proof": [
-   "fundraise filing"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: filed a first notice of a private fundraise"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "RoadData.AI",
-  "country": null,
-  "day": "2026-12-16",
-  "evidence": [
+  "people": [
    {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/roaddata-ai/continuous-driving-lerobot"
+    "name": "Gabby Dizon",
+    "role": "Founder",
+    "url": null
+   },
+   {
+    "name": "Mark Kooijman",
+    "role": "Founder",
+    "url": null
+   },
+   {
+    "name": "Janna de Guzman",
+    "role": "Founder",
+    "url": null
    }
   ],
-  "first_seen": "2026-12-22",
-  "headline": "RoadData.AI is sharing robotics datasets",
-  "id": "roaddataai",
-  "ids": {
-   "hf": "roaddata-ai"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
   "proof": [
-   "public dataset or model"
+   "fundraise filing",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: Hugging Face account opened Oct 2026"
+   "Looks new: filed a first notice of a private fundraise",
+   "Evidence: fundraise filing, seen in two independent places"
   ],
   "round": null,
   "section": "about_to_launch",
-  "summary": "Continuous Driving (LeRobot) Real-world continuous dashcam driving through New York City in the rain, as a LeRobot dataset pairing each camera frame with the car's speed and turn rate.",
+  "summary": "Records skilled workers to train robots, remotely supervises robot fleets, and sells and services robots.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "XenseRobotics",
-  "country": null,
-  "day": "2026-12-16",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/Xense/Assemble_Keycaps_1209"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "XenseRobotics is sharing robotics datasets",
-  "id": "xenserobotics",
-  "ids": {
-   "hf": "xense"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Nov 2025"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Uploaded 4 robotics datasets, starting with “Assemble Keycaps 1209”.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
+  "why": "It has filed for a private fundraise and says its data recording is already running, with robot supervision handled from Manila.",
   "x_post": null
  },
  {
   "clue": "Shared robotics data on Hugging Face",
   "company": "SE3 Labs",
-  "country": null,
+  "country": "United States",
   "day": "2026-12-15",
   "evidence": [
+   {
+    "checked": true,
+    "label": "ycombinator.com",
+    "source": "agent",
+    "url": "https://www.ycombinator.com/companies/se3-labs"
+   },
    {
     "checked": true,
     "label": "Hugging Face",
@@ -1710,38 +1570,63 @@
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "SE3 Labs is sharing robotics datasets",
+  "headline": "Tests robot makers' software on real robots and turns the failures into new training data.",
   "id": "se3labs",
   "ids": {
+   "domain": "se3labs.ai",
    "hf": "se3labs"
   },
   "india": false,
   "match": "confirmed",
   "new_today": false,
-  "people": [],
+  "people": [
+   {
+    "name": "Paige Xu",
+    "role": "Founder and CEO",
+    "url": null
+   },
+   {
+    "name": "Conan Yu",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Mark Chen",
+    "role": "Co-founder and CTO",
+    "url": null
+   }
+  ],
   "proof": [
-   "public dataset or model"
+   "public dataset or model",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: Hugging Face account opened Oct 2026"
+   "Looks new: Hugging Face account opened Oct 2026",
+   "Evidence: public dataset or model, seen in two independent places"
   ],
   "round": null,
   "section": "about_to_launch",
-  "summary": "Uploaded 2 robotics datasets, starting with “real robodojo eval gpt 6 3 astra zeroshot”.",
+  "summary": "Tests robot makers' software on real robots and turns the failures into new training data.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "Its chief executive co-founded the robotics company OpenMind and has put four-legged robots to work on factory floors.",
   "x_post": null
  },
  {
   "clue": "US fundraise filing",
   "company": "Cleanslate Robotics, Inc.",
-  "country": "Hoffman Estates, IL, USA",
+  "country": "United States",
   "day": "2026-11-25",
   "evidence": [
+   {
+    "checked": true,
+    "label": "cleanslaterobotics.us",
+    "source": "agent",
+    "url": "https://www.cleanslaterobotics.us/"
+   },
    {
     "checked": true,
     "label": "US Form D filing",
@@ -1750,30 +1635,33 @@
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Cleanslate Robotics, Inc. filed notice of a private fundraise",
+  "headline": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
   "id": "cleanslaterobotics",
   "ids": {
-   "cik": "2166655"
+   "cik": "2166655",
+   "domain": "cleanslaterobotics.us"
   },
   "india": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
   "proof": [
-   "fundraise filing"
+   "fundraise filing",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: filed a first notice of a private fundraise"
+   "Looks new: filed a first notice of a private fundraise",
+   "Evidence: fundraise filing, seen in two independent places"
   ],
   "round": null,
   "section": "about_to_launch",
-  "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+  "summary": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "It has a working machine and says it is setting up a first pilot with a large hospitality operator.",
   "x_post": null
  },
  {
@@ -1966,6 +1854,69 @@
   ],
   "tracked_investor": null,
   "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.31345"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://auro-rua.github.io/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "An open AI that practised only in software went on to handle unfamiliar objects with real robot arms.",
+  "id": "paper-2612.31345",
+  "ids": {
+   "arxiv": "2612.31345"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Rui Li",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zexin He",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xingang Pan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "An open AI that practised only in software went on to handle unfamiliar objects with real robot arms.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "The authors report it acts 5 to 50 times faster than earlier methods that reason at length before moving.",
   "x_post": null
  },
  {
@@ -2230,68 +2181,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-  "country": null,
-  "day": "2026-12-18",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.31345"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://auro-rua.github.io/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-  "id": "paper-2612.31345",
-  "ids": {
-   "arxiv": "2612.31345"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Rui Li",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zexin He",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xingang Pan",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "Benchmarking Embodied Fluid Intelligence",
   "country": null,
   "day": "2026-12-17",
@@ -2355,6 +2244,73 @@
   ],
   "tracked_investor": null,
   "why": "It gives a common yardstick for AI that has to act in the real world.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.28879"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28879"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/WZDTHU/NativeRUA"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "A robot AI writes short computer instructions from camera views and re-checks the scene after failures.",
+  "id": "paper-2612.28879",
+  "ids": {
+   "arxiv": "2612.28879"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Zidong Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Bolun Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Riemann Dynamics",
+   "21 upvotes on Hugging Face",
+   "Evidence: public code, paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A robot AI writes short computer instructions from camera views and re-checks the scene after failures.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "The open model succeeded about half the time on hard simulated tests, which shows both progress and the gap left.",
   "x_post": null
  },
  {
@@ -2427,6 +2383,143 @@
   ],
   "tracked_investor": null,
   "why": "The National University of Singapore team targets training cost. It was among the week's most upvoted robotics papers.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.28983"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.28983"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://zoushilong1024.github.io/Pelican-Sim2.0/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "One software simulator predicts what driving cars, walking machines and robot arms will see after they move.",
+  "id": "paper-2612.28983",
+  "ids": {
+   "arxiv": "2612.28983"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Shilong Zou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Qinghua Xing",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xiaozhu Ju",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From X-Humanoid",
+   "14 upvotes on Hugging Face",
+   "Evidence: paper, public code, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "One software simulator predicts what driving cars, walking machines and robot arms will see after they move.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "Cheaper practice than real-world trials; the authors say they will release the training code and the trained model.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.29012"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Pampaj7/TETHER"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "A very small add-on makes the depth vision used in robot-assisted keyhole surgery steadier and more accurate.",
+  "id": "paper-2612.29012",
+  "ids": {
+   "arxiv": "2612.29012"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Leonardo Pampaloni",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Andreas Møgelmose",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A very small add-on makes the depth vision used in robot-assisted keyhole surgery steadier and more accurate.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "It improved five existing depth systems without altering them, including two it had never been trained with.",
   "x_post": null
  },
  {
@@ -2554,143 +2647,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-  "country": null,
-  "day": "2026-12-17",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.28879"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/WZDTHU/NativeRUA"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-  "id": "paper-2612.28879",
-  "ids": {
-   "arxiv": "2612.28879"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Zidong Wang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Bolun Wang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Riemann Dynamics",
-   "21 upvotes on Hugging Face",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-  "country": null,
-  "day": "2026-12-17",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.28983"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
-   },
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.28983"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://zoushilong1024.github.io/Pelican-Sim2.0/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-  "id": "paper-2612.28983",
-  "ids": {
-   "arxiv": "2612.28983"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Shilong Zou",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Qinghua Xing",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xiaozhu Ju",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper",
-   "public code"
-  ],
-  "quote": "",
-  "reasons": [
-   "From X-Humanoid",
-   "14 upvotes on Hugging Face",
-   "Evidence: paper, public code"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
   "country": null,
   "day": "2026-12-17",
@@ -2742,64 +2698,6 @@
   "round": null,
   "section": "papers",
   "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
-  "country": null,
-  "day": "2026-12-17",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.29012"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://github.com/Pampaj7/TETHER"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
-  "id": "paper-2612.29012",
-  "ids": {
-   "arxiv": "2612.29012"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Leonardo Pampaloni",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Andreas Møgelmose",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this…",
   "topics": [
    "Robotics"
   ],
@@ -2951,6 +2849,128 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.27525"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/michigan-traffic-lab/LOFT-Sim"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "A free simulator tests managing busy air taxi routes by balancing traffic instead of booking each flight.",
+  "id": "paper-2612.27525",
+  "ids": {
+   "arxiv": "2612.27525"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Xingyi He",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xingmin Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Henry X. Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A free simulator tests managing busy air taxi routes by balancing traffic instead of booking each flight.",
+  "topics": [],
+  "tracked_investor": null,
+  "why": "In its Ann Arbor case study, the simpler approach needed far less computing and, with a small tweak, kept good safety.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.26425"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.26425"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Simulated test videos can rank robot AI correctly yet still get nearly half of the pass or fail calls wrong.",
+  "id": "paper-2612.26425",
+  "ids": {
+   "arxiv": "2612.26425"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Qin Zhao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Haobo Li",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Robbyant",
+   "14 upvotes on Hugging Face",
+   "Evidence: paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Simulated test videos can rank robot AI correctly yet still get nearly half of the pass or fail calls wrong.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "why": "A warning for anyone replacing real robot testing with software: results have to be checked against real trials.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
   "country": null,
   "day": "2026-12-16",
@@ -3014,63 +3034,65 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+  "company": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
   "country": null,
   "day": "2026-12-16",
   "evidence": [
    {
     "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.27525"
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.27471"
    },
    {
     "checked": true,
     "label": "Code or project page",
     "source": "arxiv",
-    "url": "https://github.com/michigan-traffic-lab/LOFT-Sim"
+    "url": "https://hydrofoooil.github.io/COHERE/"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
-  "id": "paper-2612.27525",
+  "headline": "Five robots practised and improved for over 200 hours with no person stepping in to reset them.",
+  "id": "paper-2612.27471",
   "ids": {
-   "arxiv": "2612.27525"
+   "arxiv": "2612.27471"
   },
   "india": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
    {
-    "name": "Xingyi He",
+    "name": "Ting Mao",
     "role": null,
     "url": null
    },
    {
-    "name": "Xingmin Wang",
+    "name": "Bin Qiu",
     "role": null,
     "url": null
    },
    {
-    "name": "Henry X. Liu",
+    "name": "Ping Luo",
     "role": null,
     "url": null
    }
   ],
   "proof": [
-   "public code",
-   "paper"
+   "paper",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: public code, paper"
+   "Evidence: paper, seen in two independent places"
   ],
   "round": null,
   "section": "papers",
-  "summary": "Urban air mobility (UAM) is emerging in cities, with early deployments operating repeated routes. As UAM grows from isolated flights into dense, high-tempo services, the prevailing trajectory-based operating model, which provides operational safety by coordinating each…",
-  "topics": [],
+  "summary": "Five robots practised and improved for over 200 hours with no person stepping in to reset them.",
+  "topics": [
+   "Robotics"
+  ],
   "tracked_investor": null,
-  "why": "",
+  "why": "Cutting the human help needed to train robots would lower one of the larger costs of teaching them new jobs.",
   "x_post": null
  },
  {
@@ -3199,117 +3221,69 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+  "company": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
   "country": null,
-  "day": "2026-12-16",
+  "day": "2026-12-15",
   "evidence": [
+   {
+    "checked": true,
+    "label": "arxiv.org",
+    "source": "agent",
+    "url": "https://arxiv.org/abs/2612.23820"
+   },
    {
     "checked": true,
     "label": "Hugging Face Papers",
     "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.26425"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-  "id": "paper-2612.26425",
-  "ids": {
-   "arxiv": "2612.26425"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Qin Zhao",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Haobo Li",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Robbyant",
-   "14 upvotes on Hugging Face",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-  "country": null,
-  "day": "2026-12-16",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.27471"
+    "url": "https://huggingface.co/papers/2612.23820"
    },
    {
     "checked": true,
     "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://hydrofoooil.github.io/COHERE/"
+    "source": "hf_papers",
+    "url": "https://xjh19971.github.io/RotSTHN/"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-  "id": "paper-2612.27471",
+  "headline": "Drones can find their position without GPS, day or night, by matching heat-camera images to satellite maps.",
+  "id": "paper-2612.23820",
   "ids": {
-   "arxiv": "2612.27471"
+   "arxiv": "2612.23820"
   },
   "india": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
    {
-    "name": "Ting Mao",
+    "name": "Jiuhong Xiao",
     "role": null,
     "url": null
    },
    {
-    "name": "Bin Qiu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Ping Luo",
+    "name": "Ning Zhang",
     "role": null,
     "url": null
    }
   ],
   "proof": [
-   "paper"
+   "paper",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: paper"
+   "From New York University",
+   "1 upvotes on Hugging Face",
+   "Evidence: paper, seen in two independent places"
   ],
   "round": null,
   "section": "papers",
-  "summary": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a…",
+  "summary": "Drones can find their position without GPS, day or night, by matching heat-camera images to satellite maps.",
   "topics": [
-   "Robotics"
+   "Drones",
+   "Space"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "Useful where GPS is jammed; on replays of nine real flights, accepted position fixes were off by about 6 to 27 metres.",
   "x_post": null
  },
  {
@@ -3367,66 +3341,6 @@
   "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures…",
   "topics": [
    "Robotics"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-  "country": null,
-  "day": "2026-12-15",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.23820"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://xjh19971.github.io/RotSTHN/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-  "id": "paper-2612.23820",
-  "ids": {
-   "arxiv": "2612.23820"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Jiuhong Xiao",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Ning Zhang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From New York University",
-   "1 upvotes on Hugging Face",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a…",
-  "topics": [
-   "Drones",
-   "Space"
   ],
   "tracked_investor": null,
   "why": "",
@@ -3537,6 +3451,62 @@
   "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
  },
  {
+  "clue": "Funding news",
+  "company": "Dynolt",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "entrackr.com",
+    "source": "agent",
+    "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+  "id": "round-dynolt",
+  "ids": {},
+  "india": true,
+  "match": "inferred",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Rajesh Sura",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Teja Kumar Balivada",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $5M",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $5M, seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
+  ],
+  "round": {
+   "amount": "$5 Mn",
+   "company": "Dynolt",
+   "lead": "Transition VC",
+   "round_type": "pre-Series A"
+  },
+  "section": "money",
+  "summary": "Power electronics, including electric vehicle chargers, designed and made in India.",
+  "topics": [
+   "Manufacturing"
+  ],
+  "tracked_investor": null,
+  "why": "It reports more than 100,000 chargers deployed within 18 months of starting sales, and an existing backer led again.",
+  "x_post": null
+ },
+ {
   "clue": "Found by Claude's web search",
   "company": "Persim Labs",
   "country": null,
@@ -3584,57 +3554,14 @@
  },
  {
   "clue": "Funding news",
-  "company": "Dynolt",
-  "country": "India",
-  "day": "2026-12-16",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Entrackr",
-    "source": "entrackr",
-    "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
-  "id": "round-dynolt",
-  "ids": {},
-  "india": true,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "raised $5 Mn"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: raised $5 Mn"
-  ],
-  "round": {
-   "amount": "$5 Mn",
-   "company": "Dynolt",
-   "lead": "Transition VC",
-   "round_type": "pre-Series A"
-  },
-  "section": "money",
-  "summary": "Bengaluru-based power electronics design and manufacturing startup Dynolt has raised $5 million in a pre-Series A funding round led by existing investor Transition VC. The round comprises a mix of…",
-  "topics": [
-   "Manufacturing"
-  ],
-  "tracked_investor": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Funding news",
   "company": "SpaceRelays",
   "country": "India",
   "day": "2026-12-16",
   "evidence": [
    {
     "checked": true,
-    "label": "Entrackr",
-    "source": "entrackr",
+    "label": "entrackr.com",
+    "source": "agent",
     "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
    }
   ],
@@ -3643,15 +3570,28 @@
   "id": "round-spacerelays",
   "ids": {},
   "india": true,
-  "match": "confirmed",
+  "match": "inferred",
   "new_today": false,
-  "people": [],
+  "people": [
+   {
+    "name": "Manasvi Bhatt",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Soumya Pratap Tripathy",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
   "proof": [
-   "raised Rs 8.58 Cr"
+   "raised Rs 8.58 crore",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: raised Rs 8.58 Cr"
+   "Evidence: raised Rs 8.58 crore, seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
   ],
   "round": {
    "amount": "Rs 8.58 Cr",
@@ -3660,12 +3600,120 @@
    "round_type": "pre-seed"
   },
   "section": "money",
-  "summary": "Spacetech startup SpaceRelays has raised Rs 8.58 crore in a pre-seed funding round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also participated in the round. The fresh…",
+  "summary": "Small laser communication units that move data quickly to and from satellites.",
   "topics": [
    "Space"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "Founded in 2025, it has Dhruva Space and the co-founders of rocket maker Skyroot among its backers.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Lore Space",
+  "country": null,
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "orbital-wire.com",
+    "source": "agent",
+    "url": "https://orbital-wire.com/commercial-spaceflight/lore-space-raises-10-million-mars-mission/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+  "id": "round-lorespace",
+  "ids": {},
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Lauren Lyons",
+    "role": "Founder",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $10M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $10M"
+  ],
+  "round": {
+   "amount": "$10M",
+   "company": "Lore Space",
+   "lead": "Kindred Ventures",
+   "round_type": "Pre-seed"
+  },
+  "section": "money",
+  "summary": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+  "topics": [
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "Founded by a former SpaceX engineer and Firefly Aerospace operating chief; it lists paying-payload partners for a first Mars flight aimed at late 2028.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "VyomIC",
+  "country": "India",
+  "day": "2026-12-16",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "business-standard.com",
+    "source": "agent",
+    "url": "https://www.business-standard.com/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Building Indian satellites in low orbit to provide location and timing signals independently of GPS.",
+  "id": "round-vyomic",
+  "ids": {},
+  "india": true,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Lokesh Kabdal",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Anurag Patil",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Vibhor Jain",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $11.5M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $11.5M"
+  ],
+  "round": {
+   "amount": "$11.5M",
+   "company": "VyomIC",
+   "lead": "Rainmatter",
+   "round_type": "Funding round"
+  },
+  "section": "money",
+  "summary": "Building Indian satellites in low orbit to provide location and timing signals independently of GPS.",
+  "topics": [
+   "Space"
+  ],
+  "tracked_investor": null,
+  "why": "The signals are meant to resist jamming; the first test satellite is planned for 2027 and 250 satellites by 2033.",
   "x_post": null
  },
  {
@@ -3676,8 +3724,8 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Entrackr",
-    "source": "entrackr",
+    "label": "entrackr.com",
+    "source": "agent",
     "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
    }
   ],
@@ -3686,29 +3734,43 @@
   "id": "round-astrmintelligencelabs",
   "ids": {},
   "india": true,
-  "match": "confirmed",
+  "match": "inferred",
   "new_today": false,
-  "people": [],
+  "people": [
+   {
+    "name": "Uddeshya Upadhyay",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Shivam Nitin Kajale",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
   "proof": [
-   "raised $8.3 Mn"
+   "raised $8.3M",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: raised $8.3 Mn"
+   "Evidence: raised $8.3M, seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
   ],
   "round": {
    "amount": "$8.3 Mn",
    "company": "ASTRM Intelligence Labs",
    "lead": "Elevation Capital",
-   "round_type": null
+   "round_type": "Funding round"
   },
   "section": "money",
-  "summary": "Bengaluru-based defence technology startup ASTRM Intelligence Labs has raised $8.3 million in a funding round led by Elevation Capital, with participation from Mukesh Bansal’s Meraki Labs. The fresh…",
+  "summary": "Software that links the Indian military's sensors, drones and command systems into one shared picture.",
   "topics": [
-   "Defence"
+   "Defence",
+   "Drones"
   ],
   "tracked_investor": "Elevation",
-  "why": "",
+  "why": "Founded in 2025 and already backed by Elevation Capital with $8.3 million for defence software in India.",
   "x_post": null
  },
  {
@@ -3719,8 +3781,8 @@
   "evidence": [
    {
     "checked": true,
-    "label": "Entrackr",
-    "source": "entrackr",
+    "label": "entrackr.com",
+    "source": "agent",
     "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
    }
   ],
@@ -3729,15 +3791,28 @@
   "id": "round-unmannd",
   "ids": {},
   "india": true,
-  "match": "confirmed",
+  "match": "inferred",
   "new_today": false,
-  "people": [],
+  "people": [
+   {
+    "name": "Yeshwanth Reddy",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Hemaditya Prasad",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
   "proof": [
-   "raised Rs 48 Cr"
+   "raised Rs 47.65 crore",
+   "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: raised Rs 48 Cr"
+   "Evidence: raised Rs 47.65 crore, seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
   ],
   "round": {
    "amount": "Rs 48 Cr",
@@ -3746,12 +3821,13 @@
    "round_type": "seed"
   },
   "section": "money",
-  "summary": "Defence technology startup Unmannd has raised Rs 47.65 crore or approximately $5.2 million in a seed funding round led by an existing investor Accel with participation from existing from Speciale…",
+  "summary": "Heavy-duty drones that carry supplies, and self-flying systems for military logistics and security.",
   "topics": [
-   "Defence"
+   "Defence",
+   "Drones"
   ],
   "tracked_investor": "Accel",
-  "why": "",
+  "why": "Founded in 2025, it drew a second investment from Accel, which led this $5.2 million round.",
   "x_post": null
  },
  {
@@ -3809,46 +3885,52 @@
   "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
  },
  {
-  "clue": "Funding news",
-  "company": "Prime Minute",
-  "country": null,
-  "day": "2026-12-11",
+  "clue": "Found by Claude's web search",
+  "company": "Nabhdrishti Aerospace",
+  "country": "India",
+  "day": "2026-12-14",
   "evidence": [
    {
     "checked": true,
-    "label": "TechCrunch",
-    "source": "techcrunch",
-    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    "label": "india.entrepreneur.com",
+    "source": "agent",
+    "url": "https://india.entrepreneur.com/business-news/35north-ventures-leads-inr-77-cr-funding-round-in-nabhdrishti-aerospace"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-  "id": "round-primeminute",
+  "headline": "Small jet engines for uncrewed aircraft, designed and built in India.",
+  "id": "round-nabhdrishtiaerospace",
   "ids": {},
-  "india": false,
+  "india": true,
   "match": "confirmed",
-  "new_today": false,
-  "people": [],
+  "new_today": true,
+  "people": [
+   {
+    "name": "Rohit Chouhan",
+    "role": "Co-founder and CEO",
+    "url": null
+   }
+  ],
   "proof": [
-   "raised $24.5M"
+   "raised Rs 77 crore"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: raised $24.5M"
+   "Evidence: raised Rs 77 crore"
   ],
   "round": {
-   "amount": "$24.5M",
-   "company": "Prime Minute",
-   "lead": null,
-   "round_type": null
+   "amount": "Rs 77 crore",
+   "company": "Nabhdrishti Aerospace",
+   "lead": "35North Ventures",
+   "round_type": "Pre-Series A"
   },
   "section": "money",
-  "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+  "summary": "Small jet engines for uncrewed aircraft, designed and built in India.",
   "topics": [
-   "Defence"
+   "Space"
   ],
   "tracked_investor": null,
-  "why": "",
+  "why": "It has run over 100 ground tests of its first engine and holds an Indian Navy contract for a fighter jet engine control system.",
   "x_post": null
  },
  {
@@ -3897,6 +3979,74 @@
   "tracked_investor": null,
   "why": "Founded by Carnegie Mellon researchers, who say it already runs daily in a working foundry. Valor Equity Partners invested.",
   "x_post": "https://x.com/weiyezha/status/2131087969486348660"
+ },
+ {
+  "clue": "Funding news",
+  "company": "Prime Minute",
+  "country": "United States",
+  "day": "2026-12-10",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "techcrunch.com",
+    "source": "agent",
+    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Self-steering water canisters dropped from aircraft to put out wildfires while they are small.",
+  "id": "round-primeminute",
+  "ids": {
+   "domain": "prime-minute.com"
+  },
+  "india": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Ronen Korman",
+    "role": "CEO",
+    "url": null
+   },
+   {
+    "name": "Lior Susan",
+    "role": "Executive chairman",
+    "url": null
+   },
+   {
+    "name": "Itai Mendelsohn",
+    "role": "COO",
+    "url": null
+   },
+   {
+    "name": "Gabe Sganga",
+    "role": "Chief growth officer",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $24.5M",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $24.5M, seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
+  ],
+  "round": {
+   "amount": "$24.5M",
+   "company": "Prime Minute",
+   "lead": "Eclipse",
+   "round_type": "Pre-seed and SAFE"
+  },
+  "section": "money",
+  "summary": "Self-steering water canisters dropped from aircraft to put out wildfires while they are small.",
+  "topics": [
+   "Defence"
+  ],
+  "tracked_investor": null,
+  "why": "It plans to sell firefighting as a service and says it is working with several US states on paid trials for the 2027 fire season.",
+  "x_post": null
  },
  {
   "clue": "Funding news",
@@ -4107,7 +4257,7 @@
   "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
  },
  {
-  "clue": "Launch post on X",
+  "clue": "Found by Claude's web search",
   "company": "NUVACORE",
   "country": null,
   "day": "2026-11-30",
@@ -4115,12 +4265,12 @@
    {
     "checked": true,
     "label": "doomers.ai",
-    "source": "doomers",
+    "source": "agent",
     "url": "https://doomers.ai/launches/nuvacore-series-a"
    }
   ],
   "first_seen": "2026-12-22",
-  "headline": "NUVACORE launched on X",
+  "headline": "Designing a new main computer processor built for AI agents.",
   "id": "round-nuvacore",
   "ids": {
    "x_status": "2127387663217074234"
@@ -4131,23 +4281,24 @@
   "people": [],
   "proof": [
    "launch post or video",
-   "raised $200M"
+   "raised $200M",
+   "seen in two independent places"
   ],
   "quote": "Today we're sharing that NUVACORE is finalizing a Series A of over $200M, valuing the company in excess of $2.2B upon closing, to build next-gen CPU technology for the agentic AI era. Grateful to @coatuemgmt for leading the round and @arm for their planned investment.",
   "reasons": [
-   "Evidence: launch post or video, raised $200M"
+   "Evidence: launch post or video, raised $200M, seen in two independent places"
   ],
   "round": {
    "amount": "$200M",
    "company": "NUVACORE",
-   "lead": null,
+   "lead": "Coatue",
    "round_type": "Series A"
   },
   "section": "money",
-  "summary": "",
+  "summary": "Designing a new main computer processor built for AI agents.",
   "topics": [],
   "tracked_investor": null,
-  "why": "",
+  "why": "It announced a round of over $200 million led by Coatue, with Arm planning to invest, at a value above $2.2 billion once closed.",
   "x_post": "https://x.com/NUVACOREAI/status/2127387663217074234"
  },
  {
