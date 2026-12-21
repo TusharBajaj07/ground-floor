@@ -169,3 +169,23 @@ def test_bluesky_drops_adverts_added_by_feed_bots():
         bluesky.describe("Acme is out of stealth.\n\nIts robot welds. Source: https://a.example", "Acme")
         == "Acme is out of stealth. Its robot welds."
     )
+
+
+def test_huggingface_text_is_readable():
+    row = {
+        "id": "a/b",
+        "description": "Three bimanual demonstrations captured with handheld grippers in a kitchen. Schema v3. 3.80 GB of parquet.",
+    }
+    assert huggingface.describe(row, "Acme") == "Three bimanual demonstrations captured with handheld grippers in a kitchen."
+    assert huggingface.describe({"id": "a/b", "description": "这是一个机器人数据集" * 10}, "Acme") == ""
+    assert huggingface.COPIED.search("This is a mirror of the KUAVO data")
+
+
+def test_hackernews_ignores_games(settings):
+    hit = {
+        "title": "Show HN: End User, a game about smuggling AI chips",
+        "objectID": "1",
+        "created_at": "2026-12-20T00:00:00Z",
+        "url": "https://x.example",
+    }
+    assert hackernews.parse({"hits": [hit]}, settings) == []

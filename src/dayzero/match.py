@@ -72,5 +72,7 @@ def supporting_fact(a: Signal, b: Signal, settings: Settings) -> str | None:
 
 
 def topics(s: Signal, settings: Settings) -> list[str]:
-    text = " ".join([s.company, s.title, s.summary, s.quote, str(s.facts.get("sector", "")), str(s.facts.get("category", ""))])
+    # The directory's "chips" list includes cloud software, so there the launch's own words must say it.
+    sector = "" if s.facts.get("sector") == "chips" else str(s.facts.get("sector", ""))
+    text = " ".join([s.company, s.title, s.summary, s.quote, sector, str(s.facts.get("category", ""))])
     return settings.topics_in(text)

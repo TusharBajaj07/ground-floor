@@ -38,7 +38,7 @@ windows_days:
 limits:
   papers_per_day: 8
   detail_pages_per_run: 60
-  about_to_launch: 18
+  about_to_launch: 12
   domain_lookups_per_run: 25
   org_lookups_per_run: 400
 
@@ -49,4 +49,4 @@ disabled_sources:
   Google News: "Feed terms allow personal feed readers only."
 
 # Large, well-known names that are never 'new companies'.
-established: ["meta", "google", "nvidia", "openai", "anthropic", "microsoft", "amazon", "amazon far", "apple", "tesla", "boston dynamics", "unitree", "doordash", "xpeng", "mistral ai", "black forest labs", "figure", "agility robotics", "abb", "samsung", "sony", "bytedance", "tencent", "alibaba", "xiaomi", "huawei", "hugging face", "pollen robotics", "rivian", "weride.ai", "niantic spatial", "deep robotics", "ubtech", "physical intelligence", "agibot"]
+established: ["meta", "google", "nvidia", "openai", "anthropic", "microsoft", "amazon", "amazon far", "apple", "tesla", "boston dynamics", "unitree", "doordash", "xpeng", "mistral ai", "black forest labs", "figure", "agility robotics", "abb", "samsung", "sony", "bytedance", "tencent", "alibaba", "xiaomi", "huawei", "hugging face", "pollen robotics", "rivian", "weride.ai", "niantic spatial", "deep robotics", "ubtech", "physical intelligence", "agibot", "x square robot", "engineai", "brainco", "smartdoll land", "kandinskylab.ai", "leju robotics", "galbot", "fourier", "robotera"]

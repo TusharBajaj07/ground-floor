@@ -24,7 +24,7 @@ MAX_AGE_DAYS = 548  # 18 months
 MAX_UPLOADS = 80  # beyond this it is a benchmark or a data dump
 ACADEMIC = re.compile(
     r"universit|institut|college|school|academy|laborat|\bcourse|hackathon|student|\bclub\b|\bteam\b|benchmark|\bbench\b"
-    r"|challenge|competition|community|projects?\b|group\b|workshop|tutorial|\btest|sjtu|\btum\b|robotum|\bhit\b|\bucu\b|\bmit\b|\beth\b|(?:fall|spring|winter|summer) ?20|20\d\d (?:fall|spring)",
+    r"|challenge|competition|community|projects?\b|group\b|workshop|tutorial|\btest|sjtu|\btum\b|robotum|\bhit\b|\bucu\b|\bmit\b|\beth\b|\bagent\b|^open|(?:fall|spring|winter|summer) ?20|20\d\d (?:fall|spring)",
     re.IGNORECASE,
 )
 COMPANY = re.compile(
@@ -36,6 +36,9 @@ BOILERPLATE = re.compile(
     r"|\[more information needed\]|\{.*",
     re.IGNORECASE,
 )
+# Someone re-uploading another group's data tells us nothing about the uploader.
+COPIED = re.compile(r"\b(?:mirror|re-?upload|unofficial|copy) of\b|not (?:an |the )?official|非官方|不是官方", re.IGNORECASE)
+FOREIGN = re.compile(r"[\u0400-\u04ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
 
 
 def fetch(ctx) -> list[Signal]:
@@ -83,8 +86,10 @@ def build(author: str, rows: list[dict], org: dict, today: date) -> Signal | Non
     first = min(rows, key=lambda r: r["createdAt"])
     abouts = [describe(r, name) for r in rows]
     about = max(abouts, key=len, default="")
-    # Either it says what it is, or at least two people run a company-like account.
-    if not about and not (COMPANY.search(name) and (org.get("numUsers") or 0) >= 2):
+    # It must sound like a company, and either describe its data or have two people running it.
+    if not COMPANY.search(name) or not (about or (org.get("numUsers") or 0) >= 2):
+        return None
+    if any(COPIED.search(r.get("description") or "") for r in rows):
         return None
     kind = first["kind"]
     path = ("datasets/" if kind == "dataset" else "") + first["id"]
@@ -117,5 +122,13 @@ def describe(row: dict, name: str) -> str:
     for lead in (name, repo, name):
         if text and norm_name(text[: len(lead)]) == norm_name(lead):
             text = text[len(lead) :].lstrip(" :-–—")
-    text = clean(BOILERPLATE.sub(" ", text), 240).strip(" .:-")
-    return text if len(text) >= 50 else ""
+    text = clean(BOILERPLATE.sub(" ", text), 400).strip(" .:-")
+    if FOREIGN.search(text) or len(text) < 50:
+        return ""
+    return first_sentence(text)
+
+
+def first_sentence(text: str) -> str:
+    """Dataset cards run into schemas and file sizes after a line or so."""
+    m = re.match(r".{40,200}?[.!?](?= [A-Z0-9]|$)", text)
+    return m.group(0) if m else clean(text, 200)

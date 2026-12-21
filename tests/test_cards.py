@@ -105,3 +105,9 @@ def test_baseline_is_not_called_new(settings):
     s = sig(facts=NEW)
     assert cards.build([s], settings, TODAY)[0].new_today
     assert not cards.build([s.model_copy(update={"baseline": True})], settings, TODAY)[0].new_today
+
+
+def test_off_topic_listing_is_left_out(settings):
+    off = sig(company="Vmco", title="Vmco", summary="Persistent Linux machines for agents", facts=NEW | {"sector": "chips"})
+    on = sig(company="Dieco", title="Dieco", summary="A chip for robots", facts=NEW | {"sector": "chips"})
+    assert [c.company for c in cards.build([off, on], settings, TODAY)] == ["Dieco"]

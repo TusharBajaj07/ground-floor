@@ -15,6 +15,8 @@ from .text import clean, norm_name
 # Sources that read the same thing are one witness, not two.
 WITNESS = {"launchvideo": "x", "doomers": "x", "arxiv": "paper", "hf_papers": "paper", "entrackr": "press", "techcrunch": "press"}
 NEW_WITHIN_DAYS = 10  # something we only just noticed isn't "new" if it launched weeks ago
+# Proof the card shows anyway, as a button or as its clue.
+SHOWN_ALREADY = (["launch post or video"], ["public dataset or model"], ["fundraise filing"])
 CLUE = {
     "launchvideo": "Launch video on X",
     "doomers": "Launch post on X",
@@ -62,6 +64,9 @@ def build(signals: list[Signal], settings: Settings, today: date, dismissed: dic
             cards.append(money(g, settings, today))
         news = [s for s in g.signals if s.section in (Section.LAUNCHED, Section.ABOUT)]
         if news and not rejected(g, settings, dismissed) and is_new(g, today):
+            chosen = any(s.source in ("agent", "owner") for s in news)
+            if not chosen and not any(topics(s, settings) for s in news):
+                continue
             section = Section.LAUNCHED if Section.LAUNCHED in sections else Section.ABOUT
             cards.append(make(g, section, settings, today))
     cards = [c for c in cards if c]
@@ -188,7 +193,7 @@ def reasons(g: Group, section: Section, proof: list[str], today: date) -> list[s
             if up := s.facts.get("upvotes"):
                 out.append(f"{up} upvotes on Hugging Face")
         out = list(dict.fromkeys(out))
-    if proof and proof != ["launch post or video"]:  # that one is already visible as a button
+    if proof and proof not in SHOWN_ALREADY:
         out.append("Backed by: " + ", ".join(proof))
     if g.inferred:
         out.append(f"Sources are probably about the same company ({g.inferred})")

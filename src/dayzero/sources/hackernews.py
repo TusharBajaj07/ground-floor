@@ -10,6 +10,9 @@ from ..text import clean, domain_of, github_owner, to_date
 
 URL = "https://hn.algolia.com/api/v1/search_by_date"
 
+# On topic, but not a company making the thing.
+NOT_COMPANY = re.compile(r"\b(?:games?|puzzle|quiz|book|course|newsletter|blog|podcast|zodiac)\b", re.IGNORECASE)
+
 
 def fetch(ctx) -> list[Signal]:
     start = int(datetime.combine(ctx.since("launched"), time(), UTC).timestamp())
@@ -28,7 +31,7 @@ def parse(data: dict, settings) -> list[Signal]:
     for hit in data["hits"]:
         title = re.sub(r"^Show HN:\s*", "", clean(hit.get("title")))
         # The search matches loosely ("robotic writing"), so the title itself must be on topic.
-        if not title or not settings.topics_in(title):
+        if not title or not settings.topics_in(title) or NOT_COMPANY.search(title):
             continue
         parts = re.split(r"\s+[–—-]\s+|:\s+|,\s+", title, maxsplit=1)
         name, pitch = parts[0], parts[1] if len(parts) > 1 else ""
