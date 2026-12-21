@@ -30,40 +30,25 @@
    "needs_writing": false,
    "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
    "section": "launched",
-   "summary": "Collects teleoperation and other real-world robot data for robotics labs and companies running robots.",
+   "summary": "Records people controlling robots and sells that data to robot companies.",
    "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
   },
-  "amazonfrontierairobotics": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Amazon Frontier AI & Robotics",
-   "day": "2026-12-15",
-   "ids": {
-    "hf": "amazon-far"
-   },
-   "links": [
-    "https://huggingface.co/Amazon-FAR/Ora-BF16"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 3 robotics models, starting with “Ora BF16”.",
-   "x_post": null
-  },
   "antropirobotics": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Antropi Robotics",
    "day": "2026-11-23",
    "ids": {
     "x_status": "2124888098211525055"
    },
    "links": [
+    "https://dealroom.co/news/164723-antropi-exits-stealth-with-autonomous-cnc-factories-bootstrapped-to-prof/",
     "https://www.launchvideo.com/directory/antropi-robotics",
     "https://doomers.ai/launches/antropi-robotics-bengaluru-based-autonomous-cnc"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "🚨 Bengaluru-based Antropi Robotics (@antropirobotics) has launched its first autonomous CNC factory. Robots load CNC machines, cameras inspect parts and its Factory OS runs production. It is already shipping precision metal parts in under 7 days, with a 24-hour target.",
    "section": "launched",
-   "summary": "Robots run a CNC factory that ships precision metal parts within days",
+   "summary": "Runs a robot-operated factory that ships custom metal parts in under seven days.",
    "x_post": "https://x.com/RuntimeBRT/status/2124888098211525055"
   },
   "anyorobotics": {
@@ -96,7 +81,7 @@
    "needs_writing": false,
    "quote": "In under 6 months, we built a way to teach any robot a task by doing it once with your own hands. 🧤🤖 Today we're launching April Gloves and unveiling April Transfer.",
    "section": "launched",
-   "summary": "Sells sensor gloves and software that teach a robot arm an industrial task from one human demonstration.",
+   "summary": "Sells sensor gloves that teach a robot arm a factory job from one human demonstration.",
    "x_post": "https://x.com/april_robotics/status/2125880141888774389"
   },
   "aviern": {
@@ -125,13 +110,30 @@
     "x_status": "2133658273190461827"
    },
    "links": [
+    "https://x.com/gbtechnologia/status/2133658273190461827",
     "https://www.launchvideo.com/directory/chirp"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes robot parts in the US as an alternative to Chinese suppliers.",
+   "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
+  },
+  "cleanslaterobotics": {
+   "clue": "US fundraise filing",
+   "company": "Cleanslate Robotics, Inc.",
+   "day": "2026-11-25",
+   "ids": {
+    "cik": "2166655"
+   },
+   "links": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
    ],
    "needs_writing": true,
    "quote": "",
-   "section": "launched",
-   "summary": "Aims to expand US industrial capacity for embodied AI platforms",
-   "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
+   "section": "about_to_launch",
+   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+   "x_post": null
   },
   "embo": {
    "clue": "Launch post on X",
@@ -142,13 +144,14 @@
    },
    "links": [
     "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/",
+    "https://bsky.app/profile/veduis.bsky.social/post/3n3dz4zdg7222",
     "https://doomers.ai/launches/embo-cortex-model-cortex",
     "https://doomers.ai/launches/embo"
    ],
    "needs_writing": false,
    "quote": "Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world's largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions.",
    "section": "launched",
-   "summary": "Building a single world model, pretrained on internet video, to act as the brain for humanoid robots.",
+   "summary": "Builds an AI brain for humanoid robots that learns from internet video.",
    "x_post": "https://x.com/danijar/status/2127454824325410938"
   },
   "ergodexai": {
@@ -192,12 +195,13 @@
     "x_status": "2128993154947064023"
    },
    "links": [
+    "https://x.com/gi_labs/status/2128993154947064023",
     "https://doomers.ai/launches/general-intelligence-labs"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today we're launching the EGO2 Series: 3 new egocentric headsets + 3 add-ons (wrist cameras, tactile gloves, UMI Rail) for robot-learning data. More modalities, in one synchronized capture. 🧵",
    "section": "launched",
-   "summary": "",
+   "summary": "Sells headsets, wrist cameras and gloves that record how people move, to train robots.",
    "x_post": "https://x.com/gi_labs/status/2128993154947064023"
   },
   "instinctrobotics": {
@@ -215,7 +219,7 @@
    "needs_writing": false,
    "quote": "We're three Carnegie Mellon PhDs and a robotics professor who spent the last 8 years building physical AI. Today, we're coming out of stealth with $8M in funding to introduce Instinct Robotics. The world’s first physical AI model that can teach an industrial robot how to work…",
    "section": "launched",
-   "summary": "Makes an AI model that lets industrial robots grind parts they have not seen before, without CAD files or manual programming.",
+   "summary": "Lets factory robots grind parts they have never seen, with no programming.",
    "x_post": "https://x.com/weiyezha/status/2131087969486348660"
   },
   "intelligence": {
@@ -258,12 +262,13 @@
    "day": "2026-12-20",
    "ids": {},
    "links": [
+    "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/",
     "https://bsky.app/profile/roboticsnewsdaily.bsky.social/post/3n52qxyvz6x2r"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "KrateoSky exits stealth to lead US autonomous aerial robotics sector",
+   "summary": "Builds self-flying drones in the US for business and defence customers.",
    "x_post": null
   },
   "lute": {
@@ -274,13 +279,14 @@
     "x_status": "2125609202378821722"
    },
    "links": [
+    "https://techfundingnews.com/lute-raises-20m-from-otb-ventures-and-forward-one-to-give-robots-a-sense-of-touch/",
     "https://x.com/pfbudzianowski/status/2125609202378821722",
     "https://doomers.ai/launches/lute"
    ],
    "needs_writing": false,
    "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
    "section": "launched",
-   "summary": "Builds robot AI models that use touch as well as vision, for retail and warehouse work.",
+   "summary": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
    "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
   },
   "minoicintelligence": {
@@ -295,7 +301,7 @@
    "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Makes an AI operator that coordinates heavy machinery at industrial plants such as quarries.",
+   "summary": "Runs the heavy machines at quarries and industrial plants with AI.",
    "x_post": null
   },
   "mirdainsystems": {
@@ -348,7 +354,7 @@
    "x_post": null
   },
   "neocambrianai": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "Neocambrian AI",
    "day": "2026-12-15",
    "ids": {
@@ -356,14 +362,15 @@
     "x_status": "2132897908630638860"
    },
    "links": [
+    "https://x.com/NeocambrianAI/status/2132897908630638860",
     "https://www.launchvideo.com/directory/neocambrian-ai",
     "https://huggingface.co/datasets/neocambrian-ai/Neocambrian-UMI-1000",
     "https://doomers.ai/launches/neocambrian-ai"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "How far can human data take us towards general-purpose robotics? Today, we're proud to introduce Cambrian-0. Our 5B vision-language-action model, pre-trained only on handheld-gripper data, exclusively from our data corpus.",
    "section": "launched",
-   "summary": "A 5B vision-language-action robot model pre-trained only on handheld-gripper data",
+   "summary": "Records human hand movements in India and trains robot AI on them.",
    "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860"
   },
   "nutationresearch": {
@@ -377,10 +384,10 @@
    "links": [
     "https://www.ycombinator.com/companies/nutation-research"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Embodied super-intelligence that learns and behaves like humans",
+   "summary": "Building robot AI that is meant to learn the way people do.",
    "x_post": null
   },
   "oraqonlabs": {
@@ -458,10 +465,10 @@
     "https://arxiv.org/abs/2612.26945",
     "https://richadoxy.github.io/monocatch/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed RGB camera, MonoCatch predicts where and when to intercept the object. Its…",
+   "summary": "A robot hand catches thrown objects using one ordinary camera.",
    "x_post": null
   },
   "paper-2612.27082": {
@@ -506,15 +513,15 @@
     "arxiv": "2612.27404"
    },
    "links": [
+    "https://arxiv.org/abs/2612.27404",
     "https://huggingface.co/papers/2612.27404",
     "https://github.com/worv-ai/COOK-E",
-    "https://arxiv.org/abs/2612.27404",
     "https://worv-ai.github.io/COOK-E/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free…",
+   "summary": "A test of whether robots can cook alongside a real person.",
    "x_post": null
   },
   "paper-2612.27471": {
@@ -562,10 +569,10 @@
     "https://arxiv.org/abs/2612.27557",
     "https://github.com/eyal-weiss/refit"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit…",
+   "summary": "AI rewrites warehouse traffic software to suit robots of different sizes.",
    "x_post": null
   },
   "paper-2612.28238": {
@@ -680,14 +687,14 @@
     "arxiv": "2612.29072"
    },
    "links": [
+    "https://arxiv.org/abs/2612.29072",
     "https://huggingface.co/papers/2612.29072",
-    "https://github.com/czg1225/PEAR-Go",
-    "https://arxiv.org/abs/2612.29072"
+    "https://github.com/czg1225/PEAR-Go"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed…",
+   "summary": "A cheaper way to train general AI models to control robots.",
    "x_post": null
   },
   "paper-2612.29393": {
@@ -698,13 +705,14 @@
     "arxiv": "2612.29393"
    },
    "links": [
+    "https://arxiv.org/abs/2612.29393",
     "https://huggingface.co/papers/2612.29393",
     "https://github.com/apple-aiml-research/ml-flint"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in…",
+   "summary": "Apple built 283 physical puzzles to test how fast AI works out an unfamiliar place.",
    "x_post": null
   },
   "paper-2612.29957": {
@@ -752,10 +760,10 @@
     "https://arxiv.org/abs/2612.30218",
     "https://github.com/I-ESC/Etak"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory…",
+   "summary": "A robot finds its way around any building using off-the-shelf AI and a memory of where it has been.",
    "x_post": null
   },
   "paper-2612.30279": {
@@ -769,10 +777,10 @@
     "https://arxiv.org/abs/2612.30279",
     "https://github.com/Keviny2007/nearmiss"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Vision-language models (VLMs) are increasingly used as reward models for robot manipulation, where they filter and rerank a policy's rollouts. They are typically evaluated on how well they separate successful rollouts from failed ones. Most failures in these evaluations are…",
+   "summary": "AI that grades robots often marks a near-miss as a success.",
    "x_post": null
   },
   "paper-2612.30624": {
@@ -786,10 +794,10 @@
     "https://arxiv.org/abs/2612.30624",
     "https://crossttt.github.io/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce…",
+   "summary": "A robot's AI adjusts itself when its arm or gripper is replaced.",
    "x_post": null
   },
   "paper-2612.30655": {
@@ -873,7 +881,7 @@
    "needs_writing": false,
    "quote": "Today, @PersimLabs is coming out of stealth. We’ve built the most precise human-to-simulation engine, and as a result, can perform highly dexterous tasks including playing piano, pipetting, and screwing in a lightbulb. A few months ago, we started with a vision to bring…",
    "section": "launched",
-   "summary": "Trains robots to do dexterous hand tasks from ordinary video of people, using simulation instead of teleoperation.",
+   "summary": "Teaches robots fine hand skills by watching ordinary videos of people.",
    "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
   },
   "phaserobotics": {
@@ -887,26 +895,10 @@
    "links": [
     "https://www.ycombinator.com/companies/phase-robotics"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Small precision actuators for robot hands",
-   "x_post": null
-  },
-  "physicalai2026toyblockscollection_nchu": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Physical AI 2026 Toy Blocks Collection_NCHU",
-   "day": "2026-12-17",
-   "ids": {
-    "hf": "physical-ai26-toy-blocks"
-   },
-   "links": [
-    "https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-bluelift-20261217"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 2 robotics models, starting with “toy blocks act bluelift 20261217”.",
+   "summary": "Makes the small, precise motors that move robot fingers.",
    "x_post": null
   },
   "proception": {
@@ -924,7 +916,7 @@
    "needs_writing": false,
    "quote": "Five months ago, we shipped our first ProHands. The #1 question since: \"Love the hands. Can we get them on a robot?\" Meet Pro-1. A two-armed robot built around what matters most: the hands.",
    "section": "launched",
-   "summary": "Sells Pro-1, a two-armed robot built around its own dexterous hands.",
+   "summary": "Sells a two-armed robot built around its own human-like hands.",
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
   },
   "rebeldotrobotics": {
@@ -949,31 +941,15 @@
    "day": "2026-12-09",
    "ids": {},
    "links": [
+    "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/",
     "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/",
     "https://bsky.app/profile/robotics.biz/post/3n4aw5vehw22g"
    ],
    "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Makes a model that teaches existing factory robot arms precise assembly tasks from a single demonstration.",
+   "summary": "Teaches the robot arms factories already own a new assembly job from one demonstration.",
    "x_post": null
-  },
-  "rek": {
-   "clue": "Launch video on X",
-   "company": "REK",
-   "day": "2026-12-13",
-   "ids": {
-    "x_status": "2131905778285949139"
-   },
-   "links": [
-    "https://www.launchvideo.com/directory/rek",
-    "https://doomers.ai/launches/rek"
-   ],
-   "needs_writing": true,
-   "quote": "In 2026 we were the world's most viral sport. In 2027 we create our own robot. Introducing BR0™ - Battle Robot Zero 🇺🇸",
-   "section": "launched",
-   "summary": "A humanoid robot built to compete in combat sport",
-   "x_post": "https://x.com/cixliv/status/2131905778285949139"
   },
   "rhemlabs": {
    "clue": "Launch post on X",
@@ -1037,19 +1013,20 @@
    "x_post": null
   },
   "round-mecka": {
-   "clue": "Launch post on X",
+   "clue": "Found by Claude's web search",
    "company": "Mecka",
    "day": "2026-12-08",
    "ids": {
     "x_status": "2130358491034554688"
    },
    "links": [
+    "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/",
     "https://doomers.ai/launches/mecka"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever…",
    "section": "money",
-   "summary": "",
+   "summary": "Records people doing everyday tasks and sells the data to train robots.",
    "x_post": "https://x.com/joshavata/status/2130358491034554688"
   },
   "round-nuvacore": {
@@ -1097,19 +1074,20 @@
    "x_post": null
   },
   "round-terrafirma": {
-   "clue": "Launch post on X",
+   "clue": "Found by Claude's web search",
    "company": "TerraFirma",
    "day": "2026-12-01",
    "ids": {
     "x_status": "2127803329870807143"
    },
    "links": [
+    "https://theaiinsider.tech/2026/12/02/terrafirma-raises-290m-series-b-to-expand-robotic-construction-operations/",
     "https://doomers.ai/launches/terrafirma-series-b"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Today, TerraFirma is announcing a $290M Series B at a $2.9B valuation, led by @felicis. This is not a science experiment. Robotic construction is already working at scale: - 80+ robotic machines deployed, with 100+ more on the way - 18+ contracts completed or underway across…",
    "section": "money",
-   "summary": "",
+   "summary": "Digs and moves earth on building sites with robot-driven machines.",
    "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
   },
   "round-unmannd": {
@@ -1132,12 +1110,13 @@
    "day": "2026-12-09",
    "ids": {},
    "links": [
+    "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
     "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "money",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "summary": "Shows why a robot's AI makes the decisions it does.",
    "x_post": null
   },
   "se3labs": {
@@ -1172,22 +1151,6 @@
    "summary": "Uploaded 1 robotics model, starting with “DRAM PI05 RMBench”.",
    "x_post": null
   },
-  "spaitialai": {
-   "clue": "Launch video on X",
-   "company": "SpAItial AI",
-   "day": "2026-12-16",
-   "ids": {
-    "x_status": "2133201132121903410"
-   },
-   "links": [
-    "https://www.launchvideo.com/directory/spaitial-ai-5"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "launched",
-   "summary": "Turns phone videos of any space into simulation-ready 3D worlds for robots",
-   "x_post": "https://x.com/SpAItial_AI/status/2133201132121903410"
-  },
   "tensorworld": {
    "clue": "Launch post on X",
    "company": "TensorWorld",
@@ -1196,12 +1159,13 @@
     "x_status": "2127225895069098411"
    },
    "links": [
+    "https://x.com/TensorWorldAI/status/2127225895069098411",
     "https://doomers.ai/launches/tensorworld"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "Introducing TensorOrbit, an end-to-end AI world simulator with world-leading physical fidelity. Given a photo of a scene and a robot’s gripper trajectory, TensorOrbit predicts how objects move, deform, or slip as the robot interacts with them. For the first time, an AI world…",
    "section": "launched",
-   "summary": "",
+   "summary": "Simulates how objects move when a robot touches them, so robots can practise in software.",
    "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411"
   },
   "vernerobotics": {
@@ -1240,17 +1204,22 @@
  },
  "date": "2026-12-22",
  "raised_recently": [
+  "Minoic Intelligence",
   "Aktoria Robotics",
+  "Persim Labs",
   "Dynolt",
   "SpaceRelays",
   "ASTRM Intelligence Labs",
   "Unmannd",
   "Kara",
   "Prime Minute",
+  "Instinct Robotics",
   "World Mechanics",
+  "Reflection Robotics",
   "Mecka",
   "TerraFirma",
   "NUVACORE",
-  "Lute"
+  "Lute",
+  "Embo"
  ]
 }
