@@ -128,18 +128,25 @@
     const lift = Math.min(46, L * .3), ease = (t) => (t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
     const release = () => { if (held) { held.box.classList.remove("held"); held.box.setAttribute("transform", `translate(${held.x} ${held.y})`); held = null; } };
     const take = (it) => { held = it; it.box.classList.add("held"); boxes.append(it.box); };
+    // The box being picked always sits on top of its day's pile, so nothing is left floating.
+    const restack = (it) => {
+      const same = items.filter((i) => i.box && i.age === it.age && i !== it).sort((a, b) => b.y - a.y);
+      [...same, it].forEach((i, n) => { i.y = beltY - (n + 1) * (size + 1.5); if (i !== held) i.box.setAttribute("transform", `translate(${i.x} ${i.y})`); });
+    };
     const path = (it) => { // [x, y, grip, ms, then]
       const legs = [], top = Math.min(...items.filter((i) => i.box).map((i) => i.y)) - 14;
-      if (held) legs.push([held.x, held.y, 0, 220], [held.x, held.y, 1, 70, release], [held.x, Math.min(top, held.y - 14), 1, 180]);
+      if (held) legs.push([held.x, held.y, 0, 220], [held.x, held.y, 1, 70, () => { release(); if (it.box) restack(it); }], [held.x, Math.min(top, held.y - 14), 1, 180]);
       if (!it.box) return [...legs, [pad + L * .2, beltY - L * .8, 1, 700]];
-      const from = held ? held.x : p.x; legs.push([it.x, Math.min(top, it.y - 14), 1, 260 + Math.min(620, Math.abs(it.x - from) * .9)], [it.x, it.y, 1, 220], [it.x, it.y, 0, 80, () => take(it)], [it.x, it.y - lift, 0, 300]);
+      const from = held ? held.x : p.x; if (held?.age !== it.age) restack(it);
+      const y = beltY - items.filter((i) => i.box && i.age === it.age).length * (size + 1.5);
+      legs.push([it.x, Math.min(top, y - 14), 1, 260 + Math.min(620, Math.abs(it.x - from) * .9)], [it.x, y, 1, 220], [it.x, y, 0, 80, () => take(it)], [it.x, y - lift, 0, 300]);
       return legs;
     };
     draw();
     return {
       reach(it, still = calm.matches) {
         if (held === it && !frame) return; cancelAnimationFrame(frame); frame = 0;
-        if (still) { release(); if (it.box) { take(it); p = { x: it.x, y: it.y - lift, grip: 0 }; } return draw(); }
+        if (still) { release(); if (it.box) { restack(it); take(it); p = { x: it.x, y: it.y - lift, grip: 0 }; } return draw(); }
         const legs = path(it); let i = 0, from = { ...p }, t0 = performance.now();
         const tick = (t) => {
           const [x, y, grip, ms, then] = legs[i], k = Math.max(0, Math.min(1, (t - t0) / ms)), e = ease(k);
