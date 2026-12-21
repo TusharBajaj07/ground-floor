@@ -1,0 +1,613 @@
+{
+ "date": "2026-12-22",
+ "searches": [
+  "\"today we're launching\" robotics startup December 2026 India Bengaluru",
+  "\"out of stealth\" robot hands startup December 2026 seed",
+  "IIT Madras OR IISc spinout first drone OR robot December 2026",
+  "Hyderabad Pune deep-tech startup stealth December 2026 defence drone satellite",
+  "Delhi Mumbai robotics startup \"first robot\" pre-seed December 2026",
+  "\"introducing our first robot\" we left our jobs (x.com, linkedin.com, youtube.com)",
+  "chip startup out of stealth December 2026 seed AI silicon photonics",
+  "battery startup emerges from stealth December 2026",
+  "factory automation OR machine tools \"now taking orders\" robot December 2026",
+  "\"after months of building\" OR \"first demo\" humanoid startup December 2026",
+  "YC Fall 2026 launch hardware robotics December 2026",
+  "satellite startup unveils first spacecraft December 2026 pre-seed stealth",
+  "\"excited to share what we've been building\" robot data startup",
+  "Indian startup launches humanoid robot December 2026",
+  "robotics OR drone OR chip pre-seed (entrackr.com, inc42.com, yourstory.com)",
+  "startup exits stealth December 2026 robot drone seed"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Lore Space",
+   "section": "launched",
+   "card": null,
+   "what": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+   "why": "Founded by a former SpaceX engineer and Firefly Aerospace operating chief; it lists paying-payload partners for a first Mars flight aimed at late 2028.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$10M",
+    "round_type": "Pre-seed",
+    "lead": "Kindred Ventures"
+   },
+   "people": [
+    {
+     "name": "Lauren Lyons",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://orbital-wire.com/commercial-spaceflight/lore-space-raises-10-million-mars-mission/"
+   ]
+  },
+  {
+   "company": "Ergodex AI",
+   "section": "launched",
+   "card": "ergodexai",
+   "what": "Software that uses AI agents to help design computer chips and check that the designs work.",
+   "why": "A Y Combinator company of about 12 people aimed at chip design and testing, a slow and costly step in making any new chip.",
+   "published_at": "2026-11-25",
+   "website": "https://ergodex.ai",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Yugesh Kothari",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.ycombinator.com/companies/ergodex-ai",
+    "https://www.ycombinator.com/founders/yugesh-kothari"
+   ]
+  },
+  {
+   "company": "Anyo Robotics Inc.",
+   "section": "about_to_launch",
+   "card": "anyorobotics",
+   "what": "Records skilled workers to train robots, remotely supervises robot fleets, and sells and services robots.",
+   "why": "It has filed for a private fundraise and says its data recording is already running, with robot supervision handled from Manila.",
+   "published_at": "2026-12-16",
+   "website": "https://anyorobotics.ai/",
+   "x_post": null,
+   "country": "Singapore",
+   "raised": null,
+   "people": [
+    {
+     "name": "Gabby Dizon",
+     "role": "Founder",
+     "url": null
+    },
+    {
+     "name": "Mark Kooijman",
+     "role": "Founder",
+     "url": null
+    },
+    {
+     "name": "Janna de Guzman",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://anyorobotics.ai/",
+    "https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/0002170372-26-000001-index.htm"
+   ]
+  },
+  {
+   "company": "Cleanslate Robotics, Inc.",
+   "section": "about_to_launch",
+   "card": "cleanslaterobotics",
+   "what": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
+   "why": "It has a working machine and says it is setting up a first pilot with a large hospitality operator.",
+   "published_at": "2026-11-25",
+   "website": "https://www.cleanslaterobotics.us/",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://www.cleanslaterobotics.us/",
+    "https://researchpark.illinois.edu/cleanslate-robotics/"
+   ]
+  },
+  {
+   "company": "EvoPhys AI",
+   "section": "about_to_launch",
+   "card": "evophysai",
+   "what": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
+   "why": "It has published its own models and a public test of how well such AI remembers changes to objects.",
+   "published_at": "2026-12-18",
+   "website": "https://evophys.com/",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://evophys.com/",
+    "https://huggingface.co/EvoPhys-AI"
+   ]
+  },
+  {
+   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
+   "section": "about_to_launch",
+   "card": "nanjingbsrintelligencetechnology",
+   "what": "Sells recordings of human movement, including the force of each step, for training robots.",
+   "why": "It released a free sample of walking data and offers commercial licences; the sample covers only one person so far.",
+   "published_at": "2026-12-21",
+   "website": "https://kineforce.bsr-robotics.com",
+   "x_post": null,
+   "country": "China",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE"
+   ]
+  },
+  {
+   "company": "SE3 Labs",
+   "section": "about_to_launch",
+   "card": "se3labs",
+   "what": "Tests robot makers' software on real robots and turns the failures into new training data.",
+   "why": "Its chief executive co-founded the robotics company OpenMind and has put four-legged robots to work on factory floors.",
+   "published_at": "2026-12-15",
+   "website": "https://se3labs.ai",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Paige Xu",
+     "role": "Founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Conan Yu",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Mark Chen",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.ycombinator.com/companies/se3-labs",
+    "https://se3labs.ai",
+    "https://fondo.com/blog/se3-labs-real-world-robot-training"
+   ]
+  },
+  {
+   "company": "ASTRM Intelligence Labs",
+   "section": "money",
+   "card": "round-astrmintelligencelabs",
+   "what": "Software that links the Indian military's sensors, drones and command systems into one shared picture.",
+   "why": "Founded in 2025 and already backed by Elevation Capital with $8.3 million for defence software in India.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "$8.3M",
+    "round_type": "Funding round",
+    "lead": "Elevation Capital"
+   },
+   "people": [
+    {
+     "name": "Uddeshya Upadhyay",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Shivam Nitin Kajale",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+   ]
+  },
+  {
+   "company": "Dynolt",
+   "section": "money",
+   "card": "round-dynolt",
+   "what": "Power electronics, including electric vehicle chargers, designed and made in India.",
+   "why": "It reports more than 100,000 chargers deployed within 18 months of starting sales, and an existing backer led again.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "$5M",
+    "round_type": "Pre-Series A",
+    "lead": "Transition VC"
+   },
+   "people": [
+    {
+     "name": "Rajesh Sura",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Teja Kumar Balivada",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+   ]
+  },
+  {
+   "company": "NUVACORE",
+   "section": "money",
+   "card": "round-nuvacore",
+   "what": "Designing a new main computer processor built for AI agents.",
+   "why": "It announced a round of over $200 million led by Coatue, with Arm planning to invest, at a value above $2.2 billion once closed.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$200M",
+    "round_type": "Series A",
+    "lead": "Coatue"
+   },
+   "people": [],
+   "evidence": [
+    "https://doomers.ai/launches/nuvacore-series-a"
+   ]
+  },
+  {
+   "company": "Prime Minute",
+   "section": "money",
+   "card": "round-primeminute",
+   "what": "Self-steering water canisters dropped from aircraft to put out wildfires while they are small.",
+   "why": "It plans to sell firefighting as a service and says it is working with several US states on paid trials for the 2027 fire season.",
+   "published_at": "2026-12-10",
+   "website": "https://prime-minute.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$24.5M",
+    "round_type": "Pre-seed and SAFE",
+    "lead": "Eclipse"
+   },
+   "people": [
+    {
+     "name": "Ronen Korman",
+     "role": "CEO",
+     "url": null
+    },
+    {
+     "name": "Lior Susan",
+     "role": "Executive chairman",
+     "url": null
+    },
+    {
+     "name": "Itai Mendelsohn",
+     "role": "COO",
+     "url": null
+    },
+    {
+     "name": "Gabe Sganga",
+     "role": "Chief growth officer",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+   ]
+  },
+  {
+   "company": "SpaceRelays",
+   "section": "money",
+   "card": "round-spacerelays",
+   "what": "Small laser communication units that move data quickly to and from satellites.",
+   "why": "Founded in 2025, it has Dhruva Space and the co-founders of rocket maker Skyroot among its backers.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "Rs 8.58 crore",
+    "round_type": "Pre-seed",
+    "lead": "Campus Fund"
+   },
+   "people": [
+    {
+     "name": "Manasvi Bhatt",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Soumya Pratap Tripathy",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+   ]
+  },
+  {
+   "company": "Unmannd",
+   "section": "money",
+   "card": "round-unmannd",
+   "what": "Heavy-duty drones that carry supplies, and self-flying systems for military logistics and security.",
+   "why": "Founded in 2025, it drew a second investment from Accel, which led this $5.2 million round.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "Rs 47.65 crore",
+    "round_type": "Seed",
+    "lead": "Accel"
+   },
+   "people": [
+    {
+     "name": "Yeshwanth Reddy",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Hemaditya Prasad",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+   ]
+  },
+  {
+   "company": "VyomIC",
+   "section": "money",
+   "card": null,
+   "what": "Building Indian satellites in low orbit to provide location and timing signals independently of GPS.",
+   "why": "The signals are meant to resist jamming; the first test satellite is planned for 2027 and 250 satellites by 2033.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "$11.5M",
+    "round_type": "Funding round",
+    "lead": "Rainmatter"
+   },
+   "people": [
+    {
+     "name": "Lokesh Kabdal",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Anurag Patil",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Vibhor Jain",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.business-standard.com/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
+    "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network"
+   ]
+  },
+  {
+   "company": "Nabhdrishti Aerospace",
+   "section": "money",
+   "card": null,
+   "what": "Small jet engines for uncrewed aircraft, designed and built in India.",
+   "why": "It has run over 100 ground tests of its first engine and holds an Indian Navy contract for a fighter jet engine control system.",
+   "published_at": "2026-12-14",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "Rs 77 crore",
+    "round_type": "Pre-Series A",
+    "lead": "35North Ventures"
+   },
+   "people": [
+    {
+     "name": "Rohit Chouhan",
+     "role": "Co-founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://india.entrepreneur.com/business-news/35north-ventures-leads-inr-77-cr-funding-round-in-nabhdrishti-aerospace",
+    "https://www.business-standard.com/companies/news/nabhdrishti-aerospace-raises-77-crore-to-scale-jet-engine-manufacturing-126121400798_1.html"
+   ]
+  },
+  {
+   "company": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "section": "papers",
+   "card": "paper-2612.26425",
+   "what": "Simulated test videos can rank robot AI correctly yet still get nearly half of the pass or fail calls wrong.",
+   "why": "A warning for anyone replacing real robot testing with software: results have to be checked against real trials.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.26425"
+   ]
+  },
+  {
+   "company": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+   "section": "papers",
+   "card": "paper-2612.23820",
+   "what": "Drones can find their position without GPS, day or night, by matching heat-camera images to satellite maps.",
+   "why": "Useful where GPS is jammed; on replays of nine real flights, accepted position fixes were off by about 6 to 27 metres.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.23820"
+   ]
+  },
+  {
+   "company": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+   "section": "papers",
+   "card": "paper-2612.29012",
+   "what": "A very small add-on makes the depth vision used in robot-assisted keyhole surgery steadier and more accurate.",
+   "why": "It improved five existing depth systems without altering them, including two it had never been trained with.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.29012"
+   ]
+  },
+  {
+   "company": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+   "section": "papers",
+   "card": "paper-2612.27471",
+   "what": "Five robots practised and improved for over 200 hours with no person stepping in to reset them.",
+   "why": "Cutting the human help needed to train robots would lower one of the larger costs of teaching them new jobs.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.27471"
+   ]
+  },
+  {
+   "company": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "section": "papers",
+   "card": "paper-2612.31345",
+   "what": "An open AI that practised only in software went on to handle unfamiliar objects with real robot arms.",
+   "why": "The authors report it acts 5 to 50 times faster than earlier methods that reason at length before moving.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.31345"
+   ]
+  },
+  {
+   "company": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+   "section": "papers",
+   "card": "paper-2612.27525",
+   "what": "A free simulator tests managing busy air taxi routes by balancing traffic instead of booking each flight.",
+   "why": "In its Ann Arbor case study, the simpler approach needed far less computing and, with a small tweak, kept good safety.",
+   "published_at": "2026-12-16",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.27525"
+   ]
+  },
+  {
+   "company": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+   "section": "papers",
+   "card": "paper-2612.28983",
+   "what": "One software simulator predicts what driving cars, walking machines and robot arms will see after they move.",
+   "why": "Cheaper practice than real-world trials; the authors say they will release the training code and the trained model.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.28983"
+   ]
+  },
+  {
+   "company": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "section": "papers",
+   "card": "paper-2612.28879",
+   "what": "A robot AI writes short computer instructions from camera views and re-checks the scene after failures.",
+   "why": "The open model succeeded about half the time on hard simulated tests, which shows both progress and the gap left.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.28879"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Mondio Robotics, Inc.",
+   "reason": "no hardware or prototype shown; website says it is still in development"
+  },
+  {
+   "company": "intelligence++",
+   "reason": "Peking University research group"
+  },
+  {
+   "company": "RebelDot Robotics",
+   "reason": "robotics account of an established software company operating under that name since 2018"
+  },
+  {
+   "company": "RoadData.AI",
+   "reason": "data product of DisplayRide, not a new company; opened to partners in June 2026"
+  },
+  {
+   "company": "Simplexity Robotics",
+   "reason": "large: has already raised about 2 billion yuan (about $289M)"
+  },
+  {
+   "company": "XenseRobotics",
+   "reason": "founded May 2024 and has already raised about 100 million yuan"
+  },
+  {
+   "company": "Hemlock",
+   "reason": "found in search; listed by Y Combinator since August 2026"
+  },
+  {
+   "company": "Odin Dynamics",
+   "reason": "came out of stealth 18 November 2026, more than 30 days ago"
+  },
+  {
+   "company": "Exclaim Robotics",
+   "reason": "came out of stealth in August 2026"
+  },
+  {
+   "company": "General Autonomy",
+   "reason": "founded 2023"
+  },
+  {
+   "company": "Cenotian",
+   "reason": "finances robot projects; makes no product of its own"
+  }
+ ]
+}
