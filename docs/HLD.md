@@ -73,8 +73,8 @@ sequenceDiagram
   participant D as data branch
   participant A as Claude agent
   participant P as Publisher
-  C->>D: 05:13 IST, new signals and source health
-  A->>D: 06:30 IST, reads today's signals and known companies
+  C->>D: 06:45 IST, new signals and source health
+  A->>D: 07:30 IST, reads today's signals and known companies
   A->>A: searches the web, checks each candidate
   A->>P: pushes one findings file on a claude/ branch
   P->>P: 08:47 and 11:17 IST: validate, merge, order

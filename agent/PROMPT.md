@@ -90,6 +90,8 @@ git commit -m "Findings for YYYY-MM-DD"
 git push origin claude/findings-YYYY-MM-DD
 ```
 
+If that branch already exists on the remote, use the next free letter: `claude/findings-YYYY-MM-DD-b`, then `-c`. Never force a push. The file keeps the same name.
+
 Change nothing else in the repository, and do not open a pull request.
 
 ## Safety

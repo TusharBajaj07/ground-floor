@@ -2,7 +2,7 @@
 
 New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
 
-**Live page: https://tusharbajaj07.github.io/day-zero/**
+**Live page: https://tusharbajaj07.github.io/ground-floor/**
 
 ## Why
 
@@ -22,8 +22,8 @@ Every item links to its evidence and says why it's there.
 ## How it works
 
 ```
- 05:13  code reads 11 public sources            -> data branch
- 06:30  Claude searches the web for what they missed
+ 06:45  code reads 11 public sources            -> data branch
+ 07:30  Claude searches the web for what they missed
         and writes one-line descriptions        -> one JSON file
  08:47  code checks that file, builds the page  -> GitHub Pages, email note
 ```
@@ -36,14 +36,14 @@ The full design is in [docs/HLD.md](docs/HLD.md).
 
 ## Does it work?
 
-There is a [scorecard](https://tusharbajaj07.github.io/day-zero/method.html) of 11 launches we heard about elsewhere. On 22 December 2026, 5 of them could be found in our sources without searching by name. The misses are listed too. This measures coverage, not speed; the page also tracks days from launch to first sight for everything found since it went live.
+There is a [scorecard](https://tusharbajaj07.github.io/ground-floor/method.html) of 11 launches we heard about elsewhere. On 22 December 2026, 5 of them could be found in our sources without searching by name. The misses are listed too. This measures coverage, not speed; the page also tracks days from launch to first sight for everything found since it went live.
 
 ## Run it yourself
 
 You need [uv](https://docs.astral.sh/uv/). No keys or accounts.
 
 ```
-git clone https://github.com/TusharBajaj07/day-zero && cd day-zero
+git clone https://github.com/TusharBajaj07/ground-floor && cd ground-floor
 uv sync
 uv run dayzero collect
 uv run dayzero publish --out public
@@ -76,6 +76,6 @@ Spotted something while scrolling? Open an issue titled "Add" with the link. Onl
 
 Launch listings from [launchvideo.com](https://www.launchvideo.com) and [doomers.ai](https://doomers.ai). Also Y Combinator (via [yc-oss](https://github.com/yc-oss/api)), Hacker News, Bluesky, Hugging Face, SEC EDGAR, arXiv, Entrackr and TechCrunch. arXiv is not affiliated with this project. The font is a trimmed, renamed copy of Mona Sans, under the SIL Open Font License (`site/static/OFL-*.txt`).
 
-If you're listed and would rather not be, [open an issue](https://github.com/TusharBajaj07/day-zero/issues/new).
+If you're listed and would rather not be, [open an issue](https://github.com/TusharBajaj07/ground-floor/issues/new).
 
 MIT licence.

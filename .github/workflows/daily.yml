@@ -2,7 +2,7 @@ name: Daily
 
 on:
   schedule:
-    - cron: "43 23 * * *" # 05:13 India: collect, so Claude has a worksheet
+    - cron: "15 1 * * *" # 06:45 India: collect, just after arXiv releases, so Claude has a worksheet
     - cron: "17 3 * * *" # 08:47 India: publish
     - cron: "47 5 * * *" # 11:17 India: publish again, in case Claude was late
   # Deliberately no trigger on Claude's branches: GitHub would run the workflow file
@@ -59,10 +59,10 @@ jobs:
             git worktree add --orphan -b data data
           fi
       - name: Collect
-        if: github.event.schedule == '43 23 * * *' || inputs.collect
+        if: github.event.schedule == '15 1 * * *' || inputs.collect
         run: uv run --no-dev dayzero collect
       - name: Scorecard, weekly
-        if: inputs.scorecard || github.event.schedule == '43 23 * * *'
+        if: inputs.scorecard || github.event.schedule == '15 1 * * *'
         continue-on-error: true
         run: |
           if [ "${{ inputs.scorecard }}" = "true" ] || [ "$(TZ=Asia/Kolkata date +%u)" = 1 ]; then uv run --no-dev dayzero scorecard; fi
