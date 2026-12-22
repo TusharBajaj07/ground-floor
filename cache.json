@@ -13,6 +13,10 @@
     "named": true,
     "registered": null
    },
+   "Bambiko-Labs": {
+    "named": true,
+    "registered": "2026-11-29"
+   },
    "CaCarbot": {
     "named": false
    },
@@ -52,6 +56,14 @@
     "named": true,
     "registered": "2026-09-16"
    },
+   "duckomo": {
+    "named": true,
+    "registered": "2026-12-08"
+   },
+   "ergos-world": {
+    "named": true,
+    "registered": "2026-12-01"
+   },
    "extended-body": {
     "named": true,
     "registered": "2026-12-17"
@@ -59,6 +71,14 @@
    "freesilicon": {
     "named": true,
     "registered": "2026-12-19"
+   },
+   "lerrem-robotics": {
+    "named": true,
+    "registered": "2026-08-23"
+   },
+   "placeauth-technologies": {
+    "named": true,
+    "registered": "2026-11-29"
    },
    "pontus-frontiers": {
     "named": true,
@@ -74,6 +94,10 @@
    "robotelos": {
     "named": true,
     "registered": "2026-12-02"
+   },
+   "senad-robotics": {
+    "named": true,
+    "registered": "2025-11-01"
    },
    "sorawresearch": {
     "named": false
