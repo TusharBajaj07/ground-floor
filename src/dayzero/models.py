@@ -89,6 +89,7 @@ class Card(BaseModel):
     people: list[Person] = Field(default_factory=list)
     round: Round | None = None
     tracked_investor: str | None = None
+    votes: int | None = None  # papers: readers' votes on Hugging Face's daily list
     evidence: list[Evidence] = Field(default_factory=list)
     ids: dict[str, str] = Field(default_factory=dict)
 

@@ -11,7 +11,6 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class Limits(BaseModel):
-    papers_per_day: int = 8
     detail_pages_per_run: int = 25
     about_to_launch: int = 18
     domain_lookups_per_run: int = 40

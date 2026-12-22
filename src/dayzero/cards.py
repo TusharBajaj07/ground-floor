@@ -51,15 +51,20 @@ VOICE = [
 ]
 
 
-def build(signals: list[Signal], settings: Settings, today: date, dismissed: dict[str, str] | None = None) -> list[Card]:
-    dismissed = dismissed or {}
+def build(
+    signals: list[Signal], settings: Settings, today: date, dismissed: dict[str, str] | None = None, votes: dict[str, int] | None = None
+) -> list[Card]:
+    dismissed, votes = dismissed or {}, votes or {}
     windows = {Section(k): today - timedelta(days=v) for k, v in settings.windows_days.items()}
     live = [s for s in signals if s.published_at and windows[s.section] <= s.published_at <= today + timedelta(days=1)]
     cards: list[Card] = []
     for g in group(live, settings):
         sections = {s.section for s in g.signals}
         if sections == {Section.PAPERS}:
-            cards.append(make(g, Section.PAPERS, settings, today))
+            paper = make(g, Section.PAPERS, settings, today)
+            if (v := votes.get(paper.ids.get("arxiv", ""))) is not None:
+                paper.votes = v  # newer than the count stored with the signal
+            cards.append(paper)
             continue
         if Section.MONEY in sections or any(s.round for s in g.signals):
             cards.append(money(g, settings, today))
@@ -74,8 +79,6 @@ def build(signals: list[Signal], settings: Settings, today: date, dismissed: dic
     out = []
     for section in Section:
         rows = sorted((c for c in cards if c.section is section), key=order)
-        if section is Section.PAPERS:
-            rows = best_papers(rows, settings)
         if section is Section.ABOUT:
             top = sorted(rows, key=lambda c: (-len(c.proof) - bool(c.why) * 3 - bool(c.summary), order(c)))
             keep = {c.id for c in top[: settings.limits.about_to_launch]}
@@ -89,13 +92,19 @@ def order(c: Card) -> tuple:
     return (-(c.day or date.min).toordinal(), -len(c.proof), -len(c.topics), c.company.lower())
 
 
-def best_papers(rows: list[Card], settings: Settings) -> list[Card]:
-    kept, per_day = [], {}
-    for c in rows:
-        per_day[c.day] = per_day.get(c.day, 0) + 1
-        if per_day[c.day] <= settings.limits.papers_per_day:
-            kept.append(c)
-    return kept
+WEEK, MONTH = 7, 30
+TOP_PAPERS = {WEEK: 8, MONTH: 10}
+
+
+def since(today: date, days: int) -> date:
+    """First day of the last `days` days, today included."""
+    return today - timedelta(days=days - 1)
+
+
+def top_papers(cards: list[Card], today: date, days: int) -> list[Card]:
+    """Most-voted papers of the period. Readers' votes are the ranking; papers nobody voted on aren't ranked."""
+    rows = [c for c in cards if c.section is Section.PAPERS and c.votes and c.day and c.day >= since(today, days)]
+    return sorted(rows, key=lambda c: (-c.votes, -c.day.toordinal(), c.company))[: TOP_PAPERS[days]]
 
 
 def pick(signals: list[Signal], attr: str):
@@ -144,6 +153,7 @@ def make(g: Group, section: Section, settings: Settings, today: date) -> Card:
         proof=proof,
         topics=sorted({t for s in ranked for t in topics(s, settings)}),
         india=settings.is_india(text),
+        votes=max((int(s.facts["upvotes"]) for s in ranked if "upvotes" in s.facts), default=None) if subject else None,
         country=pick(ranked, "country"),
         match="inferred" if g.inferred else "confirmed",
         people=people(ranked),
@@ -208,8 +218,6 @@ def reasons(g: Group, section: Section, proof: list[str], today: date) -> list[s
         for s in g.signals:
             if org := s.facts.get("organisation"):
                 out.append(f"From {org}")
-            if up := s.facts.get("upvotes"):
-                out.append(f"{up} upvotes on Hugging Face")
         out = list(dict.fromkeys(out))
     if proof and proof not in SHOWN_ALREADY:
         out.append("Evidence: " + ", ".join(proof))

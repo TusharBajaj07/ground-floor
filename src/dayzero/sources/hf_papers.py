@@ -5,10 +5,24 @@ from __future__ import annotations
 from ..models import Person, Section, Signal
 from ..text import clean, to_date
 
+URL = "https://huggingface.co/api/daily_papers"
+MAX_PAGES = 15  # a month is about 10 pages of 100
+
 
 def fetch(ctx) -> list[Signal]:
-    rows = ctx.http.get("https://huggingface.co/api/daily_papers", params={"limit": 100}).json()
-    return [s for s in parse(rows, ctx.settings) if s.published_at and s.published_at >= ctx.since("papers")]
+    """Every paper on the list this month and last, so the month view can rank by votes."""
+    rows: dict[str, dict] = {}
+    for month in sorted({f"{ctx.since('papers'):%Y-%m}", f"{ctx.today:%Y-%m}"}):
+        for page in range(MAX_PAGES):
+            got = ctx.http.get(URL, params={"month": month, "limit": 100, "p": page}).json()
+            rows |= {r["paper"]["id"]: r for r in got}
+            if len(got) < 100:
+                break
+    rows |= {r["paper"]["id"]: r for r in ctx.http.get(URL, params={"limit": 100}).json()}
+    out = [s for s in parse(list(rows.values()), ctx.settings) if s.published_at and s.published_at >= ctx.since("papers")]
+    # Stored signals never change, but votes keep coming in, so today's counts live here.
+    ctx.cache["votes"] = {s.key: int(s.facts["upvotes"]) for s in out}
+    return out
 
 
 def parse(rows: list[dict], settings) -> list[Signal]:

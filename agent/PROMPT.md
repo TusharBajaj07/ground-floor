@@ -36,7 +36,7 @@ For candidates with `needs_writing: true`, starting with the newest launches and
 
 If a candidate turns out to be old, large, a university project, only a plan with no prototype, or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
 
-For papers, pick the 6 to 8 most useful to an investor. `company` is the exact paper title, `what` is the finding in one plain sentence a newspaper reader would follow, and `why` is what it could change commercially or who is behind it.
+The worksheet's papers are the week's and the month's most voted on Hugging Face's daily paper list; the page ranks them by `votes`, so the top ones are seen first. Write up **every** paper with `needs_writing: true`, highest `votes` first. Copy its id into `card`. `company` is the exact paper title, `what` is the finding in one plain sentence a newspaper reader would follow, and `why` is what it could change commercially or who is behind it. Don't add papers that aren't in the worksheet.
 
 For launches and rounds, search for the funding: amount, round and lead investor. Put them in `raised`. Use section `money` for a company that raised but isn't a new launch.
 

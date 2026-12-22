@@ -12,7 +12,7 @@
 </dl>
 {% endmacro %}
 {% macro launch(c) %}
-<li class="launch" id="l-{{ c.id }}" data-india="{{ 1 if c.india else 0 }}"><details><summary class="row">
+<li class="launch" id="l-{{ c.id }}" data-day="{{ c.day }}" data-india="{{ 1 if c.india else 0 }}"><details><summary class="row">
 <time datetime="{{ c.day }}">{{ c.day | shortday }}</time>
 <span class="main"><strong>{{ c.company }}</strong>{% if c.new_today %} <span class="new">New today</span>{% endif %}<span class="what">{{ c.summary or c.quote | truncate(130, False, '…') }}</span></span>
 <span class="fact">{% if c.round and c.round.amount %}<b>{{ c.round.amount | money }}</b> {{ type(c.round.round_type) }}{% endif %}{% if c.country or c.india %}<small>{{ (c.country or 'India') | place }}</small>{% endif %}</span>
@@ -20,9 +20,15 @@
 </summary><div class="more-info">{{ body(c) }}</div></details></li>
 {% endmacro %}
 {% macro round(c) %}
-<li class="row flat" data-india="{{ 1 if c.india else 0 }}">
+<li class="row flat" data-day="{{ c.day }}" data-usd="{{ c.round.amount | usd }}" data-india="{{ 1 if c.india else 0 }}">
 <time datetime="{{ c.day }}">{{ c.day | shortday }}</time>
 <span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c.summary if c.why else (c.quote or c.summary) | truncate(130, False, '…') }}{% if c.why %} {{ c.why }}{% endif %}</span></span>
 <span class="fact"><b>{{ c.round.amount | money }}</b> {{ type(c.round.round_type) }}<small>{% if c.round.lead %}Led by {{ c.round.lead }}{% else %}Lead investor not named{% endif %}{% set others = c.tracked_investor.split(', ') | reject('in', c.round.lead or '') | list if c.tracked_investor else [] %}{% if others %}, with {{ others | join(', ') }}{% endif %}</small><small>{{ links(c, 1) }}</small></span>
+</li>
+{% endmacro %}
+{% macro paper(c) %}
+<li class="row flat"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time>
+<span class="main"><strong>{{ c.summary if c.why else c.company }}</strong>{% if c.why %}<span class="what">{{ c.why }}</span>{% endif %}</span>
+<span class="fact"><b>{{ c.votes }} vote{{ '' if c.votes == 1 else 's' }}</b>{% if c | org %}<small>From {{ c | org }}</small>{% endif %}<small><a href="{{ c.evidence[0].url }}" rel="noopener" title="{{ c.company }}">Read the paper</a></small></span>
 </li>
 {% endmacro %}

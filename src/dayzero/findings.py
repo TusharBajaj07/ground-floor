@@ -65,7 +65,7 @@ class Findings(Strict):
     date: date
     note: str | None = Field(None, max_length=900)  # weekly "what this week means"
     searches: list[Annotated[str, Field(max_length=200)]] = Field(default_factory=list, max_length=80)
-    items: list[dict] = Field(default_factory=list, max_length=40)
+    items: list[dict] = Field(default_factory=list, max_length=60)
     dismissed: list[Dismissed] = Field(default_factory=list, max_length=80)
 
 

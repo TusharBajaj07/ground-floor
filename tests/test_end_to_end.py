@@ -73,6 +73,8 @@ def test_full_day(store, settings, fx, tmp_path):
         assert name in page
     assert "New today" not in page
     assert "Aktoria" in messages["daily"] and "weekly" not in messages
+    assert 'data-view="week"' in page and 'data-view="month"' in page and "<b>21 votes</b>" in page and "<b>1 vote</b>" in page
+    assert re.search(r'class="launch" id="l-[^"]+" data-day="2026-12-\d\d"', page)
     for f in ("digests.html", "method.html", "cards.json", "static/style.css"):
         assert (tmp_path / "public" / f).exists()
 
@@ -158,7 +160,7 @@ def test_only_live_sections_show_companies(store, settings, tmp_path):
 def test_papers_sit_inside_robotics(store, settings, tmp_path):
     from dayzero import render
 
-    paper = Card(id="p", section=Section.PAPERS, company="Grasping paper", headline="x", day=DAY1.date(), clue="Paper", topics=[])
+    paper = Card(id="p", section=Section.PAPERS, company="Grasping paper", headline="x", day=DAY1.date(), clue="Paper", topics=[], votes=5)
     paper.evidence = [Evidence(source="arxiv", url="https://arxiv.org/abs/1", label="arXiv")]
     render.site(tmp_path / "p", store, [paper], settings, DAY1, REPO)
     page = (tmp_path / "p/index.html").read_text()

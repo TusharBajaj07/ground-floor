@@ -12,29 +12,31 @@
 </div>
 <main id="main">
 {% for s, n in news %}
-{% set told = n.papers | selectattr('why') | list %}
-<section class="news wrap" id="{{ s.slug }}"><h2>{{ s.name }}</h2>
+<section class="news wrap" id="{{ s.slug }}" data-week="{{ week_from }}"><h2>{{ s.name }}</h2>
 <div class="bar" hidden><div class="tabs" role="tablist" aria-label="{{ s.name }}"></div>
-{% if n.launched | selectattr('india') | list %}<label class="india"><input type="checkbox"> India only</label>{% endif %}</div>
+<div class="tools">{% if n.launched | selectattr('india') | list %}<label class="india"><input type="checkbox"> India only</label>{% endif %}</div></div>
+<p class="overview" aria-live="polite" hidden></p>
 
-<div class="part" id="{{ s.slug }}-launched" data-count="{{ n.launched | length }}"><h3>Launched</h3>
+<div class="part" id="{{ s.slug }}-launched" data-empty="Nothing launched"><h3>Launched</h3>
 <ul class="list" data-cut="12">{% for c in n.launched %}{{ x.launch(c) }}{% endfor %}</ul>
 {% if not n.launched %}<p class="empty">Nothing launched in the last 30 days.</p>{% endif %}</div>
 
-<div class="part" id="{{ s.slug }}-raised" data-count="{{ n.money | length }}"><h3>Raised</h3>
+<div class="part" id="{{ s.slug }}-raised" data-empty="No funding news"><h3>Raised</h3>
 <ul class="list">{% for c in n.money %}{{ x.round(c) }}{% endfor %}</ul>
 {% if not n.money %}<p class="empty">No funding news in the last 30 days.</p>{% endif %}</div>
 
-{% if n.papers %}<div class="part" id="{{ s.slug }}-papers" data-count="{{ told | length or n.papers | length }}"><h3>Papers</h3>
-<p class="note">This week's research worth knowing about, in plain words.</p>
-<ul class="list" data-cut="10">{% for c in told or n.papers %}<li class="row flat"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="main"><strong>{{ c.summary if c.why else c.company }}</strong>{% if c.why %}<span class="what">{{ c.why }}</span>{% endif %}</span><span class="fact"><small><a href="{{ c.evidence[0].url }}" rel="noopener" title="{{ c.company }}">Read the paper</a></small></span></li>{% endfor %}</ul></div>{% endif %}
+{% if n.papers_month %}<div class="part" id="{{ s.slug }}-papers" data-empty="No voted papers">
+<h3>Papers</h3>
+<p class="note">The research that readers of Hugging Face's daily paper list voted for most, top first.</p>
+{% for view, rows in (('week', n.papers_week), ('month', n.papers_month)) %}<ol class="list" data-view="{{ view }}"{% if view == 'week' %} hidden{% endif %}>{% for c in rows %}{{ x.paper(c) }}{% endfor %}</ol>
+{% endfor %}</div>{% endif %}
 
-<div class="part" id="{{ s.slug }}-not-launched-yet" data-count="{{ n.about_to_launch | length }}"><h3>Not launched yet</h3>
+<div class="part" id="{{ s.slug }}-not-launched-yet" data-empty="No early signs"><h3>Not launched yet</h3>
 <p class="note">Teams that left a public trace before announcing anything. Treat these as early guesses.</p>
-<ul class="list" data-cut="12">{% for c in n.about_to_launch %}<li class="row flat"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c | plain }}</span></span><span class="fact"><small>{{ x.links(c, 1) }}</small></span></li>{% endfor %}</ul>
+<ul class="list" data-cut="12">{% for c in n.about_to_launch %}<li class="row flat" data-day="{{ c.day }}"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c | plain }}</span></span><span class="fact"><small>{{ x.links(c, 1) }}</small></span></li>{% endfor %}</ul>
 {% if not n.about_to_launch %}<p class="empty">No early signs in the last 30 days.</p>{% endif %}</div>
 
-<p class="status">Last 30 days, newest first. Updated {{ now | longday }}, {{ now.strftime('%H:%M') }} India time.{% if failed %} Could not reach {{ failed | join(', ') }} today.{% endif %}{% if not agent or agent.date != today | string %} Claude's web search hasn't reported today, so some descriptions are the companies' own.{% endif %}</p>
+<p class="status"><span class="period">Last 30 days</span>, newest first. Papers by votes. Updated {{ now | longday }}, {{ now.strftime('%H:%M') }} India time.{% if failed %} Could not reach {{ failed | join(', ') }} today.{% endif %}{% if not agent or agent.date != today | string %} Claude's web search hasn't reported today, so some descriptions are the companies' own.{% endif %}</p>
 </section>
 {% endfor %}
 </main>

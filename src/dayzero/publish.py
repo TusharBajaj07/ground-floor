@@ -18,12 +18,16 @@ log = logging.getLogger("dayzero")
 def current_cards(store: Store, settings: Settings, now: datetime, http: Http) -> list[Card]:
     signals = store.signals()
     enrich.domain_ages(signals, store, settings, http)
-    return cards_mod.build(signals, settings, now.date(), store.read("dismissed.json", {}))
+    votes = store.read("cache.json", {}).get("hf_papers", {}).get("votes", {})
+    return cards_mod.build(signals, settings, now.date(), store.read("dismissed.json", {}), votes)
 
 
 def write_agent_input(store: Store, settings: Settings, now: datetime, http: Http) -> None:
     """Today's worksheet for Claude: what we have, and what still needs a human-readable line."""
     cards = current_cards(store, settings, now, http)
+    # Of the papers, only the ones on the page: the week's and the month's most voted.
+    shown = {c.id for days in cards_mod.TOP_PAPERS for c in cards_mod.top_papers(cards, now.date(), days)}
+    cards = [c for c in cards if c.section is not Section.PAPERS or c.id in shown]
     store.write(
         "agent_input.json",
         {
@@ -40,6 +44,7 @@ def write_agent_input(store: Store, settings: Settings, now: datetime, http: Htt
                     "clue": c.clue,
                     "ids": c.ids,
                     "needs_writing": not c.why,
+                    "votes": c.votes,
                 }
                 for c in cards
                 if c.section is not Section.MONEY or c.id.removeprefix("round-") not in {x.id for x in cards}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 from datetime import date, timedelta
 
+from .cards import WEEK, top_papers
 from .models import Card, Section
 from .store import Store
 
@@ -25,6 +26,9 @@ def daily(cards: list[Card], today: date, first_edition: bool) -> list[Card]:
 def weekly(cards: list[Card], today: date) -> list[Card]:
     out = []
     for section, cap in WEEKLY_CAPS.items():
+        if section is Section.PAPERS:
+            out += top_papers(cards, today, WEEK)[:cap]
+            continue
         week = [c for c in cards if c.section is section and c.day and c.day > today - timedelta(days=7)]
         out += sorted(week, key=lambda c: (-bool(c.why), -len(c.proof), -(c.day.toordinal())))[:cap]
     return out

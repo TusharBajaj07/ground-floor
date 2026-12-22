@@ -139,3 +139,27 @@ def test_claude_links_name_the_site_they_open(settings):
 def test_divisions_and_class_projects_are_not_startups(settings, name, shown):
     got = cards.build([sig("huggingface", name, section=Section.ABOUT, facts={"account_created": "2026-11-17"})], settings, TODAY)
     assert names(got, Section.ABOUT) == ([name] if shown else [])
+
+
+def paper(title, votes, day, arxiv):
+    return sig(
+        source="hf_papers", company=title, title=title, day=day, section=Section.PAPERS, ids={"arxiv": arxiv}, facts={"upvotes": votes}
+    )
+
+
+def test_papers_rank_by_the_latest_votes_within_the_period(settings):
+    rows = [
+        paper("Robot hands old", 500, date(2026, 12, 1), "1"),
+        paper("Robot arms quiet", 3, date(2026, 12, 21), "2"),
+        paper("Robot legs loud", 40, date(2026, 12, 20), "3"),
+        paper("Robot eyes unvoted", 0, date(2026, 12, 22), "4"),
+    ]
+    got = cards.build(rows, settings, TODAY, votes={"2": 90})  # votes kept coming in after we stored the signal
+    week = [c.company for c in cards.top_papers(got, TODAY, cards.WEEK)]
+    month = [c.company for c in cards.top_papers(got, TODAY, cards.MONTH)]
+    assert week == ["Robot arms quiet", "Robot legs loud"]
+    assert month == ["Robot hands old", "Robot arms quiet", "Robot legs loud"]
+
+
+def test_a_week_is_the_last_seven_days_including_today():
+    assert cards.since(TODAY, cards.WEEK) == date(2026, 12, 16)

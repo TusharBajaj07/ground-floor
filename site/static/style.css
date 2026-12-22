@@ -3,7 +3,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 1rem/1.5 "Page Text", system-ui, sans-serif; }
-h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; } ul { list-style: none; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; } ul, ol { list-style: none; }
 h1 { font-size: 1.625rem; font-weight: 700; line-height: 1.2; letter-spacing: -.018em; text-wrap: balance; }
 h2 { font-size: 1.125rem; font-weight: 700; } h3 { font-size: 1rem; font-weight: 700; }
 p, .what, blockquote { text-wrap: pretty; overflow-wrap: anywhere; }
@@ -29,6 +29,11 @@ button, input { font: inherit; color: inherit; } button, label, summary { cursor
 .tabs { display: flex; gap: 1.5rem; overflow-x: auto; scrollbar-width: none; margin-bottom: -1px; }
 .tabs button { border: 0; border-bottom: 3px solid transparent; background: none; padding: .7rem 0 .6rem; white-space: nowrap; color: var(--muted); } .tabs button:hover { color: var(--ink); } .tabs [aria-selected=true] { color: var(--ink); font-weight: 700; border-color: var(--yellow); }
 .tabs small { font-size: .8125rem; font-weight: 400; color: var(--muted); margin-left: .35em; } .tabs :focus-visible { outline-offset: -2px; }
+.tools { display: flex; align-items: center; gap: 1.25rem; }
+.view { display: inline-flex; border: 1px solid #c3cada; border-radius: 6px; overflow: hidden; font-size: .875rem; white-space: nowrap; }
+.view button { border: 0; background: #fff; padding: .3rem .75rem; color: var(--muted); } .view button + button { border-left: 1px solid #c3cada; } .view button:hover { color: var(--ink); background: var(--wash); }
+.view [aria-pressed=true], .view [aria-pressed=true]:hover { background: var(--ink); color: #fff; font-weight: 600; } .view :focus-visible { outline-offset: -3px; outline-color: var(--yellow); }
+.overview { padding: .85rem .5rem .15rem; font-size: .9375rem; } .overview b { font-weight: 700; }
 .india { display: inline-flex; align-items: center; gap: .4rem; font-size: .9375rem; white-space: nowrap; padding-block: .5rem; } .india input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--ink); }
 
 /* One row shape for every kind of news */
@@ -52,7 +57,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .875
 
 @media (max-width: 44rem) {
   h1 { font-size: 1.375rem; } .intro { padding-top: 1.1rem; } .domains { font-size: .875rem; gap: .4rem; } .domains li, .domains a { padding: .25rem .6rem; }
-  .tabs { gap: 1.1rem; } .bar { flex-wrap: wrap; gap: 0 1rem; }
+  .tabs { gap: 1.1rem; } .bar { flex-wrap: wrap; gap: 0 1rem; } .tools { width: 100%; justify-content: space-between; padding-block: .5rem; gap: .75rem; } .overview { padding-inline: 0; }
   .row, .flat { grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .75rem; padding-inline: 0; } .row .main { grid-column: 1; grid-row: 1 / 3; } .row time { grid-column: 2; grid-row: 1; text-align: right; } .row .chev { grid-column: 2; grid-row: 2; justify-self: end; margin: 0; }
   .row .fact { grid-column: 1 / -1; } .fact small { display: inline; } .fact small + small::before, .fact b ~ small::before { content: " "; }
   .more-info { padding: 0 0 1rem; } dl div { grid-template-columns: 1fr; gap: 0; padding-block: .3rem; } .note, .empty, .status { padding-inline: 0; } .show { margin-inline: 0; }

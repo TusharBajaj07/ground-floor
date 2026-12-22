@@ -198,3 +198,36 @@ def test_huggingface_skips_accounts_without_a_real_name():
     day = date(2026, 12, 22)
     assert huggingface.build("vla-robot-sorting", rows, org | {"fullname": "vla-robot-sorting"}, day) is None
     assert huggingface.build("dromos", rows, org | {"fullname": "Dromos Robotics"}, day).company == "Dromos Robotics"
+
+
+def test_hf_papers_reads_every_page_of_both_months_and_keeps_votes(fx, settings):
+    from datetime import date
+
+    import httpx
+
+    from dayzero.http import Http
+    from dayzero.sources import Context
+
+    rows, asked = fx("hf_papers.json"), []
+
+    def handler(req):
+        q = dict(req.url.params)
+        asked.append((q.get("month"), q.get("p")))
+        if q.get("month") == "2026-12" and q.get("p") == "0":
+            return httpx.Response(200, json=rows * 4)  # a full page of 100+, so the next page is read
+        return httpx.Response(200, json=rows[:2] if q.get("month") else rows)
+
+    ctx = Context(Http("t", transport=httpx.MockTransport(handler), gap=0), settings, date(2026, 12, 22))
+    got = hf_papers.fetch(ctx)
+    assert ("2026-11", "0") in asked and ("2026-12", "1") in asked and ("2026-12", "2") not in asked
+    assert got and ctx.cache["votes"] == {s.key: s.facts["upvotes"] for s in got}
+
+
+@pytest.mark.parametrize(
+    "amount,usd",
+    [("$5.9M", 5_900_000), ("Rs 48 Cr", 5_647_059), ("₹77 crore", 9_058_824), ("$1.2B", 1_200_000_000), ("Undisclosed", 0), (None, 0)],
+)
+def test_round_sizes_compare_across_currencies(amount, usd):
+    from dayzero.render import usd as to_usd
+
+    assert to_usd(amount) == usd

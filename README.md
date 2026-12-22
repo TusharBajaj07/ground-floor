@@ -8,14 +8,16 @@ New startups in enterprise AI and deep tech: who launched and who raised, update
 
 By the time a new company reaches the funding news, everyone has seen it. The first public trace is usually smaller: a founder's launch video, a dataset uploaded from a new account, a fundraising filing. Ground Floor reads those places every morning and puts them on one page.
 
-It is not a ranking. The newest day comes first, and view counts never affect the order, because the launches worth finding are the ones few people saw.
+Launches are not ranked. The newest day comes first, and view counts never affect the order, because the launches worth finding are the ones few people saw.
 
 ## What's on the page
 
 - **Just launched:** new companies, with the founder's own post where there is one.
 - **Raised:** recent rounds, with amount and lead investor when stated.
 - **Not out yet:** young organisations that have published robot data or filed a fundraise but, as far as we can see, haven't announced. These are guesses, and each shows its clue.
-- **Papers:** new robotics papers, those with code first.
+- **Papers:** the robotics papers most voted for on Hugging Face's daily paper list, this week or this month.
+
+A switch shows this week or this month, with a one-line summary: how many launches and rounds, the biggest round and the most-voted paper.
 
 Every item links to its evidence and says why it's there.
 
@@ -64,6 +66,7 @@ Spotted something while scrolling? Open an issue titled "Add" with the link. Onl
 | Never touch LinkedIn or X while logged in | Scraping them | Depends on directories and web search to see those posts |
 | Newest first | Ranking by growth | Doesn't show what lasts |
 | Rules that explain themselves | A model's score | Thresholds are hand-tuned guesses |
+| Papers ranked by readers' votes on Hugging Face | Claude picking the best | Favours papers that got attention, and papers only on arXiv are never ranked |
 | Files in git | A database | Won't suit very large data |
 
 ## Known limits
