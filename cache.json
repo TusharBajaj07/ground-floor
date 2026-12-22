@@ -11,6 +11,7 @@
    "123456cwz": null,
    "1c99": null,
    "2018LZY": null,
+   "21givenchy": null,
    "3cda2225": null,
    "4u-79": null,
    "60base": null,
@@ -306,6 +307,7 @@
    "KongkongLiu": null,
    "Krishna311002": null,
    "KuroHachimaki": null,
+   "KyraLeeChunWei": null,
    "KyrieDai": null,
    "LCAD-UFES": {
     "_id": "6b2447f90cbe7e895f34e776",
@@ -315,6 +317,7 @@
     "numModels": 0,
     "numUsers": 2
    },
+   "LanLanHuang": null,
    "Laplx": null,
    "Lebruhbruh": null,
    "Leeyounggi": null,
@@ -357,8 +360,10 @@
     "numModels": 1,
     "numUsers": 54
    },
+   "Midory568": null,
    "Mikkiaa": null,
    "MintIce": null,
+   "Morris0401": null,
    "Mumi5487": null,
    "NOHAPTIC": {
     "_id": "6af70b82a17481035c8dcc58",
@@ -372,6 +377,23 @@
    "Noir218": null,
    "OSMIA": null,
    "OlenaG": null,
+   "Onfa": null,
+   "OphilusAI": {
+    "_id": "6b225a1a2feac724b0bb192c",
+    "fullname": "OphilusAI",
+    "numDatasets": 1,
+    "numFollowers": 1,
+    "numModels": 0,
+    "numUsers": 1
+   },
+   "OraSim": {
+    "_id": "6b29f36b77e308d242060110",
+    "fullname": "OraSim",
+    "numDatasets": 0,
+    "numFollowers": 2,
+    "numModels": 3,
+    "numUsers": 2
+   },
    "PPPFFFYYY": null,
    "Panchesco4": null,
    "Physical-AI-G3-2026-Fall": {
@@ -441,6 +463,7 @@
    "Rudra1ssb": null,
    "Ruzruzz": null,
    "SII-ZhangYiFei": null,
+   "Sakits": null,
    "SamShumChun": null,
    "SamerAyyad": null,
    "ScienceOL": {
@@ -457,6 +480,14 @@
    "ShiroAkiyama": null,
    "Shrikant01": null,
    "SieloRobotics": null,
+   "SlotWorld": {
+    "_id": "6ad9822e7af4c4796a22dd3d",
+    "fullname": "SlotWorld",
+    "numDatasets": 1,
+    "numFollowers": 3,
+    "numModels": 1,
+    "numUsers": 3
+   },
    "Sta8is": null,
    "StanleyYang": null,
    "StellarEdge": null,
@@ -478,6 +509,7 @@
     "numModels": 25,
     "numUsers": 90
    },
+   "Tachintech": null,
    "TalHershko": null,
    "Taxaceae": null,
    "Tera-Chiang": null,
@@ -572,6 +604,7 @@
    "YiChuLau": null,
    "Yipan22": null,
    "YoyoWu": null,
+   "YuYangSheng": null,
    "Zigeng": null,
    "Zihan-Zoe": null,
    "Zlatannnnn": null,
@@ -584,6 +617,7 @@
     "numUsers": 1
    },
    "ZollerJ": null,
+   "Zy-AGI": null,
    "abraxas417": null,
    "advanced-control": null,
    "aegean-ai": {
@@ -624,6 +658,7 @@
    "alan1024": null,
    "albagon": null,
    "alexdev404": null,
+   "alexis779": null,
    "alimerido": null,
    "alinalabaz": null,
    "allenai": {
@@ -670,6 +705,7 @@
    },
    "barnal": null,
    "bitZhou": null,
+   "bling": null,
    "bluepanda": null,
    "boiniee": null,
    "borisww": null,
@@ -721,6 +757,7 @@
     "numModels": 3,
     "numUsers": 4
    },
+   "din2009siuc": null,
    "diparic": null,
    "diwank": null,
    "doganay-sirintuna": null,
@@ -767,6 +804,7 @@
    "gkiwi": null,
    "glannuzel": null,
    "gloriaHM": null,
+   "glory-hyeok": null,
    "goodfellovv": null,
    "grasplineai": {
     "_id": "6b28fbb7ffb3bfa4cd3ad95c",
@@ -822,6 +860,7 @@
    "jeeit17": null,
    "jimmy0214": null,
    "jingxiong": null,
+   "jini-yang": null,
    "jjwilkin": null,
    "jjxjiaxue": null,
    "jlamperez": null,
@@ -880,6 +919,7 @@
    "learner1119": null,
    "lee3636": null,
    "leeNakyeong": null,
+   "leeyunjai": null,
    "lejelly": null,
    "leoboy20": null,
    "leochien1110": null,
@@ -929,6 +969,7 @@
    },
    "mastic-choi": null,
    "matheshpitchai": null,
+   "matt0302": null,
    "maximellerbach": null,
    "meat000124": null,
    "mega-chen": null,
@@ -952,6 +993,7 @@
    "muacha": null,
    "munn33b": null,
    "mvdelibas": null,
+   "nauq-hna": null,
    "naveenkumarbasaanitha": null,
    "neocambrian-ai": {
     "_id": "6a269506395d6fd37f3d3063",
@@ -969,6 +1011,7 @@
    "nimendra-ag": null,
    "nishankgite": null,
    "nishcreed": null,
+   "nitsuga-hug": null,
    "nokkela-ai": {
     "_id": "6ab7cd90a15e4b9ca698d192",
     "fullname": "Nokkela.AI",
@@ -1008,6 +1051,7 @@
     "numModels": 10,
     "numUsers": 6
    },
+   "palontologist": null,
    "paulpacaud": null,
    "phammminhhieu": null,
    "phoebe777777": null,
@@ -1094,6 +1138,7 @@
    },
    "rbtrprjkt": null,
    "rdteteam": null,
+   "rizamohamed": null,
    "roaddata-ai": {
     "_id": "6ae263b29167f6d40435d587",
     "fullname": "RoadData.AI",
@@ -1116,6 +1161,7 @@
    "rumezhak": null,
    "rusrakhimov": null,
    "sammyliu": null,
+   "sanfmin": null,
    "sanjibpatra5": null,
    "se3labs": {
     "_id": "6ac587764b41cf9a44b11964",
@@ -1141,6 +1187,7 @@
    },
    "sharinka0715": null,
    "shuaiyangX": null,
+   "shuzen001": null,
    "simheo": null,
    "simplexityrobotics": {
     "_id": "6afc53274c5940b843c696f2",
@@ -1219,6 +1266,7 @@
    "ted88168": null,
    "thinkautonomous": null,
    "thorstengreil": null,
+   "tmhoanggg": null,
    "tmu-physicalai26": {
     "_id": "6b1f404101b95aa0a5b99d56",
     "fullname": "TMU Final Project – Physical AI 2026",
@@ -1268,6 +1316,7 @@
     "numModels": 3,
     "numUsers": 3
    },
+   "vruga": null,
    "walawalagoose": null,
    "wangxun1010": null,
    "wasil11": null,
