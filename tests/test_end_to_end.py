@@ -51,6 +51,8 @@ def make_http(fx, down=(), extra=None):
             return httpx.Response(200, text=fx("arxiv.xml"))
         if host == "entrackr.com":
             return httpx.Response(200, text=fx("entrackr.xml"))
+        if host == "api.github.com":
+            return httpx.Response(200, json={"data": {"search": {"pageInfo": {"hasNextPage": False, "endCursor": None}, "nodes": []}}})
         if host == "techcrunch.com":
             return httpx.Response(200, text=fx("techcrunch.xml"))
         return httpx.Response(404)
@@ -69,8 +71,9 @@ def test_full_day(store, settings, fx, tmp_path):
     assert all(h.ok for h in health), [h for h in health if not h.ok]
     messages = publish.run(store, settings, DAY1, tmp_path / "public", REPO, PAGE, http=http)
     page = (tmp_path / "public/index.html").read_text()
-    for name in ("Aktoria Robotics", "Neocambrian AI", "Phase Robotics", "Anyo Robotics", "Minoic Intelligence"):
+    for name in ("Aktoria Robotics", "Neocambrian AI", "Phase Robotics", "Minoic Intelligence"):
         assert name in page
+    assert "Anyo Robotics" not in page  # an early signal waits until Claude has checked it
     assert "New today" not in page
     assert "Aktoria" in messages["daily"] and "weekly" not in messages
     assert 'data-view="week"' in page and 'data-view="month"' in page and "<b>21 votes</b>" in page and "<b>1 vote</b>" in page

@@ -96,6 +96,8 @@ It is not triggered by Claude's push, although that would be faster. GitHub runs
 | Bluesky | Posts reporting that a named company left stealth | Just launched | Mostly newsletters and bots, not founders |
 | YC directory | New companies | Just launched | No founder names |
 | Hugging Face | Robotics uploads from organisations opened in the last 18 months | About to launch | Many are students or tests, which are filtered by name |
+| GitHub | New organisations about robots with their own, recently registered website | Early signals | Mostly clubs and blogs, so none is shown until Claude has checked it |
+| Hacker News hiring thread | Robotics posts that say they are early stage | Early signals | Few posts a month; same check |
 | US Form D filings | New private fundraises | About to launch | Name, date and place only; US only |
 | arXiv, Hugging Face Papers | New robotics papers, linked code | Papers to watch | Company names often missing |
 | Entrackr, TechCrunch | Funding rounds | Raised | Shown as published, with a link |

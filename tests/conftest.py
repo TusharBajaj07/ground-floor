@@ -10,6 +10,11 @@ FIX = Path(__file__).parent / "fixtures"
 TODAY = date(2026, 12, 22)
 
 
+@pytest.fixture(autouse=True)
+def github_token(monkeypatch):
+    monkeypatch.setenv("GH_TOKEN", "test")
+
+
 @pytest.fixture
 def settings():
     return settings_mod.load()

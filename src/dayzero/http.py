@@ -44,6 +44,12 @@ class Http:
                 time.sleep(2 * (attempt + 1))
         raise RuntimeError("unreachable")
 
+    def post(self, url: str, body: dict, headers: dict | None = None) -> httpx.Response:
+        self._wait(urlsplit(url).hostname or "")
+        r = self._client.post(url, json=body, headers=headers)
+        r.raise_for_status()
+        return r
+
     def get_untrusted(self, url: str, max_hops: int = 4) -> tuple[str, str]:
         """Fetch a link supplied by the agent or a stranger's page: (final url, text).
 

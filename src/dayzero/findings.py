@@ -65,8 +65,8 @@ class Findings(Strict):
     date: date
     note: str | None = Field(None, max_length=900)  # weekly "what this week means"
     searches: list[Annotated[str, Field(max_length=200)]] = Field(default_factory=list, max_length=80)
-    items: list[dict] = Field(default_factory=list, max_length=60)
-    dismissed: list[Dismissed] = Field(default_factory=list, max_length=80)
+    items: list[dict] = Field(default_factory=list, max_length=100)
+    dismissed: list[Dismissed] = Field(default_factory=list, max_length=120)
 
 
 def check(
@@ -187,6 +187,10 @@ def verify(url: str, company: str, http: Http) -> Result:
             text = clean(http.get_untrusted(url)[1])
     except Exception as e:  # a dead or hostile link is simply not evidence
         return Result(note=f"{host}: {type(e).__name__}")
-    if norm_name(company) in re.sub(r"[^\w]+", "", text.casefold()):
+    flat = re.sub(r"[^\w]+", "", text.casefold())
+    # "Vectin Robotics" may sign itself "Vectin", but only on vectin.org
+    short = norm_name(company.split()[0])
+    own_site = len(short) >= 5 and short == host.removeprefix("www.").split(".")[0]
+    if norm_name(company) in flat or (own_site and short in flat):
         return Result(ok=True, text=text[:200_000])
     return Result(note=f"{host}: company not named")

@@ -52,6 +52,10 @@ def clues(g: Group, today: date) -> dict[str, str]:
             found["domain"] = f"website registered {date.fromisoformat(str(when)):%b %Y}"
         if when := f.get("account_created"):
             found["account"] = f"Hugging Face account opened {date.fromisoformat(str(when)):%b %Y}"
+        if when := f.get("github_opened"):
+            found["github"] = f"GitHub account opened {date.fromisoformat(str(when)):%b %Y}"
+        if f.get("hiring"):
+            found["hiring"] = "says it is early in its hiring post"
         if (batch := f.get("yc_batch")) and recent_batch(str(batch), today):
             found["yc"] = f"in YC's {batch} batch"
         if EARLY_STAGE.search(str(f.get("stage", ""))):
@@ -73,7 +77,7 @@ def recent_batch(batch: str, today: date) -> bool:
 
 
 def is_new(g: Group, today: date) -> bool:
-    if any(s.source in ("yc", "formd", "huggingface", "agent", "owner") for s in g.signals):
+    if any(s.source in ("yc", "formd", "huggingface", "github", "hiring", "agent", "owner") for s in g.signals):
         return True  # these sources only yield young companies, or a person already judged it
     named = [s for s in g.signals if s.source != "hackernews" or s.facts.get("named")]
     if not named:

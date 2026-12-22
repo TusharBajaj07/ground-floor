@@ -15,19 +15,6 @@ from .settings import ROOT, Settings
 from .sources import LABELS, SOURCES
 from .store import Store
 
-
-def plain(c: Card) -> str:
-    """One line about a team we only have a clue for."""
-    if c.why:
-        return c.summary
-    seen = {e.source for e in c.evidence}
-    if "huggingface" in seen:
-        return "Put robot data or models online. We found no launch announcement."
-    if "formd" in seen:
-        return "Told the US regulator it raised private money. We found no launch announcement."
-    return c.summary
-
-
 # Rough rates, used only to say which round was biggest. No converted figure is ever shown.
 TO_USD = {"$": 1, "₹": 1 / 85, "rs": 1 / 85, "€": 1.1, "£": 1.3}
 SCALE = {"k": 1e3, "m": 1e6, "mn": 1e6, "million": 1e6, "b": 1e9, "bn": 1e9, "billion": 1e9, "cr": 1e7, "crore": 1e7, "lakh": 1e5}
@@ -55,7 +42,8 @@ def site(out: Path, store: Store, cards: list[Card], settings: Settings, now: da
     env.filters["shortday"] = lambda d: f"{d.day} {d:%b}"
     env.filters["money"] = lambda a: re.sub(r"\s*(?:million|mn|m)\b", "M", a, flags=re.IGNORECASE) if a else "Undisclosed"
     env.filters["place"] = lambda c: {"United States": "US", "USA": "US"}.get(p := c.split(",")[0].strip(), p)
-    env.filters["plain"] = plain
+    short = {"Shared robotics data on Hugging Face": "Shared robot data", "Found by Claude's web search": "Found by web search"}
+    env.filters["signal"] = lambda clue: short.get(clue, clue)
     env.filters["usd"] = usd
     env.filters["org"] = lambda c: next((r.removeprefix("From ") for r in c.reasons if r.startswith("From ")), "")
     # The version changes with the content, so a browser can never pair a new page with an old style file.

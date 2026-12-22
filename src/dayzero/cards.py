@@ -26,6 +26,8 @@ CLUE = {
     "yc": "Added to YC's directory",
     "huggingface": "Shared robotics data on Hugging Face",
     "formd": "US fundraise filing",
+    "github": "New GitHub account",
+    "hiring": "Hiring early staff",
     "arxiv": "Paper with code or project page",
     "hf_papers": "Paper with code or project page",
     "entrackr": "Funding news",
@@ -42,6 +44,8 @@ VOICE = [
     "hackernews",
     "bluesky",
     "huggingface",
+    "hiring",
+    "github",
     "doomers",
     "entrackr",
     "techcrunch",
@@ -78,7 +82,9 @@ def build(
             section = Section.LAUNCHED if Section.LAUNCHED in sections else Section.ABOUT
             if section is Section.ABOUT and launched & {norm_name(s.company) for s in news}:
                 continue
-            cards.append(make(g, section, settings, today))
+            card = make(g, section, settings, today)
+            card.lead_only = section is Section.ABOUT and not card.why
+            cards.append(card)
     cards = [c for c in cards if c]
     out = []
     for section in Section:

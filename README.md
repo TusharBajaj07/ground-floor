@@ -14,7 +14,7 @@ Launches are not ranked. The newest day comes first, and view counts never affec
 
 - **Just launched:** new companies, with the founder's own post where there is one.
 - **Raised:** recent rounds, with amount and lead investor when stated.
-- **Early signals:** young organisations that have published robot data or filed a fundraise, with no launch announcement that we found. Each is checked daily by name against two launch directories, but some may already be selling.
+- **Early signals:** young teams spotted from a small public clue (robot data, a fundraise filing, a new GitHub account, a hiring post), with no launch announcement that we found. None is shown until Claude has checked it. Each is checked daily by name against two launch directories, but some may already be selling.
 - **Papers:** the robotics papers most voted for on Hugging Face's daily paper list, this week or this month.
 
 A switch shows this week or this month, with a one-line summary: how many launches and rounds, the biggest round and the most-voted paper.
@@ -24,7 +24,7 @@ Every item links to its evidence and says why it's there.
 ## How it works
 
 ```
- 06:45  code reads 11 public sources            -> data branch
+ 06:45  code reads 13 public sources            -> data branch
  07:30  Claude searches the web for what they missed
         and writes one-line descriptions        -> one JSON file
  08:47  code checks that file, builds the page  -> GitHub Pages, email note

@@ -77,6 +77,7 @@ class Card(BaseModel):
     quote: str = ""
     x_post: str | None = None
     day: date | None = None
+    lead_only: bool = False  # an early signal Claude has not checked yet: on the worksheet, never on the page
     first_seen: date | None = None
     new_today: bool = False
     clue: str = ""

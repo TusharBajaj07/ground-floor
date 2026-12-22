@@ -39,6 +39,7 @@ class Settings(BaseModel):
     hn_queries: list[str]
     stealth_queries: list[str]
     formd_queries: list[str]
+    github_queries: list[str] = []
     arxiv_query: str
     tracked_investors: list[str] = []
     india_markers: list[str] = []

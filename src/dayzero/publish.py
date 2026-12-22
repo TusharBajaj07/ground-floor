@@ -71,7 +71,7 @@ def run(
     http = http or Http(settings.user_agent)
     if findings_file and findings_file.exists():
         take_findings(store, settings, now, findings_file.read_text(errors="replace"), http)
-    cards = current_cards(store, settings, now, http)
+    cards = [c for c in current_cards(store, settings, now, http) if not c.lead_only]
     store.write("cards.json", [c.model_dump(mode="json") for c in cards])
     messages = {}
     first = len({r["started"][:10] for r in store.runs()}) <= 1

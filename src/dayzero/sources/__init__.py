@@ -26,7 +26,7 @@ class Context:
         return self.today - timedelta(days=self.settings.windows_days[section])
 
 
-from . import arxiv, bluesky, doomers, formd, funding, hackernews, hf_papers, huggingface, launchvideo, yc  # noqa: E402
+from . import arxiv, bluesky, doomers, formd, funding, github_orgs, hackernews, hf_papers, hiring, huggingface, launchvideo, yc  # noqa: E402
 
 SOURCES: dict[str, Callable[[Context], list[Signal]]] = {
     "launchvideo": launchvideo.fetch,
@@ -36,6 +36,8 @@ SOURCES: dict[str, Callable[[Context], list[Signal]]] = {
     "yc": yc.fetch,
     "huggingface": huggingface.fetch,
     "formd": formd.fetch,
+    "github": github_orgs.fetch,
+    "hiring": hiring.fetch,
     "arxiv": arxiv.fetch,
     "hf_papers": hf_papers.fetch,
     "entrackr": funding.fetch_entrackr,
@@ -50,6 +52,8 @@ LABELS = {
     "yc": "Y Combinator directory",
     "huggingface": "Hugging Face",
     "formd": "US Form D filing",
+    "github": "GitHub",
+    "hiring": "Hacker News hiring thread",
     "arxiv": "arXiv",
     "hf_papers": "Hugging Face Papers",
     "entrackr": "Entrackr",

@@ -31,6 +31,9 @@ stealth_queries: ["robotics", "robot startup", "drone startup", "chip startup", 
 
 formd_queries: ["robotics", "humanoid", "drone", "aerospace", "semiconductor", "autonomous systems"]
 
+# Words in the name or description of a new GitHub organisation.
+github_queries: ["robotics", "robot", "robots", "robotic", "humanoid", "embodied", "drone", "drones", "physical ai"]
+
 arxiv_query: "cat:cs.RO"
 
 # Rounds naming any of these get a flag. Coverage can't prove an investor was absent.
@@ -46,7 +49,7 @@ windows_days:
 
 limits:
   detail_pages_per_run: 60
-  about_to_launch: 12
+  about_to_launch: 45
   domain_lookups_per_run: 25
   org_lookups_per_run: 400
 

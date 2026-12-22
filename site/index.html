@@ -32,8 +32,8 @@
 {% endfor %}</div>{% endif %}
 
 <div class="part" id="{{ s.slug }}-early-signals" data-empty="No early signals"><h3>Early signals</h3>
-<p class="note">Young teams that shared robot data or filed a fundraise. We found no launch announcement, but some may already be selling.</p>
-<ul class="list" data-cut="12">{% for c in n.about_to_launch %}<li class="row flat" data-day="{{ c.day }}"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c | plain }}</span></span><span class="fact"><small>{{ x.links(c, 1) }}</small></span></li>{% endfor %}</ul>
+<p class="note">Young teams we spotted from a small public clue, such as a hiring post or a new GitHub account. We found no launch announcement, but some may already be selling.</p>
+<ul class="list" data-cut="12">{% for c in n.about_to_launch %}<li class="row flat" data-day="{{ c.day }}"><time datetime="{{ c.day }}">{{ c.day | shortday }}</time><span class="main"><strong>{{ c.company }}</strong><span class="what">{{ c.summary }} {{ c.why }}</span></span><span class="fact"><span>{{ c.clue | signal }}</span> {% if c.country or c.india %}<small>{{ (c.country or 'India') | place }}</small> {% endif %}<small>{{ x.links(c, 1) }}</small></span></li>{% endfor %}</ul>
 {% if not n.about_to_launch %}<p class="empty">No early signals in the last 30 days.</p>{% endif %}</div>
 
 <p class="status"><span class="period">Last 30 days</span>, newest first. Papers by votes. Updated {{ now | longday }}, {{ now.strftime('%H:%M') }} India time.{% if failed %} Could not reach {{ failed | join(', ') }} today.{% endif %}{% if not agent or agent.date != today | string %} Claude's web search hasn't reported today, so some descriptions are the companies' own.{% endif %}</p>

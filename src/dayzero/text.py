@@ -39,6 +39,13 @@ SHARED_HOSTS = {
     "doomers.ai",
     "sec.gov",
     "producthunt.com",
+    "ashbyhq.com",
+    "greenhouse.io",
+    "lever.co",
+    "workable.com",
+    "tally.so",
+    "forms.gle",
+    "pages.dev",
 }
 
 

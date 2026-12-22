@@ -26,15 +26,28 @@ Search first, then open pages. If pages won't open here, rely on search results 
 
 Never log in to anything, and never open LinkedIn pages directly.
 
-**Keep** a company only if all are true: it launched or first showed its product in the last 30 days, it is young (roughly two years or less, seed stage or earlier, or just out of stealth), and it makes something physical or the chips, data or models behind it.
+## 1b. Search for early signals (about 6 more searches)
+
+Now look for robotics teams that **haven't announced themselves**. Vary the wording every day:
+
+- "founding engineer" or "first engineer" job posts from robot, drone or automation start-ups, including ones that call themselves stealth
+- people who left a known robotics company or lab to start something
+- new spinouts from the IITs, IISc and other universities, and new incubator intakes
+- at least 2 of these searches aimed at India
+
+Use section `about_to_launch`, with the day the clue was posted as `published_at`. If you can't date the clue to the last 30 days, leave it out.
+
+## What to keep
+
+**Keep** a company only if all are true: it launched, first showed its product or left its first public clue in the last 30 days, it is young (roughly two years or less, seed stage or earlier, or just out of stealth), and it makes something physical or the chips, data or models behind it.
 
 **Skip** big companies, product updates from established ones, roundups, job adverts, and anyone who only says they are "in stealth".
 
 ## 2. Complete the candidates
 
-For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, search for its name with "launch" and "launching", and either write it up or dismiss it. If it already launched, at any date, dismiss it with the date ("launched 9 Nov 2026"), unless that was in the last 30 days: then add it as `launched`. That section is raw guesses until you have been through it, so don't skip it. Copy the candidate's id into `card`, and keep its company name.
+For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, search for its name with "launch" and "launching", and either write it up or dismiss it. If it already launched, at any date, dismiss it with the date ("launched 9 Nov 2026"), unless that was in the last 30 days: then add it as `launched`. That section is raw guesses until you have been through it, so don't skip it. None of them is shown on the page until you write it up. Of those whose clue is "New GitHub account" or "Hiring early staff", most should be dismissed: keep one only if its own site shows a real young company building a robot, robot parts, robot software or drones. Dismiss blogs, hobby and open-source projects, agencies and consultancies, resellers, news trackers, publicly funded hubs, companies founded before 2024, and anything not about robots. For every early signal, use the worksheet's `day` as `published_at`, and put the most telling fact in `why`: what they say about funding, customers, where the team worked before, or what works today. Say "none found" rather than "none" for anything the site simply doesn't mention. Copy the candidate's id into `card`, and keep its company name.
 
-If a candidate turns out to be old, large, a university project, only a plan with no prototype, or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
+If a candidate turns out to be old, large, a university project, only a plan with no prototype, or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab", "blog").
 
 The worksheet's papers are the week's and the month's most voted on Hugging Face's daily paper list; the page ranks them by `votes`, so the top ones are seen first. Write up **every** paper with `needs_writing: true`, highest `votes` first. Copy its id into `card`. `company` is the exact paper title, `what` is the finding in one plain sentence a newspaper reader would follow, and `why` is what it could change commercially or who is behind it. Don't add papers that aren't in the worksheet.
 
