@@ -110,6 +110,23 @@
    "votes": null,
    "x_post": "https://x.com/april_robotics/status/2125880141888774389"
   },
+  "aulëlabs": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Aulë Labs Inc.",
+   "day": "2026-12-22",
+   "ids": {
+    "hf": "embodal"
+   },
+   "links": [
+    "https://huggingface.co/datasets/Embodal/egocentric-sample"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Embodal Egocentric Sample Egocentric video of people doing real manual work at commercial sites, recorded with a head-mounted phone and prepared for robot learning.",
+   "votes": null,
+   "x_post": null
+  },
   "aviern": {
    "clue": "Launch post on X",
    "company": "Aviern",
@@ -128,6 +145,23 @@
    "summary": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
    "votes": null,
    "x_post": "https://x.com/ycombinator/status/2131435373410836902"
+  },
+  "ceres": {
+   "clue": "Found by Claude's web search",
+   "company": "Ceres",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "ceres.cc"
+   },
+   "links": [
+    "https://www.semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes computer chips that calculate with light instead of electricity, for running AI in data centres.",
+   "votes": null,
+   "x_post": null
   },
   "chirp": {
    "clue": "Launch video on X",
@@ -165,6 +199,23 @@
    "summary": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
    "votes": null,
    "x_post": null
+  },
+  "dreamscalelabs": {
+   "clue": "Launch video on X",
+   "company": "Dreamscale Labs",
+   "day": "2026-12-21",
+   "ids": {
+    "x_status": "2135133527759114459"
+   },
+   "links": [
+    "https://www.launchvideo.com/directory/dreamscale-labs"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "launched",
+   "summary": "Early access to physical AI models via cloud fine-tuning and inference",
+   "votes": null,
+   "x_post": "https://x.com/pentestduck/status/2135133527759114459"
   },
   "embo": {
    "clue": "Launch post on X",
@@ -434,60 +485,6 @@
    "votes": null,
    "x_post": null
   },
-  "paper-2611.29897": {
-   "clue": "Paper with code or project page",
-   "company": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-   "day": "2026-11-23",
-   "ids": {
-    "arxiv": "2611.29897"
-   },
-   "links": [
-    "https://huggingface.co/papers/2611.29897",
-    "https://github.com/AIGeeksGroup/MotionMamba2.0"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but…",
-   "votes": 236,
-   "x_post": null
-  },
-  "paper-2611.31201": {
-   "clue": "Paper with code or project page",
-   "company": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
-   "day": "2026-11-23",
-   "ids": {
-    "arxiv": "2611.31201"
-   },
-   "links": [
-    "https://huggingface.co/papers/2611.31201",
-    "https://github.com/DravenALG/Embo-Harness"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design principles of such…",
-   "votes": 109,
-   "x_post": null
-  },
-  "paper-2611.31205": {
-   "clue": "Paper with code or project page",
-   "company": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
-   "day": "2026-11-23",
-   "ids": {
-    "arxiv": "2611.31205"
-   },
-   "links": [
-    "https://huggingface.co/papers/2611.31205",
-    "https://projects.zxhezexin.com/acap"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of…",
-   "votes": 70,
-   "x_post": null
-  },
   "paper-2611.36464": {
    "clue": "Paper with code or project page",
    "company": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
@@ -499,10 +496,10 @@
     "https://huggingface.co/papers/2611.36464",
     "https://github.com/NJU-LINK/EmbodiedExploreGym"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common…",
+   "summary": "In a new virtual world where AI must explore and remember to finish chores, the best model completed 67%.",
    "votes": 89,
    "x_post": null
   },
@@ -517,10 +514,10 @@
     "https://huggingface.co/papers/2612.04362",
     "https://github.com/MirroS-Lab/EmbodiVerse"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world…",
+   "summary": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
    "votes": 83,
    "x_post": null
   },
@@ -535,10 +532,10 @@
     "https://huggingface.co/papers/2612.05701",
     "https://github.com/Roban-AI/levels-of-embodied-intelligence"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside…",
+   "summary": "A six-level scale for how well robots improve on the job finds none of 24 reviewed systems has proven it can keep doing so.",
    "votes": 71,
    "x_post": null
   },
@@ -553,11 +550,11 @@
     "https://huggingface.co/papers/2612.17072",
     "https://robot-opensauce.github.io/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding…",
-   "votes": 79,
+   "summary": "What AI assistants learn on one robot can be written down as instructions and reused on a different robot.",
+   "votes": 80,
    "x_post": null
   },
   "paper-2612.17172": {
@@ -571,11 +568,29 @@
     "https://huggingface.co/papers/2612.17172",
     "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
    ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
+   "votes": 101,
+   "x_post": null
+  },
+  "paper-2612.18627": {
+   "clue": "Paper with code or project page",
+   "company": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "day": "2026-12-11",
+   "ids": {
+    "arxiv": "2612.18627"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.18627",
+    "https://lento-1.github.io"
+   ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based…",
-   "votes": 101,
+   "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact…",
+   "votes": 60,
    "x_post": null
   },
   "paper-2612.21936": {
@@ -589,10 +604,10 @@
     "https://huggingface.co/papers/2612.21936",
     "https://safeai-lab-x.github.io/embodied-safeworld"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints…",
+   "summary": "A new safety test found that 23 AI models often fail to avoid actions by robots that could harm people.",
    "votes": 263,
    "x_post": null
   },
@@ -627,10 +642,10 @@
     "https://huggingface.co/papers/2612.28590",
     "https://github.com/UNIA0735/roboforcing-code"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully…",
+   "summary": "Software learned from videos of people and robots to predict, as video, what will happen after a given movement.",
    "votes": 22,
    "x_post": null
   },
@@ -645,30 +660,11 @@
     "https://huggingface.co/papers/2612.28817",
     "https://github.com/Tulirous/ARC-AGI-3D"
    ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
-   "votes": 90,
-   "x_post": null
-  },
-  "paper-2612.28879": {
-   "clue": "Paper with code or project page",
-   "company": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.28879"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.28879",
-    "https://huggingface.co/papers/2612.28879",
-    "https://github.com/WZDTHU/NativeRUA"
-   ],
    "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "A robot AI writes short computer instructions from camera views and re-checks the scene after failures.",
-   "votes": 21,
+   "summary": "In a simulated 3D test of loosely described chores, the best AI solved 46% while people solved 88%.",
+   "votes": 90,
    "x_post": null
   },
   "paper-2612.29037": {
@@ -683,10 +679,10 @@
     "https://github.com/iPPLab/DirectAct",
     "https://arxiv.org/abs/2612.29037"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a…",
+   "summary": "A simpler way of producing robot movements runs that step about eight times faster with little loss in success.",
    "votes": 22,
    "x_post": null
   },
@@ -722,11 +718,29 @@
     "https://arxiv.org/abs/2612.29342",
     "https://dagroup-pku.github.io/SwiftWAM/"
    ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "A much smaller robot AI matched or beat far larger ones in tests and runs in real time on one gaming graphics card.",
+   "votes": 33,
+   "x_post": null
+  },
+  "paper-2612.31362": {
+   "clue": "Paper with code or project page",
+   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "day": "2026-12-18",
+   "ids": {
+    "arxiv": "2612.31362"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.31362",
+    "https://github.com/spatial-agi/awesome-spatial-intelligence"
+   ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy…",
-   "votes": 31,
+   "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and…",
+   "votes": 29,
    "x_post": null
   },
   "paper-2612.34071": {
@@ -742,11 +756,31 @@
     "https://arxiv.org/abs/2612.34071",
     "https://cyw-3d.github.io/projects/CoSiT/"
    ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
+   "votes": 36,
+   "x_post": null
+  },
+  "paper-2612.35234": {
+   "clue": "Paper with code or project page",
+   "company": "Keep Moving, Robot",
+   "day": "2026-12-21",
+   "ids": {
+    "arxiv": "2612.35234"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.35234",
+    "https://github.com/SuhZhang/AsyncRUA",
+    "https://arxiv.org/abs/2612.35234",
+    "https://suhzhang.github.io/AsyncRUA/"
+   ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the…",
-   "votes": 33,
+   "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of…",
+   "votes": 39,
    "x_post": null
   },
   "parallaxspace": {
@@ -916,6 +950,23 @@
    "votes": null,
    "x_post": null
   },
+  "round-grip": {
+   "clue": "Found by Claude's web search",
+   "company": "Grip",
+   "day": "2026-12-15",
+   "ids": {
+    "domain": "griprobotics.ai"
+   },
+   "links": [
+    "https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Builds robots that pick plastic and other rubbish out of food and garden waste before it is composted.",
+   "votes": null,
+   "x_post": null
+  },
   "round-mecka": {
    "clue": "Found by Claude's web search",
    "company": "Mecka",
@@ -1062,22 +1113,18 @@
    "votes": null,
    "x_post": null
   },
-  "se3labs": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "SE3 Labs",
+  "strydentautonomoustechnologies": {
+   "clue": "Found by Claude's web search",
+   "company": "Strydent Autonomous Technologies",
    "day": "2026-12-15",
-   "ids": {
-    "domain": "se3labs.ai",
-    "hf": "se3labs"
-   },
+   "ids": {},
    "links": [
-    "https://www.ycombinator.com/companies/se3-labs",
-    "https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot"
+    "https://www.prnewswire.com/news-releases/strydent-autonomous-technologies-inc-announces-a-15-3-million-seed-financing-and-emerges-from-stealth-mode-302968291.html"
    ],
    "needs_writing": false,
    "quote": "",
-   "section": "about_to_launch",
-   "summary": "Tests robot makers' software on real robots and turns the failures into new training data.",
+   "section": "launched",
+   "summary": "Makes a small underwater drone that one person can carry and launch by hand, working alone or in groups.",
    "votes": null,
    "x_post": null
   },
@@ -1135,7 +1182,7 @@
    "x_post": null
   }
  },
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "raised_recently": [
   "Epicure Robotics",
   "Minoic Intelligence",
@@ -1148,6 +1195,8 @@
   "VyomIC",
   "ASTRM Intelligence Labs",
   "Unmannd",
+  "Grip",
+  "Strydent Autonomous Technologies",
   "Kara",
   "Nabhdrishti Aerospace",
   "Instinct Robotics",
@@ -1155,6 +1204,7 @@
   "World Mechanics",
   "Reflection Robotics",
   "Mecka",
+  "Ceres",
   "TerraFirma",
   "NUVACORE",
   "Lute",

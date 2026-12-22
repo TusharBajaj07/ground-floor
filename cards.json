@@ -1,5 +1,46 @@
 [
  {
+  "clue": "Launch video on X",
+  "company": "Dreamscale Labs",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/dreamscale-labs"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Dreamscale Labs launched Dreamscale Partnership Program",
+  "id": "dreamscalelabs",
+  "ids": {
+   "x_status": "2135133527759114459"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: seed stage"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Early access to physical AI models via cloud fine-tuning and inference",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": "https://x.com/pentestduck/status/2135133527759114459"
+ },
+ {
   "clue": "Reported leaving stealth",
   "company": "KrateoSky",
   "country": "United States",
@@ -338,7 +379,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Don DeRosa",
@@ -390,7 +431,7 @@
   "ids": {},
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lauren Lyons",
@@ -440,7 +481,7 @@
   "ids": {},
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [],
   "proof": [],
   "quote": "",
@@ -545,7 +586,7 @@
   "ids": {},
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Dean L. Fanelli",
@@ -1648,6 +1689,47 @@
  },
  {
   "clue": "Shared robotics data on Hugging Face",
+  "company": "Aulë Labs Inc.",
+  "country": null,
+  "day": "2026-12-22",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/Embodal/egocentric-sample"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Aulë Labs Inc. uploaded its first robotics dataset",
+  "id": "aulëlabs",
+  "ids": {
+   "hf": "embodal"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "public dataset or model"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Dec 2026"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Embodal Egocentric Sample Egocentric video of people doing real manual work at commercial sites, recorded with a head-mounted phone and prepared for robot learning.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
   "country": "China",
   "day": "2026-12-21",
@@ -1806,72 +1888,6 @@
   "x_post": null
  },
  {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "SE3 Labs",
-  "country": "United States",
-  "day": "2026-12-15",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "ycombinator.com",
-    "source": "agent",
-    "url": "https://www.ycombinator.com/companies/se3-labs"
-   },
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Tests robot makers' software on real robots and turns the failures into new training data.",
-  "id": "se3labs",
-  "ids": {
-   "domain": "se3labs.ai",
-   "hf": "se3labs"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Paige Xu",
-    "role": "Founder and CEO",
-    "url": null
-   },
-   {
-    "name": "Conan Yu",
-    "role": "Co-founder",
-    "url": null
-   },
-   {
-    "name": "Mark Chen",
-    "role": "Co-founder and CTO",
-    "url": null
-   }
-  ],
-  "proof": [
-   "public dataset or model",
-   "seen in two independent places"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Oct 2026",
-   "Evidence: public dataset or model, seen in two independent places"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Tests robot makers' software on real robots and turns the failures into new training data.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "Its chief executive co-founded the robotics company OpenMind and has put four-legged robots to work on factory floors.",
-  "x_post": null
- },
- {
   "clue": "US fundraise filing",
   "company": "Cleanslate Robotics, Inc.",
   "country": "United States",
@@ -1960,7 +1976,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yongwei Chen",
@@ -1995,7 +2011,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 33,
+  "votes": 36,
   "why": "From Nanyang Technological University; rehearsing in software could reduce costly trial and error on real machines.",
   "x_post": null
  },
@@ -2026,7 +2042,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Chubin Zhang",
@@ -2055,7 +2071,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 12,
+  "votes": 15,
   "why": "",
   "x_post": null
  },
@@ -2098,7 +2114,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Shihua Zhang",
@@ -2132,7 +2148,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 18,
+  "votes": 39,
   "why": "",
   "x_post": null
  },
@@ -2163,7 +2179,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yixiang Zhu",
@@ -2202,6 +2218,66 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Measuring progress in embodied AI for autonomous scientific experimentation",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.35038"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/CSU-JPG/LabAtlas"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Measuring progress in embodied AI for autonomous scientific experimentation",
+  "id": "paper-2612.35038",
+  "ids": {
+   "arxiv": "2612.35038"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yuming Fu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yiming Luo",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Jinpeng Group",
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 7,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
   "country": null,
   "day": "2026-12-21",
@@ -2227,7 +2303,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenhao Li",
@@ -2291,7 +2367,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yongzheng Lai",
@@ -2330,6 +2406,66 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.33998"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/xiarunyang/awesome-Rua-Harness"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+  "id": "paper-2612.33998",
+  "ids": {
+   "arxiv": "2612.33998"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Runyang Xia",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ziyi Zhang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From DeepCybo",
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 0,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?",
   "country": null,
   "day": "2026-12-21",
@@ -2355,7 +2491,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Vasileios Tzouras",
@@ -2418,7 +2554,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Han Jiang",
@@ -2481,7 +2617,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Aocheng Luo",
@@ -2544,7 +2680,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Sharpa",
@@ -2607,7 +2743,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Runpei Dong",
@@ -2670,7 +2806,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Carlos Jiménez-Farfán",
@@ -2733,7 +2869,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yi Lu",
@@ -2796,7 +2932,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xinyuan Lv",
@@ -2859,7 +2995,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Andrea Protopapa",
@@ -2922,7 +3058,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yuyang Liu",
@@ -2985,7 +3121,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xiaowen Qiu",
@@ -3048,7 +3184,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Kai Cheng",
@@ -3104,7 +3240,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Daniel Feijoo",
@@ -3165,7 +3301,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Junge Zhang",
@@ -3226,7 +3362,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "HyWorld Team",
@@ -3247,7 +3383,7 @@
   "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed…",
   "topics": [],
   "tracked_investor": null,
-  "votes": 1,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -3278,7 +3414,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zheyu Lin",
@@ -3339,7 +3475,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Chang Sun",
@@ -3400,7 +3536,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jianping Li",
@@ -3477,7 +3613,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Shuai Yang",
@@ -3511,7 +3647,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 3,
+  "votes": 8,
   "why": "",
   "x_post": null
  },
@@ -3542,7 +3678,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Fangcheng Jin",
@@ -3606,7 +3742,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Rokuto Nagata",
@@ -3658,7 +3794,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Liang Yao",
@@ -3720,7 +3856,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yorai Shaoul",
@@ -3774,7 +3910,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Constant Roux",
@@ -3837,7 +3973,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Kaifeng Zheng",
@@ -3900,7 +4036,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yaxin Zhao",
@@ -3963,7 +4099,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yu Chan",
@@ -4026,7 +4162,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Hanyang Zhong",
@@ -4089,7 +4225,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Siheng Zhao",
@@ -4152,7 +4288,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xinjian Deng",
@@ -4216,7 +4352,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Matthew Lisondra",
@@ -4279,7 +4415,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jiadong Pan",
@@ -4342,7 +4478,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Liangguang Zhou",
@@ -4405,7 +4541,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Mohammed Elseiagy",
@@ -4841,6 +4977,65 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.31362"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "id": "paper-2612.31362",
+  "ids": {
+   "arxiv": "2612.31362"
+  },
+  "india": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Shengqiong Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yu Zhao",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 29,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
   "country": null,
   "day": "2026-12-18",
@@ -4895,7 +5090,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 6,
   "why": "",
   "x_post": null
  },
@@ -4988,7 +5183,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yinghao Sun",
@@ -6449,7 +6644,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 31,
+  "votes": 33,
   "why": "From a Peking University group; cheaper computing would lower the cost of each robot.",
   "x_post": null
  },
@@ -8500,7 +8695,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Tongxu Luo",
@@ -8674,7 +8869,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Annah Augier",
@@ -8919,7 +9114,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Chaojian Shi",
@@ -8979,7 +9174,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Pingxin Ku",
@@ -9038,7 +9233,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Ziyu Shan",
@@ -9097,7 +9292,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zhihao Xie",
@@ -9155,7 +9350,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yunsong Zhou",
@@ -9214,7 +9409,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jixin Yan",
@@ -9273,7 +9468,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yiyuan Yang",
@@ -9333,7 +9528,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zichong Meng",
@@ -9361,7 +9556,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 4,
   "why": "",
   "x_post": null
  },
@@ -9392,7 +9587,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Chaozhuo Li",
@@ -9452,7 +9647,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jini Yang",
@@ -9512,7 +9707,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Shuai Liu",
@@ -9565,7 +9760,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "ZhiYuan Feng",
@@ -9624,7 +9819,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Shouwang Huang",
@@ -9683,7 +9878,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenzhen Li",
@@ -9742,7 +9937,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Faisal Ahmed",
@@ -9802,7 +9997,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Denys Iliash",
@@ -9862,7 +10057,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Qihao Zhao",
@@ -9922,7 +10117,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Renming Huang",
@@ -9974,7 +10169,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zerui Yang",
@@ -10032,7 +10227,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Junqi Yang",
@@ -10179,7 +10374,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 79,
+  "votes": 80,
   "why": "The open-source platform, OpenSauce, reports large success gains without new training, which could make moving skills between machines cheap.",
   "x_post": null
  },
@@ -14568,7 +14763,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 33,
+  "votes": 34,
   "why": "",
   "x_post": null
  },
@@ -16209,7 +16404,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 17,
+  "votes": 18,
   "why": "",
   "x_post": null
  },
@@ -16629,7 +16824,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 0,
+  "votes": 1,
   "why": "",
   "x_post": null
  },
@@ -16748,7 +16943,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 11,
+  "votes": 12,
   "why": "",
   "x_post": null
  },
@@ -16807,7 +17002,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 9,
+  "votes": 10,
   "why": "",
   "x_post": null
  },
@@ -16867,7 +17062,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 29,
+  "votes": 30,
   "why": "",
   "x_post": null
  },
@@ -17105,7 +17300,7 @@
   "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and…",
   "topics": [],
   "tracked_investor": null,
-  "votes": 8,
+  "votes": 9,
   "why": "",
   "x_post": null
  },
@@ -17216,7 +17411,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 1,
+  "votes": 2,
   "why": "",
   "x_post": null
  },
@@ -17276,7 +17471,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 17,
+  "votes": 18,
   "why": "",
   "x_post": null
  },
@@ -17395,7 +17590,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 4,
+  "votes": 5,
   "why": "",
   "x_post": null
  },
@@ -17455,7 +17650,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 6,
+  "votes": 7,
   "why": "",
   "x_post": null
  },
@@ -17575,7 +17770,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 4,
+  "votes": 5,
   "why": "",
   "x_post": null
  },
@@ -17634,7 +17829,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 13,
+  "votes": 14,
   "why": "",
   "x_post": null
  },
@@ -17694,7 +17889,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 14,
+  "votes": 15,
   "why": "",
   "x_post": null
  },
@@ -17872,7 +18067,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 35,
+  "votes": 36,
   "why": "",
   "x_post": null
  },
@@ -17931,7 +18126,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -17990,7 +18185,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 32,
+  "votes": 33,
   "why": "",
   "x_post": null
  },
@@ -18409,7 +18604,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -18589,7 +18784,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 16,
+  "votes": 17,
   "why": "",
   "x_post": null
  },
@@ -18887,7 +19082,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 45,
+  "votes": 46,
   "why": "",
   "x_post": null
  },
@@ -19129,7 +19324,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -20007,66 +20202,6 @@
   "x_post": null
  },
  {
-  "clue": "Paper with code or project page",
-  "company": "A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation",
-  "country": null,
-  "day": "2026-11-22",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.29338"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/Hugo-AGI/nanoAstra"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation",
-  "id": "paper-2611.29338",
-  "ids": {
-   "arxiv": "2611.29338"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Meng-Hao Guo",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yi Zhang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Tsinghua University",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Recently, GPT-6 Astra demonstrates strong generalization in robot control, yet limited disclosure of its training leaves open how such capabilities can be reproduced. We introduce nanoAstra, an approach to training vision-language models (VLMs) for generalizable manipulation…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 37,
-  "why": "",
-  "x_post": null
- },
- {
   "clue": "Found by Claude's web search",
   "company": "Epicure Robotics",
   "country": "India",
@@ -20087,7 +20222,7 @@
   },
   "india": true,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Aditya Mehta",
@@ -20142,7 +20277,7 @@
   "ids": {},
   "india": false,
   "match": "inferred",
-  "new_today": true,
+  "new_today": false,
   "people": [],
   "proof": [
    "raised $5.9M"
@@ -20307,7 +20442,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [],
   "proof": [
    "launch post or video",
@@ -20411,7 +20546,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Don DeRosa",
@@ -20463,7 +20598,7 @@
   "ids": {},
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lauren Lyons",
@@ -20513,7 +20648,7 @@
   "ids": {},
   "india": true,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lokesh Kabdal",
@@ -20691,7 +20826,7 @@
   },
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jonas Grütter",
@@ -20746,7 +20881,7 @@
   "ids": {},
   "india": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Dean L. Fanelli",
@@ -20851,7 +20986,7 @@
   "ids": {},
   "india": true,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Rohit Chouhan",

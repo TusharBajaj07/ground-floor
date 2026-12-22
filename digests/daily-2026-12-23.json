@@ -1,0 +1,268 @@
+{
+ "cards": [
+  {
+   "clue": "Launch video on X",
+   "company": "Dreamscale Labs",
+   "country": null,
+   "day": "2026-12-21",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/dreamscale-labs"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Dreamscale Labs launched Dreamscale Partnership Program",
+   "id": "dreamscalelabs",
+   "ids": {
+    "x_status": "2135133527759114459"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: seed stage"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Early access to physical AI models via cloud fine-tuning and inference",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": "https://x.com/pentestduck/status/2135133527759114459"
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Aulë Labs Inc.",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/datasets/Embodal/egocentric-sample"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Aulë Labs Inc. uploaded its first robotics dataset",
+   "id": "aulëlabs",
+   "ids": {
+    "hf": "embodal"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [
+    "public dataset or model"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Dec 2026"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Embodal Egocentric Sample Egocentric video of people doing real manual work at commercial sites, recorded with a head-mounted phone and prepared for robot learning.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Measuring progress in embodied AI for autonomous scientific experimentation",
+   "country": null,
+   "day": "2026-12-21",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.35038"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/CSU-JPG/LabAtlas"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Measuring progress in embodied AI for autonomous scientific experimentation",
+   "id": "paper-2612.35038",
+   "ids": {
+    "arxiv": "2612.35038"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yuming Fu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yiming Luo",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Jinpeng Group",
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 7,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "country": null,
+   "day": "2026-12-21",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.33998"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/xiarunyang/awesome-Rua-Harness"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "id": "paper-2612.33998",
+   "ids": {
+    "arxiv": "2612.33998"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Runyang Xia",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Ziyi Zhang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "From DeepCybo",
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 0,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "country": null,
+   "day": "2026-12-18",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.31362"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "id": "paper-2612.31362",
+   "ids": {
+    "arxiv": "2612.31362"
+   },
+   "india": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Shengqiong Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yu Zhao",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 29,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-23",
+ "kind": "daily",
+ "note": null
+}
