@@ -50,8 +50,21 @@ class Http:
         r.raise_for_status()
         return r
 
-    def get_untrusted(self, url: str, max_hops: int = 4) -> tuple[str, str]:
+    def get_untrusted(self, url: str, max_hops: int = 4, retries: int = 2) -> tuple[str, str]:
         """Fetch a link supplied by the agent or a stranger's page: (final url, text).
+
+        A small company's site that doesn't answer once must not cost it its place.
+        """
+        for attempt in range(retries):
+            try:
+                return self._fetch_untrusted(url, max_hops)
+            except httpx.TransportError:
+                if self._gap:
+                    time.sleep(3 * (attempt + 1))
+        return self._fetch_untrusted(url, max_hops)
+
+    def _fetch_untrusted(self, url: str, max_hops: int) -> tuple[str, str]:
+        """One attempt.
 
         Every hop must be https on a public address, so a crafted link cannot
         reach the build machine's own network.

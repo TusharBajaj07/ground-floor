@@ -160,3 +160,19 @@ def test_a_company_may_use_its_short_name_on_its_own_site(monkeypatch, url, comp
     monkeypatch.setattr("dayzero.http.assert_public", lambda u: None)
     http = Http("test", transport=httpx.MockTransport(lambda r: httpx.Response(200, text="<h1>VECTIN</h1> drones")), gap=0)
     assert findings.verify(url, company, http).ok is ok
+
+
+@pytest.mark.parametrize("failures,ok", [(2, True), (3, False)])
+def test_a_site_that_drops_a_connection_is_tried_again(monkeypatch, failures, ok):
+    monkeypatch.setattr("dayzero.http.assert_public", lambda u: None)
+    tries = []
+
+    def flaky(req):
+        tries.append(req)
+        if len(tries) <= failures:
+            raise httpx.ConnectError("no answer")
+        return httpx.Response(200, text="<h1>Acme Robotics</h1>")
+
+    http = Http("test", transport=httpx.MockTransport(flaky), gap=0)
+    assert findings.verify("https://acme.example/", "Acme Robotics", http).ok is ok
+    assert len(tries) == 3
