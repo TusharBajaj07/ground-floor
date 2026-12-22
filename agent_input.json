@@ -34,6 +34,25 @@
    "votes": null,
    "x_post": "https://x.com/quantbagel/status/2125650766438523377"
   },
+  "agrigym": {
+   "clue": "New GitHub account",
+   "company": "AgriGym",
+   "day": "2026-12-19",
+   "ids": {
+    "domain": "agrigym.ai",
+    "github": "agrigym"
+   },
+   "links": [
+    "https://github.com/agrigym",
+    "https://agrigym.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Simulation for agricultural robotics and crop care, from a single pick to an entire growing season.",
+   "votes": null,
+   "x_post": null
+  },
   "aktoriarobotics": {
    "clue": "Launch post on X",
    "company": "Aktoria Robotics",
@@ -53,6 +72,25 @@
    "summary": "Records people controlling robots and sells that data to robot companies.",
    "votes": null,
    "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
+  },
+  "alphasystems": {
+   "clue": "New GitHub account",
+   "company": "Alpha Systems",
+   "day": "2026-11-30",
+   "ids": {
+    "domain": "alphasystems.io",
+    "github": "alpha-systems-ai"
+   },
+   "links": [
+    "https://github.com/Alpha-Systems-AI",
+    "https://alphasystems.io"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Applied AI and Advanced Software ,IoT, CV, and Robotics Engineering",
+   "votes": null,
+   "x_post": null
   },
   "antropirobotics": {
    "clue": "Launch post on X",
@@ -110,6 +148,23 @@
    "votes": null,
    "x_post": "https://x.com/april_robotics/status/2125880141888774389"
   },
+  "areo": {
+   "clue": "Hiring early staff",
+   "company": "AREO",
+   "day": "2026-12-02",
+   "ids": {
+    "domain": "goareo.com"
+   },
+   "links": [
+    "https://news.ycombinator.com/item?id=50736551"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "We are building a retail robot, initially focusing on teleoperation and later on developing autonomous models.",
+   "votes": null,
+   "x_post": null
+  },
   "aulëlabs": {
    "clue": "Shared robotics data on Hugging Face",
    "company": "Aulë Labs Inc.",
@@ -146,6 +201,44 @@
    "votes": null,
    "x_post": "https://x.com/ycombinator/status/2131435373410836902"
   },
+  "bambikolabs": {
+   "clue": "New GitHub account",
+   "company": "Bambiko Labs",
+   "day": "2026-11-29",
+   "ids": {
+    "domain": "bambiko.ai",
+    "github": "bambiko-labs"
+   },
+   "links": [
+    "https://github.com/Bambiko-Labs",
+    "https://bambiko.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Compact on-device voice and vision-language mobile agents, plus open physical AI and robotics experiments.",
+   "votes": null,
+   "x_post": null
+  },
+  "bruhos": {
+   "clue": "New GitHub account",
+   "company": "bruhOS",
+   "day": "2026-12-12",
+   "ids": {
+    "domain": "bruhos.ai",
+    "github": "bruhosai"
+   },
+   "links": [
+    "https://github.com/bruhosai",
+    "https://bruhos.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "The Robot Brain",
+   "votes": null,
+   "x_post": null
+  },
   "ceres": {
    "clue": "Found by Claude's web search",
    "company": "Ceres",
@@ -181,6 +274,25 @@
    "votes": null,
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
+  "citysync": {
+   "clue": "New GitHub account",
+   "company": "CitySync",
+   "day": "2026-12-21",
+   "ids": {
+    "domain": "citysync.us",
+    "github": "citysync-tech"
+   },
+   "links": [
+    "https://github.com/CitySync-Tech",
+    "https://citysync.us"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "We assess NYC buildings for automation, then install, program and service the robots that pay off, elevator integration included.",
+   "votes": null,
+   "x_post": null
+  },
   "cleanslaterobotics": {
    "clue": "US fundraise filing",
    "company": "Cleanslate Robotics, Inc.",
@@ -200,6 +312,25 @@
    "votes": null,
    "x_post": null
   },
+  "drakondefense": {
+   "clue": "New GitHub account",
+   "company": "Drakon Defense",
+   "day": "2026-12-05",
+   "ids": {
+    "domain": "drakondefense.com",
+    "github": "drakondefense"
+   },
+   "links": [
+    "https://github.com/drakondefense",
+    "https://drakondefense.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Drone security before, during and after the flight: fleet key management, flight forensics and incident response for MAVLink drones.",
+   "votes": null,
+   "x_post": null
+  },
   "dreamscalelabs": {
    "clue": "Launch video on X",
    "company": "Dreamscale Labs",
@@ -216,6 +347,63 @@
    "summary": "Early access to physical AI models via cloud fine-tuning and inference",
    "votes": null,
    "x_post": "https://x.com/pentestduck/status/2135133527759114459"
+  },
+  "duckomo": {
+   "clue": "New GitHub account",
+   "company": "Duckomo",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "duckomo.com",
+    "github": "duckomo"
+   },
+   "links": [
+    "https://github.com/duckomo",
+    "https://duckomo.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Duckomo™, the robot duck that streams its data into the Lakehouse. Open source, by Narendra Sykam.",
+   "votes": null,
+   "x_post": null
+  },
+  "edgeroboticsstudio": {
+   "clue": "New GitHub account",
+   "company": "Edge Robotics Studio",
+   "day": "2026-12-14",
+   "ids": {
+    "domain": "edgeroboticsstudio.com",
+    "github": "edge-robotics-studio"
+   },
+   "links": [
+    "https://github.com/Edge-Robotics-Studio",
+    "https://edgeroboticsstudio.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Bridging the gap between idea and creation.",
+   "votes": null,
+   "x_post": null
+  },
+  "edihcorsicaai": {
+   "clue": "New GitHub account",
+   "company": "EDIHCorsica.ai",
+   "day": "2026-12-09",
+   "ids": {
+    "domain": "corsica.ai",
+    "github": "edihcorsica-ai"
+   },
+   "links": [
+    "https://github.com/EDIHCorsica-ai",
+    "https://corsica.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "EDIH Corsica.ai – European Digital Innovation Hub of Corsica. AI & robotics prototypes and tools, co-funded by the EU (Digital Europe) and ERDF.",
+   "votes": null,
+   "x_post": null
   },
   "embo": {
    "clue": "Launch post on X",
@@ -255,6 +443,25 @@
    "votes": null,
    "x_post": null
   },
+  "ergosai": {
+   "clue": "New GitHub account",
+   "company": "Ergos AI",
+   "day": "2026-12-12",
+   "ids": {
+    "domain": "ergos.world",
+    "github": "ergos-world"
+   },
+   "links": [
+    "https://github.com/ergos-world",
+    "https://ergos.world"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "We study how robots can learn from experience, remember what worked, and apply it to new tasks.",
+   "votes": null,
+   "x_post": null
+  },
   "evophysai": {
    "clue": "Shared robotics data on Hugging Face",
    "company": "EvoPhys AI",
@@ -271,6 +478,44 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
+   "votes": null,
+   "x_post": null
+  },
+  "extendedbody": {
+   "clue": "New GitHub account",
+   "company": "Extended Body",
+   "day": "2026-12-17",
+   "ids": {
+    "domain": "extendedbody.com",
+    "github": "extended-body"
+   },
+   "links": [
+    "https://github.com/extended-body",
+    "https://extendedbody.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Linking humans to robots.",
+   "votes": null,
+   "x_post": null
+  },
+  "freesilicon": {
+   "clue": "New GitHub account",
+   "company": "FreeSilicon",
+   "day": "2026-11-26",
+   "ids": {
+    "domain": "freesilicon.org",
+    "github": "freesilicon"
+   },
+   "links": [
+    "https://github.com/freesilicon",
+    "https://freesilicon.org"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Clean-room open drivers, compilers, and zero-copy runtimes for non-NVIDIA mobile, edge, and robotics silicon",
    "votes": null,
    "x_post": null
   },
@@ -291,6 +536,25 @@
    "summary": "Sells headsets, wrist cameras and gloves that record how people move, to train robots.",
    "votes": null,
    "x_post": "https://x.com/gi_labs/status/2128993154947064023"
+  },
+  "graydyne": {
+   "clue": "New GitHub account",
+   "company": "Graydyne",
+   "day": "2026-12-05",
+   "ids": {
+    "domain": "graydyne.com",
+    "github": "graydyne"
+   },
+   "links": [
+    "https://github.com/Graydyne",
+    "https://graydyne.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Rebuilding America's robotic supply chain.",
+   "votes": null,
+   "x_post": null
   },
   "instinctrobotics": {
    "clue": "Launch post on X",
@@ -346,6 +610,25 @@
    "votes": null,
    "x_post": null
   },
+  "lerrem": {
+   "clue": "New GitHub account",
+   "company": "Lerrem",
+   "day": "2026-12-09",
+   "ids": {
+    "domain": "lerrem.com",
+    "github": "lerrem-robotics"
+   },
+   "links": [
+    "https://github.com/lerrem-robotics",
+    "https://lerrem.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Embodied robotics for massage and relaxation.",
+   "votes": null,
+   "x_post": null
+  },
   "lorespace": {
    "clue": "Found by Claude's web search",
    "company": "Lore Space",
@@ -396,6 +679,25 @@
    "votes": null,
    "x_post": null
   },
+  "minrobotics": {
+   "clue": "New GitHub account",
+   "company": "Min Robotics",
+   "day": "2026-12-09",
+   "ids": {
+    "domain": "minrobotics.ai",
+    "github": "minrobotics"
+   },
+   "links": [
+    "https://github.com/MinRobotics",
+    "https://minrobotics.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "We make Mino, the hackable robot for makers.",
+   "votes": null,
+   "x_post": null
+  },
   "mirdainsystems": {
    "clue": "Launch post on X",
    "company": "Mirdain Systems",
@@ -413,6 +715,25 @@
    "summary": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
    "votes": null,
    "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366"
+  },
+  "morphi": {
+   "clue": "New GitHub account",
+   "company": "MORPHI",
+   "day": "2026-11-24",
+   "ids": {
+    "domain": "morphi.com",
+    "github": "morphi-ai"
+   },
+   "links": [
+    "https://github.com/morphi-ai",
+    "https://morphi.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "RESHAPING THE FUTURE OF LIVING THROUGH HUMANOID ROBOTICS.",
+   "votes": null,
+   "x_post": null
   },
   "nanjingbsrintelligencetechnology": {
    "clue": "Shared robotics data on Hugging Face",
@@ -451,6 +772,25 @@
    "summary": "Records human hand movements in India and trains robot AI on them.",
    "votes": null,
    "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860"
+  },
+  "noxusdynamics": {
+   "clue": "New GitHub account",
+   "company": "NoxusDynamics",
+   "day": "2026-12-17",
+   "ids": {
+    "domain": "noxusdynamics.com",
+    "github": "noxusdynamics-llp"
+   },
+   "links": [
+    "https://github.com/NoxusDynamics-LLP",
+    "https://noxusdynamics.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Deep-tech company building edge AI, cognitive robotics, and intelligent agritech platforms for real-world automation.",
+   "votes": null,
+   "x_post": null
   },
   "nutationresearch": {
    "clue": "Added to YC's directory",
@@ -760,7 +1100,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
-   "votes": 36,
+   "votes": 37,
    "x_post": null
   },
   "paper-2612.35234": {
@@ -780,7 +1120,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of…",
-   "votes": 39,
+   "votes": 40,
    "x_post": null
   },
   "parallaxspace": {
@@ -834,6 +1174,44 @@
    "votes": null,
    "x_post": null
   },
+  "placeauthtechnologies": {
+   "clue": "New GitHub account",
+   "company": "PlaceAuth Technologies",
+   "day": "2026-11-29",
+   "ids": {
+    "domain": "placeauth.com",
+    "github": "placeauth-technologies"
+   },
+   "links": [
+    "https://github.com/placeauth-technologies",
+    "https://placeauth.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Building commercial software for policy evaluation, operational authorization, and admission management across autonomous systems and robotics infrastructure.",
+   "votes": null,
+   "x_post": null
+  },
+  "pontusfrontiers": {
+   "clue": "New GitHub account",
+   "company": "Pontus Frontiers",
+   "day": "2026-11-25",
+   "ids": {
+    "domain": "pontusfrontiers.ca",
+    "github": "pontus-frontiers"
+   },
+   "links": [
+    "https://github.com/pontus-frontiers",
+    "https://pontusfrontiers.ca"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Applied R&D, subsea sensor integration, and modular software architectures for autonomous marine robotics.",
+   "votes": null,
+   "x_post": null
+  },
   "proception": {
    "clue": "Launch post on X",
    "company": "Proception",
@@ -852,6 +1230,25 @@
    "summary": "Sells a two-armed robot built around its own human-like hands.",
    "votes": null,
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
+  },
+  "qaztech": {
+   "clue": "New GitHub account",
+   "company": "QAZTECH",
+   "day": "2026-12-17",
+   "ids": {
+    "domain": "qaz.tech",
+    "github": "qaztech-labs"
+   },
+   "links": [
+    "https://github.com/qaztech-labs",
+    "https://qaz.tech"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Fabless embedded R&D: multi-layer PCBs, custom ESP-IDF firmware and ESP32 / RISC-V systems for network security and edge robotics. AISC Technologies Ltd, UK.",
+   "votes": null,
+   "x_post": null
   },
   "reflectionrobotics": {
    "clue": "Reported leaving stealth",
@@ -887,6 +1284,80 @@
    "summary": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
    "votes": null,
    "x_post": "https://x.com/jacobshenn/status/2127447642456371452"
+  },
+  "robogogogo": {
+   "clue": "New GitHub account",
+   "company": "RoboGoGoGo",
+   "day": "2026-12-01",
+   "ids": {
+    "domain": "robogogogo.com",
+    "github": "robogogogo"
+   },
+   "links": [
+    "https://github.com/RoboGoGoGo",
+    "https://robogogogo.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "A Research and Learning Space for Embodied AI",
+   "votes": null,
+   "x_post": null
+  },
+  "robolacytech": {
+   "clue": "New GitHub account",
+   "company": "RoboLacyTech",
+   "day": "2026-12-11",
+   "ids": {
+    "domain": "robolacytech.com",
+    "github": "robolacytech"
+   },
+   "links": [
+    "https://github.com/RoboLacyTech",
+    "https://robolacytech.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Developing industrial automation software, PLC programming tools, engineering simulators, and robotics solutions.",
+   "votes": null,
+   "x_post": null
+  },
+  "robooi": {
+   "clue": "Hiring early staff",
+   "company": "Robo OI",
+   "day": "2026-12-02",
+   "ids": {
+    "domain": "robooi.bio"
+   },
+   "links": [
+    "https://news.ycombinator.com/item?id=50723980"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Robo OI is an early-stage research startup exploring the intersection of biological intelligence, artificial intelligence and robotics.",
+   "votes": null,
+   "x_post": null
+  },
+  "robotelos": {
+   "clue": "New GitHub account",
+   "company": "Robotelos",
+   "day": "2026-12-01",
+   "ids": {
+    "domain": "robotelos.dev",
+    "github": "robotelos"
+   },
+   "links": [
+    "https://github.com/robotelos",
+    "https://robotelos.dev"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Open source platform for agents that people talk to. Durable engine, self-hostable.",
+   "votes": null,
+   "x_post": null
   },
   "round-astrmintelligencelabs": {
    "clue": "Funding news",
@@ -1113,6 +1584,95 @@
    "votes": null,
    "x_post": null
   },
+  "senad": {
+   "clue": "New GitHub account",
+   "company": "SENAD",
+   "day": "2026-11-30",
+   "ids": {
+    "domain": "senad.ai",
+    "github": "senad-robotics"
+   },
+   "links": [
+    "https://github.com/senad-robotics",
+    "https://senad.ai"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Robotics for autonomous loading, unloading, and material handling.",
+   "votes": null,
+   "x_post": null
+  },
+  "skylab": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Sky-Lab",
+   "day": "2026-12-16",
+   "ids": {
+    "hf": "sky-lab-uw"
+   },
+   "links": [
+    "https://huggingface.co/datasets/sky-lab-uw/Sim2World"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Front-camera images of 16 of the 58 road segments, one keyframe per frame, about 0.9 m apart.",
+   "votes": null,
+   "x_post": null
+  },
+  "somana": {
+   "clue": "Hiring early staff",
+   "company": "Somana",
+   "day": "2026-12-03",
+   "ids": {},
+   "links": [
+    "https://news.ycombinator.com/item?id=50748914"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Somana is a generative robotics company that builds custom HW and robotics systems deployed in F500 manufacturing.",
+   "votes": null,
+   "x_post": null
+  },
+  "soryon": {
+   "clue": "New GitHub account",
+   "company": "Soryon",
+   "day": "2026-11-25",
+   "ids": {
+    "domain": "soryon.com",
+    "github": "soryon-hq"
+   },
+   "links": [
+    "https://github.com/Soryon-hq",
+    "https://soryon.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Autonomous multi-drone systems for industrial monitoring, integrating drone and sensor data. Built in Genoa, Italy.",
+   "votes": null,
+   "x_post": null
+  },
+  "stochasticrobots": {
+   "clue": "New GitHub account",
+   "company": "Stochastic Robots",
+   "day": "2026-12-19",
+   "ids": {
+    "domain": "stochasticrobots.com",
+    "github": "stochasticrobots"
+   },
+   "links": [
+    "https://github.com/stochasticrobots",
+    "https://stochasticrobots.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Small ESP32 robots, from the desk to the lake, and the off-grid network that lets them talk.",
+   "votes": null,
+   "x_post": null
+  },
   "strydentautonomoustechnologies": {
    "clue": "Found by Claude's web search",
    "company": "Strydent Autonomous Technologies",
@@ -1145,6 +1705,25 @@
    "summary": "Simulates how objects move when a robot touches them, so robots can practise in software.",
    "votes": null,
    "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411"
+  },
+  "vectinrobotics": {
+   "clue": "New GitHub account",
+   "company": "VECTIN Robotics",
+   "day": "2026-12-03",
+   "ids": {
+    "domain": "vectin.org",
+    "github": "vectin-robotics"
+   },
+   "links": [
+    "https://github.com/VECTIN-Robotics",
+    "https://vectin.org"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Developing Physical AI for autonomous flight and spatial intelligence.",
+   "votes": null,
+   "x_post": null
   },
   "vernerobotics": {
    "clue": "Launch post on X",

@@ -19,6 +19,7 @@
    "x_status": "2135133527759114459"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": true,
   "people": [],
@@ -64,6 +65,7 @@
   "id": "krateosky",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -110,6 +112,7 @@
    "yc": "phase-robotics"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -159,6 +162,7 @@
    "x_status": "2133658273190461827"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -206,6 +210,7 @@
   "id": "minoicintelligence",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -273,6 +278,7 @@
    "x_status": "2133022647214895243"
   },
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -329,6 +335,7 @@
    "x_status": "2133232181715796210"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -378,6 +385,7 @@
    "domain": "voltwing.com"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -430,6 +438,7 @@
   "id": "lorespace",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -480,6 +489,7 @@
   "id": "1au",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -537,6 +547,7 @@
    "x_status": "2132897908630638860"
   },
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -585,6 +596,7 @@
   "id": "strydentautonomoustechnologies",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -649,6 +661,7 @@
    "x_status": "2132534683472900565"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -711,6 +724,7 @@
    "x_status": "2131435373410836902"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -768,6 +782,7 @@
    "x_status": "2131087969486348660"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -828,6 +843,7 @@
   "id": "reflectionrobotics",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -878,6 +894,7 @@
    "domain": "ceres.cc"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -947,6 +964,7 @@
    "x_status": "2128993154947064023"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -996,6 +1014,7 @@
    "x_status": "2128534690630193366"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1037,6 +1056,7 @@
   "id": "parallaxspace",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1075,6 +1095,7 @@
    "yc": "nutation-research"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1130,6 +1151,7 @@
    "x_status": "2127810082020954478"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1179,6 +1201,7 @@
    "x_status": "2127447642456371452"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1228,6 +1251,7 @@
    "x_status": "2127225895069098411"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1277,6 +1301,7 @@
    "x_status": "2127417389834740215"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1318,6 +1343,7 @@
   "id": "oraqonlabs",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1361,6 +1387,7 @@
    "x_status": "2125880141888774389"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1411,6 +1438,7 @@
    "x_status": "2125650766438523377"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -1474,6 +1502,7 @@
    "x_status": "2125609202378821722"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1524,6 +1553,7 @@
    "yc": "ergodex-ai"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -1590,6 +1620,7 @@
    "x_status": "2127454824325410938"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -1652,6 +1683,7 @@
    "x_status": "2124888098211525055"
   },
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -1689,47 +1721,6 @@
  },
  {
   "clue": "Shared robotics data on Hugging Face",
-  "company": "Aulë Labs Inc.",
-  "country": null,
-  "day": "2026-12-22",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/Embodal/egocentric-sample"
-   }
-  ],
-  "first_seen": "2026-12-23",
-  "headline": "Aulë Labs Inc. uploaded its first robotics dataset",
-  "id": "aulëlabs",
-  "ids": {
-   "hf": "embodal"
-  },
-  "india": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "public dataset or model"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Dec 2026"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Embodal Egocentric Sample Egocentric video of people doing real manual work at commercial sites, recorded with a head-mounted phone and prepared for robot learning.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
   "country": "China",
   "day": "2026-12-21",
@@ -1748,6 +1739,7 @@
    "hf": "bsr-nimi"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1798,6 +1790,7 @@
    "hf": "evophys-ai"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1848,6 +1841,7 @@
    "domain": "anyorobotics.ai"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -1914,6 +1908,7 @@
    "domain": "cleanslaterobotics.us"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -1975,6 +1970,7 @@
    "arxiv": "2612.34071"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2011,7 +2007,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 36,
+  "votes": 37,
   "why": "From Nanyang Technological University; rehearsing in software could reduce costly trial and error on real machines.",
   "x_post": null
  },
@@ -2041,6 +2037,7 @@
    "arxiv": "2612.35146"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2113,6 +2110,7 @@
    "arxiv": "2612.35234"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2148,7 +2146,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 39,
+  "votes": 40,
   "why": "",
   "x_post": null
  },
@@ -2178,6 +2176,7 @@
    "arxiv": "2612.34811"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2242,6 +2241,7 @@
    "arxiv": "2612.35038"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": true,
   "people": [
@@ -2302,6 +2302,7 @@
    "arxiv": "2612.34336"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2366,6 +2367,7 @@
    "arxiv": "2612.34431"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2430,6 +2432,7 @@
    "arxiv": "2612.33998"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": true,
   "people": [
@@ -2490,6 +2493,7 @@
    "arxiv": "2612.35027"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2553,6 +2557,7 @@
    "arxiv": "2612.35354"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2616,6 +2621,7 @@
    "arxiv": "2612.34907"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2679,6 +2685,7 @@
    "arxiv": "2612.35449"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2742,6 +2749,7 @@
    "arxiv": "2612.35514"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2805,6 +2813,7 @@
    "arxiv": "2612.35292"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2868,6 +2877,7 @@
    "arxiv": "2612.34555"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2931,6 +2941,7 @@
    "arxiv": "2612.35153"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -2994,6 +3005,7 @@
    "arxiv": "2612.34831"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3057,6 +3069,7 @@
    "arxiv": "2612.35352"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3120,6 +3133,7 @@
    "arxiv": "2612.33800"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3183,6 +3197,7 @@
    "arxiv": "2612.34384"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3239,6 +3254,7 @@
    "arxiv": "2612.34399"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3300,6 +3316,7 @@
    "arxiv": "2612.35513"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3361,6 +3378,7 @@
    "arxiv": "2612.34622"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3413,6 +3431,7 @@
    "arxiv": "2612.34418"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3474,6 +3493,7 @@
    "arxiv": "2612.34614"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3535,6 +3555,7 @@
    "arxiv": "2612.33360"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3612,6 +3633,7 @@
    "arxiv": "2612.33569"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3677,6 +3699,7 @@
    "arxiv": "2612.33284"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3741,6 +3764,7 @@
    "arxiv": "2612.33147"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3793,6 +3817,7 @@
    "arxiv": "2612.32781"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3855,6 +3880,7 @@
    "arxiv": "2612.33748"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3909,6 +3935,7 @@
    "arxiv": "2612.33252"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -3972,6 +3999,7 @@
    "arxiv": "2612.33436"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4035,6 +4063,7 @@
    "arxiv": "2612.33253"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4098,6 +4127,7 @@
    "arxiv": "2612.32909"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4161,6 +4191,7 @@
    "arxiv": "2612.32913"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4224,6 +4255,7 @@
    "arxiv": "2612.32725"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4287,6 +4319,7 @@
    "arxiv": "2612.32225"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4351,6 +4384,7 @@
    "arxiv": "2612.32655"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4414,6 +4448,7 @@
    "arxiv": "2612.32395"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4477,6 +4512,7 @@
    "arxiv": "2612.32619"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4540,6 +4576,7 @@
    "arxiv": "2612.32277"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4602,6 +4639,7 @@
    "arxiv": "2612.30218"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4667,6 +4705,7 @@
    "arxiv": "2612.30279"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4732,6 +4771,7 @@
    "arxiv": "2612.30655"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4797,6 +4837,7 @@
    "arxiv": "2612.31345"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4861,6 +4902,7 @@
    "arxiv": "2612.30624"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -4937,6 +4979,7 @@
    "arxiv": "2612.31059"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5001,6 +5044,7 @@
    "arxiv": "2612.31362"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": true,
   "people": [
@@ -5060,6 +5104,7 @@
    "arxiv": "2612.30215"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5120,6 +5165,7 @@
    "arxiv": "2612.29957"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5182,6 +5228,7 @@
    "arxiv": "2612.31450"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5244,6 +5291,7 @@
    "arxiv": "2612.30130"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5307,6 +5355,7 @@
    "arxiv": "2612.29910"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5365,6 +5414,7 @@
    "arxiv": "2612.30436"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5428,6 +5478,7 @@
    "arxiv": "2612.30861"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5491,6 +5542,7 @@
    "arxiv": "2612.30370"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5554,6 +5606,7 @@
    "arxiv": "2612.30834"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5617,6 +5670,7 @@
    "arxiv": "2612.30626"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5670,6 +5724,7 @@
    "arxiv": "2612.30428"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5733,6 +5788,7 @@
    "arxiv": "2612.29877"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5796,6 +5852,7 @@
    "arxiv": "2612.30328"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5859,6 +5916,7 @@
    "arxiv": "2612.30630"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5934,6 +5992,7 @@
    "arxiv": "2612.29867"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -5996,6 +6055,7 @@
    "arxiv": "2612.30158"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6057,6 +6117,7 @@
    "arxiv": "2612.31010"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6118,6 +6179,7 @@
    "arxiv": "2612.29875"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6185,6 +6247,7 @@
    "arxiv": "2612.29393"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6252,6 +6315,7 @@
    "arxiv": "2612.29037"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6324,6 +6388,7 @@
    "arxiv": "2612.28879"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6391,6 +6456,7 @@
    "arxiv": "2612.29072"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6469,6 +6535,7 @@
    "arxiv": "2612.28983"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6535,6 +6602,7 @@
    "arxiv": "2612.28590"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6608,6 +6676,7 @@
    "arxiv": "2612.29342"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6674,6 +6743,7 @@
    "arxiv": "2612.29012"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6734,6 +6804,7 @@
    "arxiv": "2612.28817"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6793,6 +6864,7 @@
    "arxiv": "2612.28238"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6853,6 +6925,7 @@
    "arxiv": "2612.28978"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6917,6 +6990,7 @@
    "arxiv": "2612.27965"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -6981,6 +7055,7 @@
    "arxiv": "2612.22483"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7041,6 +7116,7 @@
    "arxiv": "2612.29177"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7103,6 +7179,7 @@
    "arxiv": "2612.28265"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7166,6 +7243,7 @@
    "arxiv": "2612.29272"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7229,6 +7307,7 @@
    "arxiv": "2612.29330"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7287,6 +7366,7 @@
    "arxiv": "2612.28177"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7350,6 +7430,7 @@
    "arxiv": "2612.28387"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7413,6 +7494,7 @@
    "arxiv": "2612.28982"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7476,6 +7558,7 @@
    "arxiv": "2612.29536"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7539,6 +7622,7 @@
    "arxiv": "2612.29261"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7602,6 +7686,7 @@
    "arxiv": "2612.28923"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7665,6 +7750,7 @@
    "arxiv": "2612.28726"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7728,6 +7814,7 @@
    "arxiv": "2612.29766"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7791,6 +7878,7 @@
    "arxiv": "2612.28804"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7854,6 +7942,7 @@
    "arxiv": "2612.29539"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7917,6 +8006,7 @@
    "arxiv": "2612.28315"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -7980,6 +8070,7 @@
    "arxiv": "2612.29367"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8041,6 +8132,7 @@
    "arxiv": "2612.29267"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8102,6 +8194,7 @@
    "arxiv": "2612.28885"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8163,6 +8256,7 @@
    "arxiv": "2612.29206"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8236,6 +8330,7 @@
    "arxiv": "2612.27404"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8302,6 +8397,7 @@
    "arxiv": "2612.27557"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8367,6 +8463,7 @@
    "arxiv": "2612.27525"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8442,6 +8539,7 @@
    "arxiv": "2612.27229"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8506,6 +8604,7 @@
    "arxiv": "2612.26425"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8566,6 +8665,7 @@
    "arxiv": "2612.26945"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8630,6 +8730,7 @@
    "arxiv": "2612.27471"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8694,6 +8795,7 @@
    "arxiv": "2612.26079"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8753,6 +8855,7 @@
    "arxiv": "2612.27082"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8810,6 +8913,7 @@
    "arxiv": "2612.25719"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8868,6 +8972,7 @@
    "arxiv": "2612.26213"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8925,6 +9030,7 @@
    "arxiv": "2612.27170"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -8992,6 +9098,7 @@
    "arxiv": "2612.23820"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9053,6 +9160,7 @@
    "arxiv": "2612.24235"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9113,6 +9221,7 @@
    "arxiv": "2612.24998"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9173,6 +9282,7 @@
    "arxiv": "2612.24835"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9232,6 +9342,7 @@
    "arxiv": "2612.23913"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9291,6 +9402,7 @@
    "arxiv": "2612.24271"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9349,6 +9461,7 @@
    "arxiv": "2612.24999"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9408,6 +9521,7 @@
    "arxiv": "2612.24939"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9467,6 +9581,7 @@
    "arxiv": "2612.21677"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9527,6 +9642,7 @@
    "arxiv": "2612.22772"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9586,6 +9702,7 @@
    "arxiv": "2612.21936"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9646,6 +9763,7 @@
    "arxiv": "2612.22942"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9706,6 +9824,7 @@
    "arxiv": "2612.23105"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9759,6 +9878,7 @@
    "arxiv": "2612.21728"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9818,6 +9938,7 @@
    "arxiv": "2612.22658"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9877,6 +9998,7 @@
    "arxiv": "2612.21000"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9936,6 +10058,7 @@
    "arxiv": "2612.20218"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -9996,6 +10119,7 @@
    "arxiv": "2612.19799"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10056,6 +10180,7 @@
    "arxiv": "2612.20074"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10116,6 +10241,7 @@
    "arxiv": "2612.19892"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10168,6 +10294,7 @@
    "arxiv": "2612.19947"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10226,6 +10353,7 @@
    "arxiv": "2612.19876"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10285,6 +10413,7 @@
    "arxiv": "2612.18985"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10345,6 +10474,7 @@
    "arxiv": "2612.17072"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10404,6 +10534,7 @@
    "arxiv": "2612.18693"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10463,6 +10594,7 @@
    "arxiv": "2612.19034"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10516,6 +10648,7 @@
    "arxiv": "2612.14252"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10575,6 +10708,7 @@
    "arxiv": "2612.18627"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10634,6 +10768,7 @@
    "arxiv": "2612.18043"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10692,6 +10827,7 @@
    "arxiv": "2612.18396"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10750,6 +10886,7 @@
    "arxiv": "2612.17541"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10810,6 +10947,7 @@
    "arxiv": "2612.16918"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10869,6 +11007,7 @@
    "arxiv": "2612.17172"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10929,6 +11068,7 @@
    "arxiv": "2612.17132"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -10989,6 +11129,7 @@
    "arxiv": "2612.17766"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11049,6 +11190,7 @@
    "arxiv": "2612.17346"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11107,6 +11249,7 @@
    "arxiv": "2612.16508"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11165,6 +11308,7 @@
    "arxiv": "2612.17324"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11217,6 +11361,7 @@
    "arxiv": "2612.15996"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11276,6 +11421,7 @@
    "arxiv": "2612.15111"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11335,6 +11481,7 @@
    "arxiv": "2612.14271"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11395,6 +11542,7 @@
    "arxiv": "2612.14377"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11455,6 +11603,7 @@
    "arxiv": "2612.15352"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11514,6 +11663,7 @@
    "arxiv": "2612.14607"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11574,6 +11724,7 @@
    "arxiv": "2612.15277"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11634,6 +11785,7 @@
    "arxiv": "2612.14378"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11693,6 +11845,7 @@
    "arxiv": "2612.15199"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11751,6 +11904,7 @@
    "arxiv": "2612.13495"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11805,6 +11959,7 @@
    "arxiv": "2612.14050"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11865,6 +12020,7 @@
    "arxiv": "2612.13810"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11925,6 +12081,7 @@
    "arxiv": "2612.13193"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -11985,6 +12142,7 @@
    "arxiv": "2612.14021"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12045,6 +12203,7 @@
    "arxiv": "2612.13532"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12105,6 +12264,7 @@
    "arxiv": "2612.12298"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12164,6 +12324,7 @@
    "arxiv": "2612.13611"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12223,6 +12384,7 @@
    "arxiv": "2612.02290"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12282,6 +12444,7 @@
    "arxiv": "2612.11007"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12341,6 +12504,7 @@
    "arxiv": "2612.00919"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12401,6 +12565,7 @@
    "arxiv": "2612.11656"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12461,6 +12626,7 @@
    "arxiv": "2612.11416"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12521,6 +12687,7 @@
    "arxiv": "2612.11873"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12573,6 +12740,7 @@
    "arxiv": "2612.10781"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12632,6 +12800,7 @@
    "arxiv": "2612.09718"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12691,6 +12860,7 @@
    "arxiv": "2609.30115"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12751,6 +12921,7 @@
    "arxiv": "2612.10013"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12811,6 +12982,7 @@
    "arxiv": "2612.09384"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12865,6 +13037,7 @@
    "arxiv": "2612.09775"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12924,6 +13097,7 @@
    "arxiv": "2612.08887"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -12984,6 +13158,7 @@
    "arxiv": "2612.09104"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13043,6 +13218,7 @@
    "arxiv": "2612.07080"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13102,6 +13278,7 @@
    "arxiv": "2612.07087"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13162,6 +13339,7 @@
    "arxiv": "2612.10944"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13221,6 +13399,7 @@
    "arxiv": "2612.07734"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13280,6 +13459,7 @@
    "arxiv": "2612.07985"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13340,6 +13520,7 @@
    "arxiv": "2612.06836"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13399,6 +13580,7 @@
    "arxiv": "2612.07966"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13451,6 +13633,7 @@
    "arxiv": "2612.07980"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13510,6 +13693,7 @@
    "arxiv": "2612.05701"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13571,6 +13755,7 @@
    "arxiv": "2612.06456"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13631,6 +13816,7 @@
    "arxiv": "2612.05284"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13690,6 +13876,7 @@
    "arxiv": "2612.06090"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13744,6 +13931,7 @@
    "arxiv": "2612.06252"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13803,6 +13991,7 @@
    "arxiv": "2612.05163"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13856,6 +14045,7 @@
    "arxiv": "2612.05699"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13914,6 +14104,7 @@
    "arxiv": "2612.04362"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -13975,6 +14166,7 @@
    "arxiv": "2612.04360"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14035,6 +14227,7 @@
    "arxiv": "2612.03699"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14095,6 +14288,7 @@
    "arxiv": "2612.03578"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14154,6 +14348,7 @@
    "arxiv": "2612.03212"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14213,6 +14408,7 @@
    "arxiv": "2612.03411"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14273,6 +14469,7 @@
    "arxiv": "2612.03165"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14325,6 +14522,7 @@
    "arxiv": "2612.03276"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14384,6 +14582,7 @@
    "arxiv": "2612.03426"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14437,6 +14636,7 @@
    "arxiv": "2611.39809"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14496,6 +14696,7 @@
    "arxiv": "2612.03522"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14554,6 +14755,7 @@
    "arxiv": "2612.04415"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14614,6 +14816,7 @@
    "arxiv": "2612.00978"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14674,6 +14877,7 @@
    "arxiv": "2612.01893"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14733,6 +14937,7 @@
    "arxiv": "2612.02077"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14793,6 +14998,7 @@
    "arxiv": "2612.02557"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14853,6 +15059,7 @@
    "arxiv": "2612.01696"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14913,6 +15120,7 @@
    "arxiv": "2612.00725"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -14972,6 +15180,7 @@
    "arxiv": "2612.02194"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15031,6 +15240,7 @@
    "arxiv": "2612.02012"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15091,6 +15301,7 @@
    "arxiv": "2612.00957"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15150,6 +15361,7 @@
    "arxiv": "2612.01153"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15210,6 +15422,7 @@
    "arxiv": "2612.01730"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15269,6 +15482,7 @@
    "arxiv": "2612.01086"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15327,6 +15541,7 @@
    "arxiv": "2612.01380"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15379,6 +15594,7 @@
    "arxiv": "2612.02530"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15432,6 +15648,7 @@
    "arxiv": "2612.01958"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15491,6 +15708,7 @@
    "arxiv": "2611.40798"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15551,6 +15769,7 @@
    "arxiv": "2611.41803"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15611,6 +15830,7 @@
    "arxiv": "2611.40699"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15671,6 +15891,7 @@
    "arxiv": "2611.41797"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15731,6 +15952,7 @@
    "arxiv": "2611.41757"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15791,6 +16013,7 @@
    "arxiv": "2611.41771"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15848,6 +16071,7 @@
    "arxiv": "2611.40739"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15907,6 +16131,7 @@
    "arxiv": "2611.41846"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -15966,6 +16191,7 @@
    "arxiv": "2611.39431"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16026,6 +16252,7 @@
    "arxiv": "2609.25498"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16086,6 +16313,7 @@
    "arxiv": "2611.39249"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16146,6 +16374,7 @@
    "arxiv": "2611.39655"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16205,6 +16434,7 @@
    "arxiv": "2611.38866"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16255,6 +16485,7 @@
    "arxiv": "2611.38517"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16314,6 +16545,7 @@
    "arxiv": "2611.37247"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16374,6 +16606,7 @@
    "arxiv": "2611.37854"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16434,6 +16667,7 @@
    "arxiv": "2611.37946"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16494,6 +16728,7 @@
    "arxiv": "2611.37830"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16554,6 +16789,7 @@
    "arxiv": "2611.37676"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16614,6 +16850,7 @@
    "arxiv": "2611.37268"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16674,6 +16911,7 @@
    "arxiv": "2611.37211"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16733,6 +16971,7 @@
    "arxiv": "2611.36464"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16794,6 +17033,7 @@
    "arxiv": "2611.36394"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16854,6 +17094,7 @@
    "arxiv": "2611.35389"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16913,6 +17154,7 @@
    "arxiv": "2611.35690"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -16973,6 +17215,7 @@
    "arxiv": "2611.36327"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17032,6 +17275,7 @@
    "arxiv": "2611.36564"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17092,6 +17336,7 @@
    "arxiv": "2611.35688"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17152,6 +17397,7 @@
    "arxiv": "2611.36203"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17212,6 +17458,7 @@
    "arxiv": "2611.36517"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17272,6 +17519,7 @@
    "arxiv": "2611.35375"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17330,6 +17578,7 @@
    "arxiv": "2611.36206"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17382,6 +17631,7 @@
    "arxiv": "2611.36361"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17441,6 +17691,7 @@
    "arxiv": "2611.34347"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17501,6 +17752,7 @@
    "arxiv": "2611.33925"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17561,6 +17813,7 @@
    "arxiv": "2611.34671"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17620,6 +17873,7 @@
    "arxiv": "2611.33579"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17680,6 +17934,7 @@
    "arxiv": "2611.33922"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17740,6 +17995,7 @@
    "arxiv": "2611.35119"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17800,6 +18056,7 @@
    "arxiv": "2611.34675"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17859,6 +18116,7 @@
    "arxiv": "2611.33915"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17919,6 +18177,7 @@
    "arxiv": "2611.33560"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -17979,6 +18238,7 @@
    "arxiv": "2611.34778"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18039,6 +18299,7 @@
    "arxiv": "2611.28732"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18097,6 +18358,7 @@
    "arxiv": "2611.34750"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18156,6 +18418,7 @@
    "arxiv": "2611.34043"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18215,6 +18478,7 @@
    "arxiv": "2611.33010"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18275,6 +18539,7 @@
    "arxiv": "2611.32423"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18335,6 +18600,7 @@
    "arxiv": "2611.32649"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18394,6 +18660,7 @@
    "arxiv": "2611.31740"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18454,6 +18721,7 @@
    "arxiv": "2611.32351"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18514,6 +18782,7 @@
    "arxiv": "2611.33145"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18574,6 +18843,7 @@
    "arxiv": "2611.32473"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18634,6 +18904,7 @@
    "arxiv": "2611.32639"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18694,6 +18965,7 @@
    "arxiv": "2611.33143"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18754,6 +19026,7 @@
    "arxiv": "2611.32016"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18814,6 +19087,7 @@
    "arxiv": "2611.32622"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18874,6 +19148,7 @@
    "arxiv": "2611.31752"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18934,6 +19209,7 @@
    "arxiv": "2611.32786"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -18994,6 +19270,7 @@
    "arxiv": "2611.32238"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19053,6 +19330,7 @@
    "arxiv": "2611.33144"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19112,6 +19390,7 @@
    "arxiv": "2611.31201"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19173,6 +19452,7 @@
    "arxiv": "2611.29897"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19234,6 +19514,7 @@
    "arxiv": "2611.31205"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19294,6 +19575,7 @@
    "arxiv": "2611.29969"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19354,6 +19636,7 @@
    "arxiv": "2611.30495"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19414,6 +19697,7 @@
    "arxiv": "2611.30963"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19473,6 +19757,7 @@
    "arxiv": "2611.30813"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19533,6 +19818,7 @@
    "arxiv": "2611.30254"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19593,6 +19879,7 @@
    "arxiv": "2611.31098"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19653,6 +19940,7 @@
    "arxiv": "2611.31053"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19712,6 +20000,7 @@
    "arxiv": "2611.31115"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19772,6 +20061,7 @@
    "arxiv": "2611.30637"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19832,6 +20122,7 @@
    "arxiv": "2611.31126"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19892,6 +20183,7 @@
    "arxiv": "2611.30989"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19946,6 +20238,7 @@
    "arxiv": "2611.27689"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -19999,6 +20292,7 @@
    "arxiv": "2611.31129"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20051,6 +20345,7 @@
    "arxiv": "2611.30149"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20109,6 +20404,7 @@
    "arxiv": "2611.30597"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20168,6 +20464,7 @@
    "arxiv": "2611.30898"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20221,6 +20518,7 @@
    "domain": "epicurerobotics.com"
   },
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20276,6 +20574,7 @@
   "id": "round-minoicintelligence",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -20335,6 +20634,7 @@
    "x_status": "2133022647214895243"
   },
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -20382,6 +20682,7 @@
   "id": "round-dynolt",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -20441,6 +20742,7 @@
    "x_status": "2133232181715796210"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -20486,6 +20788,7 @@
   "id": "round-spacerelays",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -20545,6 +20848,7 @@
    "domain": "voltwing.com"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20597,6 +20901,7 @@
   "id": "round-lorespace",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20647,6 +20952,7 @@
   "id": "round-vyomic",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20707,6 +21013,7 @@
   "id": "round-astrmintelligencelabs",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -20765,6 +21072,7 @@
   "id": "round-unmannd",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -20825,6 +21133,7 @@
    "domain": "griprobotics.ai"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20880,6 +21189,7 @@
   "id": "round-strydentautonomoustechnologies",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -20938,6 +21248,7 @@
    "x_status": "2132534683472900565"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -20985,6 +21296,7 @@
   "id": "round-nabhdrishtiaerospace",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -21037,6 +21349,7 @@
    "x_status": "2131087969486348660"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -21085,6 +21398,7 @@
    "domain": "prime-minute.com"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -21158,6 +21472,7 @@
   "id": "round-worldmechanics",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [
@@ -21210,6 +21525,7 @@
   "id": "round-reflectionrobotics",
   "ids": {},
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -21264,6 +21580,7 @@
    "x_status": "2130358491034554688"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -21312,6 +21629,7 @@
    "domain": "ceres.cc"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -21380,6 +21698,7 @@
    "x_status": "2127803329870807143"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -21428,6 +21747,7 @@
    "x_status": "2127387663217074234"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -21480,6 +21800,7 @@
    "x_status": "2125609202378821722"
   },
   "india": false,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [],
@@ -21528,6 +21849,7 @@
    "domain": "abstract.inc"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],
@@ -21574,6 +21896,7 @@
   "id": "round-cyranai",
   "ids": {},
   "india": true,
+  "lead_only": false,
   "match": "confirmed",
   "new_today": false,
   "people": [
@@ -21626,6 +21949,7 @@
    "x_status": "2127454824325410938"
   },
   "india": false,
+  "lead_only": false,
   "match": "inferred",
   "new_today": false,
   "people": [],

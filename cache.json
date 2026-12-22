@@ -4,6 +4,82 @@
  "doomers": {},
  "entrackr": {},
  "formd": {},
+ "github": {
+  "websites": {
+   "AdRoLab-unicamp": {
+    "named": false
+   },
+   "Alpha-Systems-AI": {
+    "named": true,
+    "registered": null
+   },
+   "CaCarbot": {
+    "named": false
+   },
+   "Edge-Robotics-Studio": {
+    "named": true,
+    "registered": "2025-07-01"
+   },
+   "Graydyne": {
+    "named": true,
+    "registered": "2026-11-09"
+   },
+   "MinRobotics": {
+    "named": true,
+    "registered": "2026-02-06"
+   },
+   "NoxusDynamics-LLP": {
+    "named": true,
+    "registered": "2026-07-22"
+   },
+   "RoboLacyTech": {
+    "named": true,
+    "registered": "2026-11-24"
+   },
+   "VECTIN-Robotics": {
+    "named": true,
+    "registered": "2026-12-04"
+   },
+   "agrigym": {
+    "named": true,
+    "registered": "2026-12-19"
+   },
+   "animamea-studio": {
+    "named": true,
+    "registered": "2019-04-09"
+   },
+   "bruhosai": {
+    "named": true,
+    "registered": "2026-09-16"
+   },
+   "extended-body": {
+    "named": true,
+    "registered": "2026-12-17"
+   },
+   "freesilicon": {
+    "named": true,
+    "registered": "2026-12-19"
+   },
+   "pontus-frontiers": {
+    "named": true,
+    "registered": "2026-03-03"
+   },
+   "qaztech-labs": {
+    "named": true,
+    "registered": "2025-07-18"
+   },
+   "robodim": {
+    "named": false
+   },
+   "robotelos": {
+    "named": true,
+    "registered": "2026-12-02"
+   },
+   "sorawresearch": {
+    "named": false
+   }
+  }
+ },
  "hackernews": {},
  "hf_papers": {
   "votes": {
@@ -221,13 +297,14 @@
    "2612.31362": 29,
    "2612.33569": 8,
    "2612.33998": 0,
-   "2612.34071": 36,
+   "2612.34071": 37,
    "2612.34622": 3,
    "2612.35038": 7,
    "2612.35146": 15,
-   "2612.35234": 39
+   "2612.35234": 40
   }
  },
+ "hiring": {},
  "huggingface": {
   "hf_orgs": {
    "123456cwz": null,
@@ -1093,6 +1170,7 @@
    "helen9975": null,
    "helldweller": null,
    "herbertyfreire": null,
+   "hershel-robotics": null,
    "hiroshi-y": null,
    "hiwe0305": null,
    "hooosberg": null,
@@ -1509,6 +1587,14 @@
     "numUsers": 1
    },
    "siyeon2010": null,
+   "sky-lab-uw": {
+    "_id": "6b22ba83b77d45d63544eeb6",
+    "fullname": "Sky-Lab",
+    "numDatasets": 1,
+    "numFollowers": 2,
+    "numModels": 0,
+    "numUsers": 2
+   },
    "smudger29uk": null,
    "so101-team": {
     "_id": "6b079d205828ac3d1c1e0b0b",
@@ -1661,6 +1747,7 @@
    "yunjuyoung64": null,
    "yurobo": null,
    "yuyinyang3y": null,
+   "yyuanuw": null,
    "yzsun2025": null,
    "zbzzbz": null,
    "zd1949": null,
