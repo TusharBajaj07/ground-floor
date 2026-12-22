@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-23",
+ "searches": [
+  "\"today we're launching\" drone startup December 2026",
+  "Bengaluru robotics startup emerges from stealth December 22 2026",
+  "IISc OR IIT Kharagpur OR IIT Hyderabad spinout first product launch robot OR chip December 2026",
+  "startup out of stealth December 22 2026 robots seed round announcement",
+  "\"introducing\" our first robot company launch video December 2026 (x.com, youtube.com, linkedin.com)",
+  "Pune OR Chennai OR Gurugram startup unveils humanoid OR robot December 2026 founder",
+  "chip startup emerges from stealth this week December 21 2026 seed",
+  "defence space startup India raises pre-seed December 22 2026",
+  "\"after months of building\" robot launch India founder December 2026 (linkedin.com, x.com, youtube.com)",
+  "Droneforce Fremont founder HP drone startup",
+  "Ardent Idaho P-1 cargo drone first hover December 2026",
+  "entrackr OR inc42 robotics OR drone OR spacetech pre-seed December 21 2026",
+  "YC Launch December 2026 robot arms OR drones OR motors",
+  "new university spinout December 2026 robotics company launch",
+  "\"founding engineer\" stealth robotics startup hiring December 2026",
+  "former Figure OR Boston Dynamics engineer starts new robotics company December 2026",
+  "incubator new cohort December 2026 robotics drone startups IIT Madras OR T-Hub OR ARTPARK",
+  "\"first engineer\" drone startup India hiring stealth December 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Droneforce",
+   "section": "launched",
+   "card": null,
+   "what": "Makes long-range drones with wings for government and business jobs, such as inspecting pipelines and power lines.",
+   "why": "Orders are open with first deliveries planned for early 2027; the company says it built three drone designs in nine months.",
+   "published_at": "2026-12-17",
+   "website": "https://droneforce.si",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Will Lovis",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.einpresswire.com/article/962594977/droneforce-launches-novel-long-range-drone-designed-for-affordable-mass-manufacture",
+    "https://dronexl.co/2026/12/21/droneforce-launches-hp-long-range-fixed-wing-drone/"
+   ]
+  },
+  {
+   "company": "Ardent",
+   "section": "launched",
+   "card": null,
+   "what": "Is building a pilotless aircraft that takes off like a drone and flies like a plane.",
+   "why": "It first hovered a full-size prototype on 17 December, which it says it built in 82 days for $330,000.",
+   "published_at": "2026-12-17",
+   "website": "https://flyardent.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$6.6M",
+    "round_type": "Pre-seed",
+    "lead": "Riot Ventures"
+   },
+   "people": [
+    {
+     "name": "Kip Mock",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://newatlas.com/aircraft/ardent-p1-hybrid-vtol-cargo-drone-first-hover"
+   ]
+  },
+  {
+   "company": "Somana",
+   "section": "about_to_launch",
+   "card": "somana",
+   "what": "Builds custom robots and machines that work in the factories of very large companies.",
+   "why": "It says it has several live customers and an eight-figure fundraise it has not yet announced.",
+   "published_at": "2026-12-03",
+   "website": "https://somana.tech",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://news.ycombinator.com/item?id=50748914",
+    "https://somana.tech"
+   ]
+  },
+  {
+   "company": "Aulë Labs Inc.",
+   "section": "about_to_launch",
+   "card": "aulëlabs",
+   "what": "Sells first-person video of tradespeople doing paid jobs, to teach humanoid robots. Trades as Embodal.",
+   "why": "It records real jobs with consent from workers and households, and has put out a three-hour sample; funding: none found.",
+   "published_at": "2026-12-22",
+   "website": "https://embodal.com",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://embodal.com",
+    "https://huggingface.co/api/organizations/Embodal/overview"
+   ]
+  },
+  {
+   "company": "Graydyne",
+   "section": "about_to_launch",
+   "card": "graydyne",
+   "what": "Is designing precision robot parts to be made in the United States, starting with a sensor that feels force.",
+   "why": "It estimates the sensor costs about $5,000 from Western suppliers against $600 from Chinese ones; customers: none found.",
+   "published_at": "2026-12-05",
+   "website": "https://graydyne.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://graydyne.com",
+    "https://graydyne.com/thesis"
+   ]
+  },
+  {
+   "company": "Lerrem",
+   "section": "about_to_launch",
+   "card": "lerrem",
+   "what": "Offers massages given by a robot arm with a hand-like tool, to people who book a session.",
+   "why": "The company, based in Shenzhen, is already inviting people to book hour-long sessions; funding: none found.",
+   "published_at": "2026-12-09",
+   "website": "https://lerrem.com",
+   "x_post": null,
+   "country": "China",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://lerrem.com"
+   ]
+  },
+  {
+   "company": "Drakon Defense",
+   "section": "about_to_launch",
+   "card": "drakondefense",
+   "what": "Makes security software that stops outsiders taking over fleets of drones.",
+   "why": "Its first part, which manages the drones' digital keys, is built; it is still looking for its first pilot customer.",
+   "published_at": "2026-12-05",
+   "website": "https://drakondefense.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://drakondefense.com"
+   ]
+  },
+  {
+   "company": "Soryon",
+   "section": "about_to_launch",
+   "card": "soryon",
+   "what": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
+   "why": "Four robotics engineers set it up in Genoa in September 2026 and won a regional start-up prize; first version due 2027.",
+   "published_at": "2026-11-25",
+   "website": "https://soryon.com",
+   "x_post": null,
+   "country": "Italy",
+   "raised": null,
+   "people": [
+    {
+     "name": "Marco Macchia",
+     "role": "CEO",
+     "url": null
+    },
+    {
+     "name": "Andrea Manera",
+     "role": "CTO",
+     "url": null
+    },
+    {
+     "name": "Samuele Pedrazzi",
+     "role": "COO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://soryon.com"
+   ]
+  },
+  {
+   "company": "PlaceAuth Technologies",
+   "section": "about_to_launch",
+   "card": "placeauthtechnologies",
+   "what": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
+   "why": "It has a working early version with a public demo; customers: none found.",
+   "published_at": "2026-11-29",
+   "website": "https://placeauth.com",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://placeauth.com"
+   ]
+  },
+  {
+   "company": "Min Robotics",
+   "section": "about_to_launch",
+   "card": "minrobotics",
+   "what": "Makes small robot kits that hobbyists and builders can program to try out robot AI.",
+   "why": "Its first robot, Min0, runs AI on the machine itself; prices and funding: none found.",
+   "published_at": "2026-12-09",
+   "website": "https://www.minrobotics.ai",
+   "x_post": null,
+   "country": "Spain",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://www.minrobotics.ai"
+   ]
+  },
+  {
+   "company": "Robo OI",
+   "section": "about_to_launch",
+   "card": "robooi",
+   "what": "Is testing whether lab-grown human brain cells can help teach robots new tasks with less trial and error.",
+   "why": "It has run its method on real cell cultures but has not yet shown that robots learn faster.",
+   "published_at": "2026-12-02",
+   "website": "https://robooi.bio",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://robooi.bio",
+    "https://news.ycombinator.com/item?id=50723980"
+   ]
+  },
+  {
+   "company": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "section": "papers",
+   "card": "paper-2612.18627",
+   "what": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
+   "why": "Researchers from Tsinghua University and two companies published it openly, so robots may not need big paid AI services.",
+   "published_at": "2026-12-11",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.18627"
+   ]
+  },
+  {
+   "company": "Keep Moving, Robot",
+   "section": "papers",
+   "card": "paper-2612.35234",
+   "what": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
+   "why": "A National University of Singapore lab reports tasks up to 1.45 times faster in simulation, with similar success.",
+   "published_at": "2026-12-21",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.35234"
+   ]
+  },
+  {
+   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "section": "papers",
+   "card": "paper-2612.31362",
+   "what": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
+   "why": "A large group of university and industry researchers maps the gaps left before robots and headsets can rely on it.",
+   "published_at": "2026-12-18",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.31362"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Dreamscale Labs",
+   "reason": "launched on Y Combinator 17 Sep 2026; the December post is a partnership programme"
+  },
+  {
+   "company": "AgriGym",
+   "reason": "open-source research simulator, not a company"
+  },
+  {
+   "company": "Alpha Systems",
+   "reason": "engineering consultancy"
+  },
+  {
+   "company": "AREO",
+   "reason": "founded January 2023"
+  },
+  {
+   "company": "Bambiko Labs",
+   "reason": "phone voice assistant, not about robots"
+  },
+  {
+   "company": "bruhOS",
+   "reason": "open-source software project; no company shown"
+  },
+  {
+   "company": "CitySync",
+   "reason": "installs and services robots, a reseller"
+  },
+  {
+   "company": "Duckomo",
+   "reason": "one person's open-source hobby project"
+  },
+  {
+   "company": "Edge Robotics Studio",
+   "reason": "independent studio offering education and project services"
+  },
+  {
+   "company": "EDIHCorsica.ai",
+   "reason": "publicly funded hub"
+  },
+  {
+   "company": "Ergos AI",
+   "reason": "research prototype shown in simulation; no company or team details"
+  },
+  {
+   "company": "Extended Body",
+   "reason": "personal robotics lab and blog; no company shown"
+  },
+  {
+   "company": "FreeSilicon",
+   "reason": "open-source software project"
+  },
+  {
+   "company": "MORPHI",
+   "reason": "showed its robot at the World Robot Conference in August 2026"
+  },
+  {
+   "company": "NoxusDynamics",
+   "reason": "its one product is listed as unavailable; runs training and client services"
+  },
+  {
+   "company": "Pontus Frontiers",
+   "reason": "research and design services firm; no product shown"
+  },
+  {
+   "company": "QAZTECH",
+   "reason": "pocket Wi-Fi security gadget, not about robots"
+  },
+  {
+   "company": "RoboGoGoGo",
+   "reason": "news tracker"
+  },
+  {
+   "company": "RoboLacyTech",
+   "reason": "educational robots and simulators project; no company shown"
+  },
+  {
+   "company": "Robotelos",
+   "reason": "software platform for AI assistants, not about robots"
+  },
+  {
+   "company": "SENAD",
+   "reason": "established company; announced a Series C in June 2026"
+  },
+  {
+   "company": "Sky-Lab",
+   "reason": "research lab dataset, not a company"
+  },
+  {
+   "company": "Stochastic Robots",
+   "reason": "one person's blog"
+  },
+  {
+   "company": "VECTIN Robotics",
+   "reason": "early research and a survey; only simulation so far"
+  }
+ ]
+}
