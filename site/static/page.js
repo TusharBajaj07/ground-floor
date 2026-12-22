@@ -110,7 +110,7 @@
       const big = [...(seen.raised?.rows || [])].sort((a, b) => b.dataset.usd - a.dataset.usd)[0];
       if (big && +big.dataset.usd) out.push("Biggest round: ", $("strong", big).textContent, `, ${$(".fact b", big).textContent}. `);
       const top = seen.papers?.rows[0];
-      if (top) out.push("Most-voted paper: ", link("papers", short($("strong", top).textContent)), ".");
+      if (top) { const t = short($("strong", top).textContent.replace(/\.$/, "")); out.push("Most-voted paper: ", link("papers", t), t.endsWith("…") ? "" : "."); }
       overview.replaceChildren(...out); overview.hidden = false;
     }
     overview.addEventListener("click", (e) => {
