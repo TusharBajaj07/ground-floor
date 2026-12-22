@@ -52,9 +52,12 @@ def clean(text: str | None, limit: int | None = None) -> str:
 
 def norm_name(name: str) -> str:
     """Comparable form of a company name: 'Anyo Robotics Inc.' -> 'anyorobotics'."""
-    name = _ROUND_WORDS.sub("", clean(name))
-    name = _SUFFIX.sub(" ", name)
-    return re.sub(r"[^\w]+", "", name.casefold())
+    return re.sub(r"[^\w]+", "", company_words(name).casefold())
+
+
+def company_words(name: str) -> str:
+    """The name without 'Inc.' and the like, words still apart."""
+    return _SUFFIX.sub(" ", _ROUND_WORDS.sub("", clean(name)))
 
 
 def domain_of(url: str | None) -> str | None:

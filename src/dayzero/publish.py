@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 
 from . import cards as cards_mod
-from . import digest, enrich, findings, render
+from . import digest, earlier, enrich, findings, render
 from .http import Http
 from .models import Card, Section
 from .settings import Settings
@@ -19,7 +19,11 @@ def current_cards(store: Store, settings: Settings, now: datetime, http: Http) -
     signals = store.signals()
     enrich.domain_ages(signals, store, settings, http)
     votes = store.read("cache.json", {}).get("hf_papers", {}).get("votes", {})
-    return cards_mod.build(signals, settings, now.date(), store.read("dismissed.json", {}), votes)
+    dismissed = store.read("dismissed.json", {})
+    cards = cards_mod.build(signals, settings, now.date(), dismissed, votes)
+    if launches := earlier.find(cards, store, now, http):
+        cards = cards_mod.build(signals + launches, settings, now.date(), dismissed, votes)
+    return cards
 
 
 def write_agent_input(store: Store, settings: Settings, now: datetime, http: Http) -> None:

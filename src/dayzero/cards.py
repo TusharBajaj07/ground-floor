@@ -57,6 +57,8 @@ def build(
     dismissed, votes = dismissed or {}, votes or {}
     windows = {Section(k): today - timedelta(days=v) for k, v in settings.windows_days.items()}
     live = [s for s in signals if s.published_at and windows[s.section] <= s.published_at <= today + timedelta(days=1)]
+    # Launches of any age: one from two months ago still means the company isn't an early signal.
+    launched = {norm_name(s.company) for s in signals if s.section is Section.LAUNCHED}
     cards: list[Card] = []
     for g in group(live, settings):
         sections = {s.section for s in g.signals}
@@ -74,6 +76,8 @@ def build(
             if not chosen and not any(topics(s, settings) for s in news):
                 continue
             section = Section.LAUNCHED if Section.LAUNCHED in sections else Section.ABOUT
+            if section is Section.ABOUT and launched & {norm_name(s.company) for s in news}:
+                continue
             cards.append(make(g, section, settings, today))
     cards = [c for c in cards if c]
     out = []

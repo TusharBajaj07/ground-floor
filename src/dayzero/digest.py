@@ -9,7 +9,7 @@ from .cards import WEEK, top_papers
 from .models import Card, Section
 from .store import Store
 
-TITLES = {Section.LAUNCHED: "Just launched", Section.ABOUT: "Not out yet", Section.MONEY: "Raised", Section.PAPERS: "Papers"}
+TITLES = {Section.LAUNCHED: "Just launched", Section.ABOUT: "Early signals", Section.MONEY: "Raised", Section.PAPERS: "Papers"}
 WEEKLY_CAPS = {Section.LAUNCHED: 10, Section.ABOUT: 8, Section.MONEY: 8, Section.PAPERS: 5}
 
 

@@ -1,6 +1,6 @@
 # Ground Floor
 
-New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. Robotics is live. Enterprise AI, semiconductors, defence and space are coming next.
+New startups in enterprise AI and deep tech: who launched and who raised, updated every morning. This is a robotics-first prototype: Robotics is live, and enterprise AI, semiconductors, defence and space come next.
 
 **Live page: https://groundfloor-daily.netlify.app/**
 
@@ -14,7 +14,7 @@ Launches are not ranked. The newest day comes first, and view counts never affec
 
 - **Just launched:** new companies, with the founder's own post where there is one.
 - **Raised:** recent rounds, with amount and lead investor when stated.
-- **Not out yet:** young organisations that have published robot data or filed a fundraise but, as far as we can see, haven't announced. These are guesses, and each shows its clue.
+- **Early signals:** young organisations that have published robot data or filed a fundraise, with no launch announcement that we found. Each is checked daily by name against two launch directories, but some may already be selling.
 - **Papers:** the robotics papers most voted for on Hugging Face's daily paper list, this week or this month.
 
 A switch shows this week or this month, with a one-line summary: how many launches and rounds, the biggest round and the most-voted paper.

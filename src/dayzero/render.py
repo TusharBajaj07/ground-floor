@@ -22,9 +22,9 @@ def plain(c: Card) -> str:
         return c.summary
     seen = {e.source for e in c.evidence}
     if "huggingface" in seen:
-        return "Put robot data or models online, but hasn't announced itself."
+        return "Put robot data or models online. We found no launch announcement."
     if "formd" in seen:
-        return "Told the US regulator it raised private money, but hasn't announced itself."
+        return "Told the US regulator it raised private money. We found no launch announcement."
     return c.summary
 
 

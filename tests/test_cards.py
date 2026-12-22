@@ -57,6 +57,14 @@ def test_not_a_new_company(settings, change):
     assert names(cards.build([sig(**{"facts": NEW} | change)], settings, TODAY)) == []
 
 
+@pytest.mark.parametrize("launch_name,shown", [("SE3 Labs", False), ("SE3 Labs, Inc.", False), ("Other Labs", True)])
+def test_a_launch_of_any_age_rules_out_an_early_signal(settings, launch_name, shown):
+    early = sig("huggingface", "SE3 Labs", section=Section.ABOUT, facts={"account_created": "2026-10-06"}, summary="Robot data")
+    old = sig(company=launch_name, day=date(2026, 11, 9), facts=NEW)
+    assert bool(names(cards.build([early], settings, TODAY), Section.ABOUT))
+    assert bool(names(cards.build([early, old], settings, TODAY), Section.ABOUT)) is shown
+
+
 def test_dismissed_by_claude(settings):
     assert names(cards.build([sig(facts=NEW)], settings, TODAY, {"acmerobotics": "founded 2009"})) == []
 

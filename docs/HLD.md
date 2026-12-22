@@ -7,7 +7,7 @@ Status: v1, December 2026. This describes what is built; section 14 lists what i
 Ground Floor is a daily reader for robotics and deep tech. It answers two questions:
 
 1. **Who just launched?** Shown with the founder's own post or video.
-2. **Who looks about to launch?** Shown with the public clue that suggests it.
+2. **Who left an early signal?** Shown with the public clue. Finding no announcement does not prove there was none.
 
 It is not a growth leaderboard and not a general news feed.
 
@@ -163,7 +163,7 @@ View counts are shown but never scored, because low-view launches are the ones o
 
 ## 8. What the reader sees
 
-- **Domains:** the first screen names five domains. Robotics is live, with tabs for launches, rounds, teams not out yet and papers. Enterprise AI, Semiconductors, Defence and Space say "Coming soon". Chip, defence and space companies are already collected and appear in the digests. `sectors` in the settings turns a domain on.
+- **Domains:** the first screen names five domains. Robotics is live, with tabs for launches, rounds, early signals and papers. Enterprise AI, Semiconductors, Defence and Space say "Coming soon". Chip, defence and space companies are already collected and appear in the digests. `sectors` in the settings turns a domain on.
 - **Rows:** every tab uses one compact row: date, name, one plain sentence, money or place. A launch opens in place for the details.
 - **Filter:** India only.
 - **Fresh files:** style and script addresses carry a version, so a browser never pairs a new page with an old style file.
@@ -237,7 +237,7 @@ Stack: Python 3.12, `httpx`, `pydantic`, `jinja2`, `pytest`, managed with `uv`.
 
 1. **Claude's scheduled tasks are in preview**, and web search inside one is untested here. Fallback: the Claude API's web search, at $10 per 1,000 searches plus model usage.
 2. **Directories may lag or change.** Hugging Face, YC, filings and web search do not depend on them.
-3. **Early signals can be wrong.** "About to launch" is labelled as a guess, with its clue shown.
+3. **Early signals can be wrong.** The section says we found no announcement, not that there was none. Each company is checked daily by name against launchvideo.com and doomers.ai, at any launch date.
 4. **Little history at first.** "New" is only as good as the first day's baseline, so items from that run are marked as such.
 
 ## 15. Room for v2

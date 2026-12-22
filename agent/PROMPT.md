@@ -32,7 +32,7 @@ Never log in to anything, and never open LinkedIn pages directly.
 
 ## 2. Complete the candidates
 
-For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, and either write it up or dismiss it. That section is raw guesses until you have been through it, so don't skip it. Copy the candidate's id into `card`, and keep its company name.
+For candidates with `needs_writing: true`, starting with the newest launches and any linked to India, open the links and write `what` and `why`. Do all launches first. Then go through **every** `about_to_launch` candidate: look the organisation up, search for its name with "launch" and "launching", and either write it up or dismiss it. If it already launched, at any date, dismiss it with the date ("launched 9 Nov 2026"), unless that was in the last 30 days: then add it as `launched`. That section is raw guesses until you have been through it, so don't skip it. Copy the candidate's id into `card`, and keep its company name.
 
 If a candidate turns out to be old, large, a university project, only a plan with no prototype, or not a company, put it in `dismissed` with a short factual reason ("founded 2016", "university lab").
 

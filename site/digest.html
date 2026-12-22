@@ -6,7 +6,7 @@
 <h1>{{ 'The week to' if d.kind == 'weekly' else '' }} {{ d.day | longday }} {{ d.day.year }}</h1>
 <p>{{ 'Weekly digest' if d.kind == 'weekly' else 'Daily note' }}, kept exactly as published.</p>
 {% if d.note %}<p><strong>What this week means, written by Claude.</strong> {{ d.note }}</p>{% endif %}
-{% for key, name in (('launched', 'Launched'), ('money', 'Raised money'), ('about_to_launch', 'Not launched yet'), ('papers', 'Papers')) %}
+{% for key, name in (('launched', 'Launched'), ('money', 'Raised money'), ('about_to_launch', 'Early signals'), ('papers', 'Papers')) %}
 {% set rows = d.cards | selectattr('section', 'equalto', key) | list %}
 {% if rows %}<h2>{{ name }}</h2><ul class="list">{% for c in rows %}{{ x.round(c) if key == 'money' else x.launch(c) }}{% endfor %}</ul>{% endif %}
 {% endfor %}
