@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-22",
+ "searches": [
+  "\"today we're launching\" humanoid robot startup December 2026",
+  "\"out of stealth\" robot hands startup seed December 2026",
+  "Bengaluru deeptech startup unveils first prototype December 2026 pre-seed",
+  "IIT Madras IIT Bombay IISc spinout launches drone satellite robot December 2026",
+  "Hyderabad Pune startup unveils defence tech drone first demo December 2026",
+  "Delhi Mumbai robotics startup emerges from stealth seed round December 2026",
+  "\"introducing\" \"we left our jobs to build\" factory automation robot (x.com, linkedin.com, youtube.com)",
+  "chip startup emerges from stealth December 2026 seed first silicon",
+  "battery startup out of stealth December 2026 seed first cells",
+  "satellite space startup launches out of stealth December 2026 pre-seed",
+  "\"now taking orders\" robot first product startup December 2026",
+  "machine tools CNC manufacturing startup emerges from stealth December 2026",
+  "robot training data startup launch December 2026 (x.com, linkedin.com, youtube.com)",
+  "YC Launch December 2026 robotics hardware",
+  "India startup \"after months of building\" robot launch (linkedin.com, x.com, youtube.com)",
+  "December 2026 robotics pre-seed India (entrackr.com, inc42.com, yourstory.com)",
+  "December 2026 \"emerges from stealth\" hardware seed (press release wires)",
+  "India startup unveils first product chip, battery or humanoid December 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Ceres",
+   "section": "launched",
+   "card": null,
+   "what": "Makes computer chips that calculate with light instead of electricity, for running AI in data centres.",
+   "why": "Founded by UC Berkeley and MIT researchers (formerly Opticore), it came out of stealth with $65M from backers including Sequoia and Micron.",
+   "published_at": "2026-12-08",
+   "website": "https://www.ceres.cc",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$65M",
+    "round_type": "Series A",
+    "lead": "Maverick Silicon"
+   },
+   "people": [
+    {
+     "name": "Zaijun Chen",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Ryan Hamerly",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Mengjie Yu",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml",
+    "https://techfundingnews.com/ceres-emerges-from-stealth-with-65m-from-sequoia-and-micron-to-build-photonic-ai-chips/"
+   ]
+  },
+  {
+   "company": "Strydent Autonomous Technologies",
+   "section": "launched",
+   "card": null,
+   "what": "Makes a small underwater drone that one person can carry and launch by hand, working alone or in groups.",
+   "why": "It came out of stealth with a $15.3M seed round to move from prototypes to production, and targets defence, industry and science.",
+   "published_at": "2026-12-15",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$15.3M",
+    "round_type": "Seed",
+    "lead": null
+   },
+   "people": [
+    {
+     "name": "Dean L. Fanelli",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/strydent-autonomous-technologies-inc-announces-a-15-3-million-seed-financing-and-emerges-from-stealth-mode-302968291.html",
+    "https://pulse2.com/strydent-raises-15-3-million-seed-for-portable-autonomous-underwater-vehicles/"
+   ]
+  },
+  {
+   "company": "Grip",
+   "section": "money",
+   "card": null,
+   "what": "Builds robots that pick plastic and other rubbish out of food and garden waste before it is composted.",
+   "why": "The Zurich team from Y Combinator raised $3M and is working with two Swiss waste operators.",
+   "published_at": "2026-12-15",
+   "website": "https://www.griprobotics.ai",
+   "x_post": null,
+   "country": "Switzerland",
+   "raised": {
+    "amount": "$3M",
+    "round_type": "Pre-seed",
+    "lead": "VitaminºC"
+   },
+   "people": [
+    {
+     "name": "Jonas Grütter",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Stanislaw Piasecki",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/",
+    "https://www.ycombinator.com/companies/grip"
+   ]
+  },
+  {
+   "company": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "section": "papers",
+   "card": "paper-2612.21936",
+   "what": "A new safety test found that 23 AI models often fail to avoid actions by robots that could harm people.",
+   "why": "From the Beijing Academy of Artificial Intelligence; tests like this could shape what robot makers must prove before selling into homes and workplaces.",
+   "published_at": "2026-12-14",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.21936"
+   ]
+  },
+  {
+   "company": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+   "section": "papers",
+   "card": "paper-2611.29897",
+   "what": "Researchers made software that steers a humanoid robot's movements from typed instructions, with much shorter delays.",
+   "why": "Peking University's team tried it on a Unitree G1 robot; faster response matters for robots that take instructions while moving.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2611.29897"
+   ]
+  },
+  {
+   "company": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+   "section": "papers",
+   "card": "paper-2611.31201",
+   "what": "A study worked out how best to let today's leading AI models control a robot directly, and beat earlier results.",
+   "why": "From Nanyang Technological University's MMLab; it suggests general-purpose AI can handle some robot tasks without task-specific training.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2611.31201"
+   ]
+  },
+  {
+   "company": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "section": "papers",
+   "card": "paper-2612.17172",
+   "what": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
+   "why": "A Peking University group built it as an open model trained only in simulation, which could cut the cost of setting up new robots.",
+   "published_at": "2026-12-10",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.17172"
+   ]
+  },
+  {
+   "company": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "section": "papers",
+   "card": "paper-2612.28817",
+   "what": "In a simulated 3D test of loosely described chores, the best AI solved 46% while people solved 88%.",
+   "why": "It shows how far AI still is from working out tasks on its own, especially emergencies, which remain largely unsolved.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.28817"
+   ]
+  },
+  {
+   "company": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "section": "papers",
+   "card": "paper-2611.36464",
+   "what": "In a new virtual world where AI must explore and remember to finish chores, the best model completed 67%.",
+   "why": "It points to long-term memory as a main thing separating the AI models that robot makers might build on.",
+   "published_at": "2026-11-26",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2611.36464"
+   ]
+  },
+  {
+   "company": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "section": "papers",
+   "card": "paper-2612.04362",
+   "what": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
+   "why": "Its makers, MirroS, are releasing it openly, giving buyers and builders a shared way to compare robot AI.",
+   "published_at": "2026-12-02",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.04362"
+   ]
+  },
+  {
+   "company": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "section": "papers",
+   "card": "paper-2612.17072",
+   "what": "What AI assistants learn on one robot can be written down as instructions and reused on a different robot.",
+   "why": "The open-source platform, OpenSauce, reports large success gains without new training, which could make moving skills between machines cheap.",
+   "published_at": "2026-12-11",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.17072"
+   ]
+  },
+  {
+   "company": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "section": "papers",
+   "card": "paper-2612.05701",
+   "what": "A six-level scale for how well robots improve on the job finds none of 24 reviewed systems has proven it can keep doing so.",
+   "why": "It gives investors a yardstick for claims that a company's robots learn by themselves.",
+   "published_at": "2026-12-03",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.05701"
+   ]
+  },
+  {
+   "company": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+   "section": "papers",
+   "card": "paper-2611.31205",
+   "what": "Giving each arm and the body of a robot its own AI helper let tasks finish about 28% faster.",
+   "why": "From Nanyang Technological University's MMLab, tested on real robots; speed is a key barrier to using such AI commercially.",
+   "published_at": "2026-11-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2611.31205"
+   ]
+  },
+  {
+   "company": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "section": "papers",
+   "card": "paper-2612.34071",
+   "what": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
+   "why": "From Nanyang Technological University; rehearsing in software could reduce costly trial and error on real machines.",
+   "published_at": "2026-12-21",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.34071"
+   ]
+  },
+  {
+   "company": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "section": "papers",
+   "card": "paper-2612.29342",
+   "what": "A much smaller robot AI matched or beat far larger ones in tests and runs in real time on one gaming graphics card.",
+   "why": "From a Peking University group; cheaper computing would lower the cost of each robot.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.29342"
+   ]
+  },
+  {
+   "company": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "section": "papers",
+   "card": "paper-2612.28590",
+   "what": "Software learned from videos of people and robots to predict, as video, what will happen after a given movement.",
+   "why": "By Riemann Dynamics; such video simulators could let robot makers test behaviour without using real hardware.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.28590"
+   ]
+  },
+  {
+   "company": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "section": "papers",
+   "card": "paper-2612.29037",
+   "what": "A simpler way of producing robot movements runs that step about eight times faster with little loss in success.",
+   "why": "Faster, lighter robot software means less expensive computers on board.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.29037"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Flourish Robots",
+   "reason": "came out of stealth 29 September 2026, more than 30 days ago"
+  },
+  {
+   "company": "Silica",
+   "reason": "Y Combinator launch post is about two months old"
+  },
+  {
+   "company": "OS3",
+   "reason": "Y Combinator launch post dated 3 September 2026"
+  },
+  {
+   "company": "Cosmoserve Space",
+   "reason": "first showed its capture device in July 2026"
+  },
+  {
+   "company": "Nexa Robotics (Bengaluru)",
+   "reason": "AryaBot was unveiled in November 2024"
+  }
+ ]
+}
