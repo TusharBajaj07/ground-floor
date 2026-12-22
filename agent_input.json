@@ -12,7 +12,27 @@
    "quote": "",
    "section": "launched",
    "summary": "Builds laser and microwave air-defence weapons on its own semiconductor chips.",
+   "votes": null,
    "x_post": null
+  },
+  "abstract": {
+   "clue": "Launch post on X",
+   "company": "Abstract",
+   "day": "2026-11-25",
+   "ids": {
+    "domain": "abstract.inc",
+    "x_status": "2125650766438523377"
+   },
+   "links": [
+    "https://huggingnews.com/startups/abstract-raises-25m-to-replace-onboard-robot-gpus-with-cloud-ai-fecdfebb",
+    "https://doomers.ai/launches/abstract"
+   ],
+   "needs_writing": false,
+   "quote": "We've raised $2.5M from HF0 to build fast & secure inference for robots. Abstract runs your robot's AI in our cloud with a 30ms round trip, so the robot doesn't need a GPU on board and costs less to build. One API key gets you eight robot models, π0.5 and MolmoAct2 included.",
+   "section": "launched",
+   "summary": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
+   "votes": null,
+   "x_post": "https://x.com/quantbagel/status/2125650766438523377"
   },
   "aktoriarobotics": {
    "clue": "Launch post on X",
@@ -31,6 +51,7 @@
    "quote": "Humans taught sand to think. Now we’re training metal to walk, build, and work alongside us. Proud to announce @aktoriarobotics's $6M seed round, led by @Accel, with participation from @ycombinator, @pioneer_fund, and @DukeCapPartners to build the data infrastructure for…",
    "section": "launched",
    "summary": "Records people controlling robots and sells that data to robot companies.",
+   "votes": null,
    "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
   },
   "antropirobotics": {
@@ -49,6 +70,7 @@
    "quote": "🚨 Bengaluru-based Antropi Robotics (@antropirobotics) has launched its first autonomous CNC factory. Robots load CNC machines, cameras inspect parts and its Factory OS runs production. It is already shipping precision metal parts in under 7 days, with a 24-hour target.",
    "section": "launched",
    "summary": "Runs a robot-operated factory that ships custom metal parts in under seven days.",
+   "votes": null,
    "x_post": "https://x.com/RuntimeBRT/status/2124888098211525055"
   },
   "anyorobotics": {
@@ -67,6 +89,7 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Records skilled workers to train robots, remotely supervises robot fleets, and sells and services robots.",
+   "votes": null,
    "x_post": null
   },
   "aprilrobotics": {
@@ -84,6 +107,7 @@
    "quote": "In under 6 months, we built a way to teach any robot a task by doing it once with your own hands. 🧤🤖 Today we're launching April Gloves and unveiling April Transfer.",
    "section": "launched",
    "summary": "Sells sensor gloves that teach a robot arm a factory job from one human demonstration.",
+   "votes": null,
    "x_post": "https://x.com/april_robotics/status/2125880141888774389"
   },
   "aviern": {
@@ -102,6 +126,7 @@
    "quote": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else, freight goes by truck. Aviern (F26) is building unmanned cargo planes to fly freight to those smaller airports, and to resupply the military where…",
    "section": "launched",
    "summary": "Builds unmanned cargo planes to fly freight to smaller airports and resupply remote military sites.",
+   "votes": null,
    "x_post": "https://x.com/ycombinator/status/2131435373410836902"
   },
   "chirp": {
@@ -119,6 +144,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes robot parts in the US as an alternative to Chinese suppliers.",
+   "votes": null,
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
   "cleanslaterobotics": {
@@ -137,6 +163,7 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
+   "votes": null,
    "x_post": null
   },
   "embo": {
@@ -156,6 +183,7 @@
    "quote": "Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world's largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions.",
    "section": "launched",
    "summary": "Builds an AI brain for humanoid robots that learns from internet video.",
+   "votes": null,
    "x_post": "https://x.com/danijar/status/2127454824325410938"
   },
   "ergodexai": {
@@ -173,6 +201,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Software that uses AI agents to help design computer chips and check that the designs work.",
+   "votes": null,
    "x_post": null
   },
   "evophysai": {
@@ -191,6 +220,7 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
+   "votes": null,
    "x_post": null
   },
   "generalintelligencelabs": {
@@ -208,6 +238,7 @@
    "quote": "Today we're launching the EGO2 Series: 3 new egocentric headsets + 3 add-ons (wrist cameras, tactile gloves, UMI Rail) for robot-learning data. More modalities, in one synchronized capture. 🧵",
    "section": "launched",
    "summary": "Sells headsets, wrist cameras and gloves that record how people move, to train robots.",
+   "votes": null,
    "x_post": "https://x.com/gi_labs/status/2128993154947064023"
   },
   "instinctrobotics": {
@@ -226,6 +257,7 @@
    "quote": "We're three Carnegie Mellon PhDs and a robotics professor who spent the last 8 years building physical AI. Today, we're coming out of stealth with $8M in funding to introduce Instinct Robotics. The world’s first physical AI model that can teach an industrial robot how to work…",
    "section": "launched",
    "summary": "Lets factory robots grind parts they have never seen, with no programming.",
+   "votes": null,
    "x_post": "https://x.com/weiyezha/status/2131087969486348660"
   },
   "kara": {
@@ -244,6 +276,7 @@
    "quote": "Today, we’re announcing our $8.2M seed round, led by @Initialized, with participation from @ycombinator, and angels like @paulg, @MattBellamy, and @JasonMiller to build the future of computing with diamond. For over half a century, silicon has been the foundation of modern…",
    "section": "launched",
    "summary": "Grows diamond heat spreaders for AI and other high-performance chips, with diamond computing chips as the long-term goal.",
+   "votes": null,
    "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
   },
   "krateosky": {
@@ -259,6 +292,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Builds self-flying drones in the US for business and defence customers.",
+   "votes": null,
    "x_post": null
   },
   "lorespace": {
@@ -273,6 +307,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+   "votes": null,
    "x_post": null
   },
   "lute": {
@@ -291,6 +326,7 @@
    "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
    "section": "launched",
    "summary": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
+   "votes": null,
    "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
   },
   "minoicintelligence": {
@@ -306,6 +342,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Runs the heavy machines at quarries and industrial plants with AI.",
+   "votes": null,
    "x_post": null
   },
   "mirdainsystems": {
@@ -323,6 +360,7 @@
    "quote": "Today we're launching Mirdain Systems backed by @ycombinator (W27) and @fdotinc: a fully autonomous 3D printer, made in America. Give it any model and it handles slicing, monitors for defects, and adjusts the print in real time. When it’s done, it removes the finished parts,",
    "section": "launched",
    "summary": "Makes a 3D printer that slices models, watches for defects, adjusts prints and removes finished parts on its own.",
+   "votes": null,
    "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366"
   },
   "nanjingbsrintelligencetechnology": {
@@ -339,6 +377,7 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Sells recordings of human movement, including the force of each step, for training robots.",
+   "votes": null,
    "x_post": null
   },
   "neocambrianai": {
@@ -359,6 +398,7 @@
    "quote": "How far can human data take us towards general-purpose robotics? Today, we're proud to introduce Cambrian-0. Our 5B vision-language-action model, pre-trained only on handheld-gripper data, exclusively from our data corpus.",
    "section": "launched",
    "summary": "Records human hand movements in India and trains robot AI on them.",
+   "votes": null,
    "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860"
   },
   "nutationresearch": {
@@ -376,6 +416,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Building robot AI that is meant to learn the way people do.",
+   "votes": null,
    "x_post": null
   },
   "oraqonlabs": {
@@ -390,109 +431,169 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes optical sensing systems that use AI to detect, classify and track objects for defence.",
+   "votes": null,
    "x_post": null
   },
-  "paper-2612.23820": {
+  "paper-2611.29897": {
    "clue": "Paper with code or project page",
-   "company": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-   "day": "2026-12-15",
+   "company": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+   "day": "2026-11-23",
    "ids": {
-    "arxiv": "2612.23820"
+    "arxiv": "2611.29897"
    },
    "links": [
-    "https://arxiv.org/abs/2612.23820",
-    "https://huggingface.co/papers/2612.23820",
-    "https://xjh19971.github.io/RotSTHN/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Drones can find their position without GPS, day or night, by matching heat-camera images to satellite maps.",
-   "x_post": null
-  },
-  "paper-2612.24235": {
-   "clue": "Paper with code or project page",
-   "company": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-   "day": "2026-12-15",
-   "ids": {
-    "arxiv": "2612.24235"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.24235",
-    "https://github.com/Wrioste/ARISE"
+    "https://huggingface.co/papers/2611.29897",
+    "https://github.com/AIGeeksGroup/MotionMamba2.0"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures…",
+   "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but…",
+   "votes": 236,
    "x_post": null
   },
-  "paper-2612.26425": {
+  "paper-2611.31201": {
    "clue": "Paper with code or project page",
-   "company": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-   "day": "2026-12-16",
+   "company": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+   "day": "2026-11-23",
    "ids": {
-    "arxiv": "2612.26425"
+    "arxiv": "2611.31201"
    },
    "links": [
-    "https://arxiv.org/abs/2612.26425",
-    "https://huggingface.co/papers/2612.26425"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Simulated test videos can rank robot AI correctly yet still get nearly half of the pass or fail calls wrong.",
-   "x_post": null
-  },
-  "paper-2612.26945": {
-   "clue": "Paper with code or project page",
-   "company": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.26945"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.26945",
-    "https://richadoxy.github.io/monocatch/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A robot hand catches thrown objects using one ordinary camera.",
-   "x_post": null
-  },
-  "paper-2612.27082": {
-   "clue": "Paper with code or project page",
-   "company": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.27082"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.27082",
-    "https://lauyihong.github.io/act2see/"
+    "https://huggingface.co/papers/2611.31201",
+    "https://github.com/DravenALG/Embo-Harness"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and…",
+   "summary": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design principles of such…",
+   "votes": 109,
    "x_post": null
   },
-  "paper-2612.27229": {
+  "paper-2611.31205": {
    "clue": "Paper with code or project page",
-   "company": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-   "day": "2026-12-16",
+   "company": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+   "day": "2026-11-23",
    "ids": {
-    "arxiv": "2612.27229"
+    "arxiv": "2611.31205"
    },
    "links": [
-    "https://arxiv.org/abs/2612.27229",
-    "https://orangesodahub.github.io/Cardea/"
+    "https://huggingface.co/papers/2611.31205",
+    "https://projects.zxhezexin.com/acap"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea…",
+   "summary": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of…",
+   "votes": 70,
+   "x_post": null
+  },
+  "paper-2611.36464": {
+   "clue": "Paper with code or project page",
+   "company": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "day": "2026-11-26",
+   "ids": {
+    "arxiv": "2611.36464"
+   },
+   "links": [
+    "https://huggingface.co/papers/2611.36464",
+    "https://github.com/NJU-LINK/EmbodiedExploreGym"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common…",
+   "votes": 89,
+   "x_post": null
+  },
+  "paper-2612.04362": {
+   "clue": "Paper with code or project page",
+   "company": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "day": "2026-12-02",
+   "ids": {
+    "arxiv": "2612.04362"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.04362",
+    "https://github.com/MirroS-Lab/EmbodiVerse"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world…",
+   "votes": 83,
+   "x_post": null
+  },
+  "paper-2612.05701": {
+   "clue": "Paper with code or project page",
+   "company": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "day": "2026-12-03",
+   "ids": {
+    "arxiv": "2612.05701"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.05701",
+    "https://github.com/Roban-AI/levels-of-embodied-intelligence"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside…",
+   "votes": 71,
+   "x_post": null
+  },
+  "paper-2612.17072": {
+   "clue": "Paper with code or project page",
+   "company": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "day": "2026-12-11",
+   "ids": {
+    "arxiv": "2612.17072"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.17072",
+    "https://robot-opensauce.github.io/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding…",
+   "votes": 79,
+   "x_post": null
+  },
+  "paper-2612.17172": {
+   "clue": "Paper with code or project page",
+   "company": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "day": "2026-12-10",
+   "ids": {
+    "arxiv": "2612.17172"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.17172",
+    "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based…",
+   "votes": 101,
+   "x_post": null
+  },
+  "paper-2612.21936": {
+   "clue": "Paper with code or project page",
+   "company": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "day": "2026-12-14",
+   "ids": {
+    "arxiv": "2612.21936"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.21936",
+    "https://safeai-lab-x.github.io/embodied-safeworld"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints…",
+   "votes": 263,
    "x_post": null
   },
   "paper-2612.27404": {
@@ -512,74 +613,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A test of whether robots can cook alongside a real person.",
-   "x_post": null
-  },
-  "paper-2612.27471": {
-   "clue": "Paper with code or project page",
-   "company": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.27471"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.27471",
-    "https://hydrofoooil.github.io/COHERE/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Five robots practised and improved for over 200 hours with no person stepping in to reset them.",
-   "x_post": null
-  },
-  "paper-2612.27525": {
-   "clue": "Paper with code or project page",
-   "company": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.27525"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.27525",
-    "https://github.com/michigan-traffic-lab/LOFT-Sim"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A free simulator tests managing busy air taxi routes by balancing traffic instead of booking each flight.",
-   "x_post": null
-  },
-  "paper-2612.27557": {
-   "clue": "Paper with code or project page",
-   "company": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.27557"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.27557",
-    "https://github.com/eyal-weiss/refit"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "AI rewrites warehouse traffic software to suit robots of different sizes.",
-   "x_post": null
-  },
-  "paper-2612.28238": {
-   "clue": "Paper with code or project page",
-   "company": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.28238"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.28238",
-    "https://github.com/ModalityDance/Depth-MOPD"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from…",
+   "votes": 51,
    "x_post": null
   },
   "paper-2612.28590": {
@@ -597,6 +631,25 @@
    "quote": "",
    "section": "papers",
    "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully…",
+   "votes": 22,
+   "x_post": null
+  },
+  "paper-2612.28817": {
+   "clue": "Paper with code or project page",
+   "company": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "day": "2026-12-17",
+   "ids": {
+    "arxiv": "2612.28817"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.28817",
+    "https://github.com/Tulirous/ARC-AGI-3D"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
+   "votes": 90,
    "x_post": null
   },
   "paper-2612.28879": {
@@ -615,59 +668,26 @@
    "quote": "",
    "section": "papers",
    "summary": "A robot AI writes short computer instructions from camera views and re-checks the scene after failures.",
+   "votes": 21,
    "x_post": null
   },
-  "paper-2612.28978": {
+  "paper-2612.29037": {
    "clue": "Paper with code or project page",
-   "company": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+   "company": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
    "day": "2026-12-17",
    "ids": {
-    "arxiv": "2612.28978"
+    "arxiv": "2612.29037"
    },
    "links": [
-    "https://arxiv.org/abs/2612.28978",
-    "https://github.com/Linqi-Han/ForceLab"
+    "https://huggingface.co/papers/2612.29037",
+    "https://github.com/iPPLab/DirectAct",
+    "https://arxiv.org/abs/2612.29037"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding…",
-   "x_post": null
-  },
-  "paper-2612.28983": {
-   "clue": "Paper with code or project page",
-   "company": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.28983"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.28983",
-    "https://huggingface.co/papers/2612.28983",
-    "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
-    "https://zoushilong1024.github.io/Pelican-Sim2.0/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "One software simulator predicts what driving cars, walking machines and robot arms will see after they move.",
-   "x_post": null
-  },
-  "paper-2612.29012": {
-   "clue": "Paper with code or project page",
-   "company": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.29012"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.29012",
-    "https://github.com/Pampaj7/TETHER"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A very small add-on makes the depth vision used in robot-assisted keyhole surgery steadier and more accurate.",
+   "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a…",
+   "votes": 22,
    "x_post": null
   },
   "paper-2612.29072": {
@@ -686,403 +706,27 @@
    "quote": "",
    "section": "papers",
    "summary": "A cheaper way to train general AI models to control robots.",
+   "votes": 49,
    "x_post": null
   },
-  "paper-2612.29393": {
+  "paper-2612.29342": {
    "clue": "Paper with code or project page",
-   "company": "Benchmarking Embodied Fluid Intelligence",
+   "company": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
    "day": "2026-12-17",
    "ids": {
-    "arxiv": "2612.29393"
+    "arxiv": "2612.29342"
    },
    "links": [
-    "https://arxiv.org/abs/2612.29393",
-    "https://huggingface.co/papers/2612.29393",
-    "https://github.com/apple-aiml-research/ml-flint"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Apple built 283 physical puzzles to test how fast AI works out an unfamiliar place.",
-   "x_post": null
-  },
-  "paper-2612.29957": {
-   "clue": "Paper with code or project page",
-   "company": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.29957"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.29957",
-    "https://github.com/Haidarshow/Canvas-VLN"
+    "https://huggingface.co/papers/2612.29342",
+    "https://github.com/DAGroup-PKU/SwiftWAM",
+    "https://arxiv.org/abs/2612.29342",
+    "https://dagroup-pku.github.io/SwiftWAM/"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajectories as disposable action outputs, while…",
-   "x_post": null
-  },
-  "paper-2612.30215": {
-   "clue": "Paper with code or project page",
-   "company": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.30215"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.30215",
-    "https://github.com/ZYT-AIM/WorldWalker"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon…",
-   "x_post": null
-  },
-  "paper-2612.30218": {
-   "clue": "Paper with code or project page",
-   "company": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.30218"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.30218",
-    "https://huggingface.co/papers/2612.30218",
-    "https://github.com/I-ESC/Etak"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A robot finds its way around any building using off-the-shelf AI and a memory of where it has been.",
-   "x_post": null
-  },
-  "paper-2612.30279": {
-   "clue": "Paper with code or project page",
-   "company": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.30279"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.30279",
-    "https://github.com/Keviny2007/nearmiss"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "AI that grades robots often marks a near-miss as a success.",
-   "x_post": null
-  },
-  "paper-2612.30624": {
-   "clue": "Paper with code or project page",
-   "company": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.30624"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.30624",
-    "https://crossttt.github.io/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A robot's AI adjusts itself when its arm or gripper is replaced.",
-   "x_post": null
-  },
-  "paper-2612.30655": {
-   "clue": "Paper with code or project page",
-   "company": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.30655"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.30655",
-    "https://github.com/Admire-ljb/AeroDive"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become visible. We present AeroDive, a zero-shot framework that enables Skydive to pilot a simulated drone as a robot-use agent…",
-   "x_post": null
-  },
-  "paper-2612.31059": {
-   "clue": "Paper with code or project page",
-   "company": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.31059"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.31059",
-    "https://github.com/ExecWorld/execworld",
-    "https://arxiv.org/abs/2612.31059",
-    "https://execworld.github.io/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to…",
-   "x_post": null
-  },
-  "paper-2612.31345": {
-   "clue": "Paper with code or project page",
-   "company": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.31345"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.31345",
-    "https://auro-rua.github.io/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "An open AI that practised only in software went on to handle unfamiliar objects with real robot arms.",
-   "x_post": null
-  },
-  "paper-2612.32225": {
-   "clue": "Paper with code or project page",
-   "company": "ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation",
-   "day": "2026-12-19",
-   "ids": {
-    "arxiv": "2612.32225"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32225",
-    "https://github.com/ThoughtToTorque/ShiftBack"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "In robotic manipulation, imitation-learned policies typically perform well in in-distribution (ID) layouts but struggle with out-of-distribution (OOD) object configurations. Adapting these policies to new layouts often requires substantial additional data collection and policy…",
-   "x_post": null
-  },
-  "paper-2612.32277": {
-   "clue": "Paper with code or project page",
-   "company": "Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO",
-   "day": "2026-12-19",
-   "ids": {
-    "arxiv": "2612.32277"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32277",
-    "https://bu-depend-lab.github.io/pi05-capability-map/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Vision-language-action (VLA) policies achieve success rates close to 100% on the LIBERO benchmark. However, recent studies show that these policies are not robust when the setting changes, and that they largely ignore a changed instruction. It remains unclear whether this…",
-   "x_post": null
-  },
-  "paper-2612.32395": {
-   "clue": "Paper with code or project page",
-   "company": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
-   "day": "2026-12-19",
-   "ids": {
-    "arxiv": "2612.32395"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32395",
-    "https://matrix0721.github.io/Evodex_page/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate contact dynamics and multi-finger coordination. We introduce EvoDex, a self-evolving agent framework that integrates…",
-   "x_post": null
-  },
-  "paper-2612.32619": {
-   "clue": "Paper with code or project page",
-   "company": "SlotWorld: A Fast Object-Centric World Model for Robot Learning",
-   "day": "2026-12-19",
-   "ids": {
-    "arxiv": "2612.32619"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32619",
-    "https://slotworld.github.io/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate…",
-   "x_post": null
-  },
-  "paper-2612.32655": {
-   "clue": "Paper with code or project page",
-   "company": "A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies",
-   "day": "2026-12-19",
-   "ids": {
-    "arxiv": "2612.32655"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32655",
-    "https://a2vla.github.io/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Vision-Language-Action (VLA) policies allow for robot manipulation using natural-language instructions and visual observations. However, ambiguous instructions may not provide the needed task information, making multiple objects plausible as manipulation targets. In this paper…",
-   "x_post": null
-  },
-  "paper-2612.32781": {
-   "clue": "Paper with code or project page",
-   "company": "ChangeJEPA: Learning and Planning in the Space of Changes",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.32781"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.32781",
-    "https://github.com/1e12Leon/ChangeJEPA"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for…",
-   "x_post": null
-  },
-  "paper-2612.33147": {
-   "clue": "Paper with code or project page",
-   "company": "An Open-Source Simulator of Random Noise Attacks on Velodyne VLP-16 and VLP-32C LiDARs",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33147"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33147",
-    "https://github.com/ngtroku/lidar_rnoise_sim"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "LiDAR is vulnerable to spoofing attacks in which an adversary overwrites measurements with external laser pulses. Among them, the random noise attack is applicable to a wide range of LiDAR models. However, countermeasures are difficult to evaluate on a common basis: real…",
-   "x_post": null
-  },
-  "paper-2612.33252": {
-   "clue": "Paper with code or project page",
-   "company": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33252"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33252",
-    "https://gepetto.github.io/robot-motion/certified-sysid/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes…",
-   "x_post": null
-  },
-  "paper-2612.33284": {
-   "clue": "Paper with code or project page",
-   "company": "Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33284"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33284",
-    "https://github.com/PoirotJin/Lagrange"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "GPU-parallel physics engines accelerate robot reinforcement learning by stepping thousands of environments in lockstep inside a single compiled execution graph. However, this design assumes a static scene topology and a fixed shared contact pool across all parallel worlds. When…",
-   "x_post": null
-  },
-  "paper-2612.33360": {
-   "clue": "Paper with code or project page",
-   "company": "OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33360"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33360",
-    "https://github.com/kafeiyin00/OmniCone"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "We present OmniCone, a framework for omnidirectional flight on small aerial robots. A single compact panoramic free-space field supports local guidance, trajectory generation, and verification. For each angular cone, an ordinal survival function estimates the probability that…",
-   "x_post": null
-  },
-  "paper-2612.33436": {
-   "clue": "Paper with code or project page",
-   "company": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33436"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33436",
-    "https://sii-liulab.github.io/Demo2Eval/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance. While recent advances in real-to-sim reconstruction have narrowed visual and physical gaps between simulation and reality, faithfully reproducing how robots…",
-   "x_post": null
-  },
-  "paper-2612.33569": {
-   "clue": "Paper with code or project page",
-   "company": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33569"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.33569",
-    "https://github.com/YS-IMTech/EmbodiedStudio",
-    "https://arxiv.org/abs/2612.33569",
-    "https://ys-imtech.github.io/projects/EmbodiedStudio/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation…",
-   "x_post": null
-  },
-  "paper-2612.33748": {
-   "clue": "Paper with code or project page",
-   "company": "Parallel Disassembly Planning via Lazy Multi-Heuristic Search",
-   "day": "2026-12-20",
-   "ids": {
-    "arxiv": "2612.33748"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33748",
-    "https://parallel-disassembly-planning.github.io"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Computing collision-free assembly orders and motions from a 3D CAD model is a foundational problem across autonomous robotic assembly, design verification, and manufacturing process planning. Despite its importance, existing approaches to this joint combinatorial and geometric…",
-   "x_post": null
-  },
-  "paper-2612.33800": {
-   "clue": "Paper with code or project page",
-   "company": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.33800"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.33800",
-    "https://umass-embodied-agi.github.io/PRIME/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds…",
+   "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy…",
+   "votes": 31,
    "x_post": null
   },
   "paper-2612.34071": {
@@ -1102,108 +746,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the…",
-   "x_post": null
-  },
-  "paper-2612.34336": {
-   "clue": "Paper with code or project page",
-   "company": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34336"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34336",
-    "https://github.com/peacelwh/StateVLA"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Recent advances in Vision-Language-Action (VLA) models have enabled robotic agents to integrate multimodal understanding with precise action execution. However, existing 3D VLA models rarely preserve metric geometry throughout policy inference. Point clouds serve mainly to…",
-   "x_post": null
-  },
-  "paper-2612.34384": {
-   "clue": "Paper with code or project page",
-   "company": "AfterImage: Object-Grounded Attention for Vision-Language-Action Policies",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34384"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34384",
-    "https://cyanhaze.github.io/projects/AfterImage/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Vision-language-action policies rely on positional encoding both to construct visual representations and to retrieve visual evidence for control. We uncover a cross-modal positional asymmetry in these two processes. Removing rotary position embeddings from image queries and…",
-   "x_post": null
-  },
-  "paper-2612.34399": {
-   "clue": "Paper with code or project page",
-   "company": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34399"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34399",
-    "https://cidautai.github.io/MEIGA"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to…",
-   "x_post": null
-  },
-  "paper-2612.34418": {
-   "clue": "Paper with code or project page",
-   "company": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34418"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34418",
-    "https://linzheyu1298.github.io/QH_Align_Project_Page/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Selecting a pretrained vision-language-action (VLA) base for a new deployment typically requires costly adaptation and closed-loop evaluation. Public rankings provide useful but incomplete evidence, as model ordering may change across settings and some candidates lack external…",
-   "x_post": null
-  },
-  "paper-2612.34431": {
-   "clue": "Paper with code or project page",
-   "company": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34431"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34431",
-    "https://github.com/unisis-lab/unisis"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, validation, and deployment. A robotics pipeline can run to completion while recording actions that the environment never…",
-   "x_post": null
-  },
-  "paper-2612.34555": {
-   "clue": "Paper with code or project page",
-   "company": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34555"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.34555",
-    "https://yeelou.github.io/MirrorMan-web"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors…",
+   "votes": 33,
    "x_post": null
   },
   "parallaxspace": {
@@ -1218,6 +761,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Builds complete satellite constellations for governments and businesses that lack the in-house skills to do it.",
+   "votes": null,
    "x_post": null
   },
   "persimlabs": {
@@ -1235,6 +779,7 @@
    "quote": "Today, @PersimLabs is coming out of stealth. We’ve built the most precise human-to-simulation engine, and as a result, can perform highly dexterous tasks including playing piano, pipetting, and screwing in a lightbulb. A few months ago, we started with a vision to bring…",
    "section": "launched",
    "summary": "Teaches robots fine hand skills by watching ordinary videos of people.",
+   "votes": null,
    "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
   },
   "phaserobotics": {
@@ -1252,6 +797,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes the small, precise motors that move robot fingers.",
+   "votes": null,
    "x_post": null
   },
   "proception": {
@@ -1270,6 +816,7 @@
    "quote": "Five months ago, we shipped our first ProHands. The #1 question since: \"Love the hands. Can we get them on a robot?\" Meet Pro-1. A two-armed robot built around what matters most: the hands.",
    "section": "launched",
    "summary": "Sells a two-armed robot built around its own human-like hands.",
+   "votes": null,
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
   },
   "reflectionrobotics": {
@@ -1286,6 +833,7 @@
    "quote": "",
    "section": "launched",
    "summary": "Teaches the robot arms factories already own a new assembly job from one demonstration.",
+   "votes": null,
    "x_post": null
   },
   "rhemlabs": {
@@ -1303,6 +851,7 @@
    "quote": "Companies are selling human labor disguised as robots. Meet Rhosie, the world's first autonomous care robot. If a human ever pilots Rhosie, she's yours for free.",
    "section": "launched",
    "summary": "Developing Rhosie, a two-armed home care robot that runs without a remote operator.",
+   "votes": null,
    "x_post": "https://x.com/jacobshenn/status/2127447642456371452"
   },
   "round-astrmintelligencelabs": {
@@ -1317,6 +866,22 @@
    "quote": "",
    "section": "money",
    "summary": "Software that links the Indian military's sensors, drones and command systems into one shared picture.",
+   "votes": null,
+   "x_post": null
+  },
+  "round-cyranai": {
+   "clue": "Found by Claude's web search",
+   "company": "CYRAN AI",
+   "day": "2026-11-25",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Makes AI for defence and industry that works on site without an internet connection.",
+   "votes": null,
    "x_post": null
   },
   "round-dynolt": {
@@ -1331,6 +896,24 @@
    "quote": "",
    "section": "money",
    "summary": "Power electronics, including electric vehicle chargers, designed and made in India.",
+   "votes": null,
+   "x_post": null
+  },
+  "round-epicurerobotics": {
+   "clue": "Found by Claude's web search",
+   "company": "Epicure Robotics",
+   "day": "2026-12-21",
+   "ids": {
+    "domain": "epicurerobotics.com"
+   },
+   "links": [
+    "https://www.newskart.com/epicure-robotics-raises-us1-million-to-scale-automated-smoothie-kiosks/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Makes robot kiosks that blend smoothies and protein shakes in offices.",
+   "votes": null,
    "x_post": null
   },
   "round-mecka": {
@@ -1348,6 +931,7 @@
    "quote": "Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever…",
    "section": "money",
    "summary": "Records people doing everyday tasks and sells the data to train robots.",
+   "votes": null,
    "x_post": "https://x.com/joshavata/status/2130358491034554688"
   },
   "round-nabhdrishtiaerospace": {
@@ -1362,6 +946,7 @@
    "quote": "",
    "section": "money",
    "summary": "Small jet engines for uncrewed aircraft, designed and built in India.",
+   "votes": null,
    "x_post": null
   },
   "round-nuvacore": {
@@ -1378,6 +963,7 @@
    "quote": "Today we're sharing that NUVACORE is finalizing a Series A of over $200M, valuing the company in excess of $2.2B upon closing, to build next-gen CPU technology for the agentic AI era. Grateful to @coatuemgmt for leading the round and @arm for their planned investment.",
    "section": "money",
    "summary": "Designing a new main computer processor built for AI agents.",
+   "votes": null,
    "x_post": "https://x.com/NUVACOREAI/status/2127387663217074234"
   },
   "round-primeminute": {
@@ -1394,6 +980,7 @@
    "quote": "",
    "section": "money",
    "summary": "Self-steering water canisters dropped from aircraft to put out wildfires while they are small.",
+   "votes": null,
    "x_post": null
   },
   "round-spacerelays": {
@@ -1408,6 +995,7 @@
    "quote": "",
    "section": "money",
    "summary": "Small laser communication units that move data quickly to and from satellites.",
+   "votes": null,
    "x_post": null
   },
   "round-terrafirma": {
@@ -1425,6 +1013,7 @@
    "quote": "Today, TerraFirma is announcing a $290M Series B at a $2.9B valuation, led by @felicis. This is not a science experiment. Robotic construction is already working at scale: - 80+ robotic machines deployed, with 100+ more on the way - 18+ contracts completed or underway across…",
    "section": "money",
    "summary": "Digs and moves earth on building sites with robot-driven machines.",
+   "votes": null,
    "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
   },
   "round-unmannd": {
@@ -1439,6 +1028,7 @@
    "quote": "",
    "section": "money",
    "summary": "Heavy-duty drones that carry supplies, and self-flying systems for military logistics and security.",
+   "votes": null,
    "x_post": null
   },
   "round-vyomic": {
@@ -1453,6 +1043,7 @@
    "quote": "",
    "section": "money",
    "summary": "Building Indian satellites in low orbit to provide location and timing signals independently of GPS.",
+   "votes": null,
    "x_post": null
   },
   "round-worldmechanics": {
@@ -1468,6 +1059,7 @@
    "quote": "",
    "section": "money",
    "summary": "Shows why a robot's AI makes the decisions it does.",
+   "votes": null,
    "x_post": null
   },
   "se3labs": {
@@ -1486,6 +1078,7 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Tests robot makers' software on real robots and turns the failures into new training data.",
+   "votes": null,
    "x_post": null
   },
   "tensorworld": {
@@ -1503,6 +1096,7 @@
    "quote": "Introducing TensorOrbit, an end-to-end AI world simulator with world-leading physical fidelity. Given a photo of a scene and a robot’s gripper trajectory, TensorOrbit predicts how objects move, deform, or slip as the robot interacts with them. For the first time, an AI world…",
    "section": "launched",
    "summary": "Simulates how objects move when a robot touches them, so robots can practise in software.",
+   "votes": null,
    "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411"
   },
   "vernerobotics": {
@@ -1520,16 +1114,36 @@
    "quote": "Meet Ardan, a robot built for the work that keeps businesses running. Designed to feel welcome everywhere that work happens. A robot you’ll want to hug.",
    "section": "launched",
    "summary": "Makes Ardan, a wheeled two-armed work robot that learns tasks from workers' demonstrations.",
+   "votes": null,
    "x_post": "https://x.com/VerneRobotics/status/2127417389834740215"
+  },
+  "voltwing": {
+   "clue": "Found by Claude's web search",
+   "company": "Voltwing",
+   "day": "2026-12-16",
+   "ids": {
+    "domain": "voltwing.com"
+   },
+   "links": [
+    "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes battery packs in the US for small military drones.",
+   "votes": null,
+   "x_post": null
   }
  },
  "date": "2026-12-22",
  "raised_recently": [
+  "Epicure Robotics",
   "Minoic Intelligence",
   "Aktoria Robotics",
   "Dynolt",
   "Persim Labs",
   "SpaceRelays",
+  "Voltwing",
   "Lore Space",
   "VyomIC",
   "ASTRM Intelligence Labs",
@@ -1544,6 +1158,8 @@
   "TerraFirma",
   "NUVACORE",
   "Lute",
+  "Abstract",
+  "CYRAN AI",
   "Embo"
  ]
 }
