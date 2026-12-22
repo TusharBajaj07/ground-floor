@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-22",
+ "searches": [
+  "\"today we're launching\" robot startup December 2026",
+  "Bengaluru startup comes out of stealth hardware December 2026",
+  "IIT Bombay OR IIT Delhi OR IIT Kanpur spinout unveils first product December 2026",
+  "Hyderabad startup first demo drone OR satellite OR chip December 2026",
+  "India pre-seed robotics OR semiconductor startup raises December 2026",
+  "\"excited to introduce\" our first machine out of stealth factory (linkedin.com)",
+  "introducing our robot, now taking preorders (x.com, youtube.com)",
+  "space hardware startup launches out of stealth this week December 2026",
+  "stealth December 2026 sensors OR motors OR power electronics for robots",
+  "robotics OR drone OR space seed this week (entrackr.com, inc42.com, yourstory.com)",
+  "YC Winter 2027 launch robot OR drone OR chip December 2026",
+  "tiny startup debuts humanoid robot December 2026 Europe OR Korea",
+  "Mumbai OR Delhi OR Ahmedabad OR Chennai startup unveils indigenous robot December 2026",
+  "defense drone startup emerges from stealth December 15-21 2026",
+  "startup unveils first battery cell OR chip prototype out of stealth December 2026",
+  "SEMICON 2.0 December 2026 startup unveils first chip"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Voltwing",
+   "section": "launched",
+   "card": null,
+   "what": "Makes battery packs in the US for small military drones.",
+   "why": "Raised $1.5M in seed money and has begun shipping packs to defence contractors; spun out of battery materials firm Eonix.",
+   "published_at": "2026-12-16",
+   "website": "https://voltwing.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$1.5M",
+    "round_type": "Seed",
+    "lead": null
+   },
+   "people": [
+    {
+     "name": "Don DeRosa",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
+    "https://dronexl.co/2026/12/16/voltwing-battery-factory-knoxville-defense-drones/",
+    "https://www.teknovation.biz/eonix-spins-out-voltwing-opens-11000-square-foot-drone-battery-factory-in-knoxville/"
+   ]
+  },
+  {
+   "company": "Abstract",
+   "section": "launched",
+   "card": null,
+   "what": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
+   "why": "Raised $2.5M from HF0 and others; its website names NVIDIA, 1X and Innate among customers.",
+   "published_at": "2026-11-25",
+   "website": "https://abstract.inc",
+   "x_post": null,
+   "country": null,
+   "raised": {
+    "amount": "$2.5M",
+    "round_type": null,
+    "lead": "HF0"
+   },
+   "people": [],
+   "evidence": [
+    "https://huggingnews.com/startups/abstract-raises-25m-to-replace-onboard-robot-gpus-with-cloud-ai-fecdfebb",
+    "https://abstract.inc/"
+   ]
+  },
+  {
+   "company": "Epicure Robotics",
+   "section": "money",
+   "card": null,
+   "what": "Makes robot kiosks that blend smoothies and protein shakes in offices.",
+   "why": "Raised $1M led by Anicut Capital; its kiosks have been running since March 2025.",
+   "published_at": "2026-12-21",
+   "website": "https://epicurerobotics.com",
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "$1M",
+    "round_type": "Pre-seed",
+    "lead": "Anicut Capital"
+   },
+   "people": [
+    {
+     "name": "Aditya Mehta",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Gokulraj K.S.",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.newskart.com/epicure-robotics-raises-us1-million-to-scale-automated-smoothie-kiosks/",
+    "https://india.entrepreneur.com/business-news/epicure-robotics-raises-usd-1-mn-from-anicut-capital-and-capital-a",
+    "https://epicurerobotics.com"
+   ]
+  },
+  {
+   "company": "CYRAN AI",
+   "section": "money",
+   "card": null,
+   "what": "Makes AI for defence and industry that works on site without an internet connection.",
+   "why": "IIT Delhi spinout led by a professor there; its incubator reports about $5.4M from the Singularity Strategic Autonomy Fund.",
+   "published_at": "2026-11-25",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "$5.4M",
+    "round_type": null,
+    "lead": "Singularity Strategic Autonomy Fund"
+   },
+   "people": [
+    {
+     "name": "Manan Suri",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214",
+    "https://idrw.org/singularity-fund-invests-cyran-ai-iit-delhi-sovereign-defence-ai/"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Finova Motors",
+   "reason": "founded 2019"
+  },
+  {
+   "company": "Soaron Aerospace",
+   "reason": "founded 2019"
+  },
+  {
+   "company": "iHub Robotics",
+   "reason": "founded 2022"
+  },
+  {
+   "company": "Drogo Aerospace",
+   "reason": "established drone maker, already delivering to the Indian Army by June 2026"
+  },
+  {
+   "company": "HIRO Industries",
+   "reason": "showed its robot in September 2026, more than 30 days ago"
+  },
+  {
+   "company": "MOSart Semi",
+   "reason": "chip still being designed; engineering samples expected in 2028"
+  }
+ ]
+}
