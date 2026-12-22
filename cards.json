@@ -1,47 +1,5 @@
 [
  {
-  "clue": "Launch video on X",
-  "company": "Dreamscale Labs",
-  "country": null,
-  "day": "2026-12-21",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "launchvideo.com",
-    "source": "launchvideo",
-    "url": "https://www.launchvideo.com/directory/dreamscale-labs"
-   }
-  ],
-  "first_seen": "2026-12-23",
-  "headline": "Dreamscale Labs launched Dreamscale Partnership Program",
-  "id": "dreamscalelabs",
-  "ids": {
-   "x_status": "2135133527759114459"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "launch post or video"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: seed stage"
-  ],
-  "round": null,
-  "section": "launched",
-  "summary": "Early access to physical AI models via cloud fine-tuning and inference",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": "https://x.com/pentestduck/status/2135133527759114459"
- },
- {
   "clue": "Reported leaving stealth",
   "company": "KrateoSky",
   "country": "United States",
@@ -238,6 +196,106 @@
   "tracked_investor": null,
   "votes": null,
   "why": "Came out of stealth with $5.9M and says its system has already run equipment and quality checks at quarries.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Ardent",
+  "country": "United States",
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "newatlas.com",
+    "source": "agent",
+    "url": "https://newatlas.com/aircraft/ardent-p1-hybrid-vtol-cargo-drone-first-hover"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Is building a pilotless aircraft that takes off like a drone and flies like a plane.",
+  "id": "ardent",
+  "ids": {
+   "domain": "flyardent.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Kip Mock",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $6.6M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Sep 2026",
+   "Evidence: raised $6.6M"
+  ],
+  "round": {
+   "amount": "$6.6M",
+   "company": "Ardent",
+   "lead": "Riot Ventures",
+   "round_type": "Pre-seed"
+  },
+  "section": "launched",
+  "summary": "Is building a pilotless aircraft that takes off like a drone and flies like a plane.",
+  "topics": [
+   "Drones"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It first hovered a full-size prototype on 17 December, which it says it built in 82 days for $330,000.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Droneforce",
+  "country": "United States",
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "einpresswire.com",
+    "source": "agent",
+    "url": "https://www.einpresswire.com/article/962594977/droneforce-launches-novel-long-range-drone-designed-for-affordable-mass-manufacture"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Makes long-range drones with wings for government and business jobs, such as inspecting pipelines and power lines.",
+  "id": "droneforce",
+  "ids": {
+   "domain": "droneforce.si"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Will Lovis",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Oct 2026"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Makes long-range drones with wings for government and business jobs, such as inspecting pipelines and power lines.",
+  "topics": [
+   "Drones"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Orders are open with first deliveries planned for early 2027; the company says it built three drone designs in nine months.",
   "x_post": null
  },
  {
@@ -1721,6 +1779,56 @@
  },
  {
   "clue": "Shared robotics data on Hugging Face",
+  "company": "Aulë Labs Inc.",
+  "country": null,
+  "day": "2026-12-22",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/api/organizations/Embodal/overview"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/Embodal/egocentric-sample"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Sells first-person video of tradespeople doing paid jobs, to teach humanoid robots. Trades as Embodal.",
+  "id": "aulëlabs",
+  "ids": {
+   "hf": "embodal"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "public dataset or model",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Dec 2026",
+   "Evidence: public dataset or model, seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Sells first-person video of tradespeople doing paid jobs, to teach humanoid robots. Trades as Embodal.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It records real jobs with consent from workers and households, and has put out a three-hour sample; funding: none found.",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
   "country": "China",
   "day": "2026-12-21",
@@ -1882,6 +1990,306 @@
   "x_post": null
  },
  {
+  "clue": "New GitHub account",
+  "company": "Lerrem",
+  "country": "China",
+  "day": "2026-12-09",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "lerrem.com",
+    "source": "agent",
+    "url": "https://lerrem.com"
+   },
+   {
+    "checked": true,
+    "label": "GitHub",
+    "source": "github",
+    "url": "https://github.com/lerrem-robotics"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Offers massages given by a robot arm with a hand-like tool, to people who book a session.",
+  "id": "lerrem",
+  "ids": {
+   "domain": "lerrem.com",
+   "github": "lerrem-robotics"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: GitHub account opened Dec 2026",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Offers massages given by a robot arm with a hand-like tool, to people who book a session.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "The company, based in Shenzhen, is already inviting people to book hour-long sessions; funding: none found.",
+  "x_post": null
+ },
+ {
+  "clue": "New GitHub account",
+  "company": "Min Robotics",
+  "country": "Spain",
+  "day": "2026-12-09",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "minrobotics.ai",
+    "source": "agent",
+    "url": "https://www.minrobotics.ai"
+   },
+   {
+    "checked": true,
+    "label": "GitHub",
+    "source": "github",
+    "url": "https://github.com/MinRobotics"
+   },
+   {
+    "checked": true,
+    "label": "Website",
+    "source": "github",
+    "url": "https://minrobotics.ai"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Makes small robot kits that hobbyists and builders can program to try out robot AI.",
+  "id": "minrobotics",
+  "ids": {
+   "domain": "minrobotics.ai",
+   "github": "minrobotics"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Feb 2026, GitHub account opened Dec 2026",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Makes small robot kits that hobbyists and builders can program to try out robot AI.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Its first robot, Min0, runs AI on the machine itself; prices and funding: none found.",
+  "x_post": null
+ },
+ {
+  "clue": "New GitHub account",
+  "company": "Graydyne",
+  "country": "United States",
+  "day": "2026-12-05",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "graydyne.com",
+    "source": "agent",
+    "url": "https://graydyne.com"
+   },
+   {
+    "checked": true,
+    "label": "GitHub",
+    "source": "github",
+    "url": "https://github.com/Graydyne"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Is designing precision robot parts to be made in the United States, starting with a sensor that feels force.",
+  "id": "graydyne",
+  "ids": {
+   "domain": "graydyne.com",
+   "github": "graydyne"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Nov 2026, GitHub account opened Dec 2026",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Is designing precision robot parts to be made in the United States, starting with a sensor that feels force.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It estimates the sensor costs about $5,000 from Western suppliers against $600 from Chinese ones; customers: none found.",
+  "x_post": null
+ },
+ {
+  "clue": "Hiring early staff",
+  "company": "Somana",
+  "country": "United States",
+  "day": "2026-12-03",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "news.ycombinator.com",
+    "source": "agent",
+    "url": "https://news.ycombinator.com/item?id=50748914"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Builds custom robots and machines that work in the factories of very large companies.",
+  "id": "somana",
+  "ids": {
+   "domain": "somana.tech"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: says it is early in its hiring post",
+   "Evidence: seen in two independent places",
+   "Sources are probably about the same company (same name, checked by Claude)"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Builds custom robots and machines that work in the factories of very large companies.",
+  "topics": [
+   "Manufacturing",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It says it has several live customers and an eight-figure fundraise it has not yet announced.",
+  "x_post": null
+ },
+ {
+  "clue": "Hiring early staff",
+  "company": "Robo OI",
+  "country": "United States",
+  "day": "2026-12-02",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "robooi.bio",
+    "source": "agent",
+    "url": "https://robooi.bio"
+   },
+   {
+    "checked": true,
+    "label": "Hacker News hiring thread",
+    "source": "hiring",
+    "url": "https://news.ycombinator.com/item?id=50723980"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Is testing whether lab-grown human brain cells can help teach robots new tasks with less trial and error.",
+  "id": "robooi",
+  "ids": {
+   "domain": "robooi.bio"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: says it is early in its hiring post",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Is testing whether lab-grown human brain cells can help teach robots new tasks with less trial and error.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It has run its method on real cell cultures but has not yet shown that robots learn faster.",
+  "x_post": null
+ },
+ {
+  "clue": "New GitHub account",
+  "company": "PlaceAuth Technologies",
+  "country": null,
+  "day": "2026-11-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "placeauth.com",
+    "source": "agent",
+    "url": "https://placeauth.com"
+   },
+   {
+    "checked": true,
+    "label": "GitHub",
+    "source": "github",
+    "url": "https://github.com/placeauth-technologies"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
+  "id": "placeauthtechnologies",
+  "ids": {
+   "domain": "placeauth.com",
+   "github": "placeauth-technologies"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: GitHub account opened Nov 2026",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It has a working early version with a public demo; customers: none found.",
+  "x_post": null
+ },
+ {
   "clue": "US fundraise filing",
   "company": "Cleanslate Robotics, Inc.",
   "country": "United States",
@@ -2013,6 +2421,85 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Keep Moving, Robot",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.35234"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/SuhZhang/AsyncRUA"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.35234"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://suhzhang.github.io/AsyncRUA/"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
+  "id": "paper-2612.35234",
+  "ids": {
+   "arxiv": "2612.35234"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Shihua Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhenxiong Tan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xinchao Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From National University of Singapore",
+   "Evidence: paper, public code, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 40,
+  "why": "A National University of Singapore lab reports tasks up to 1.45 times faster in simulation, with similar success.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
   "country": null,
   "day": "2026-12-21",
@@ -2069,84 +2556,6 @@
   ],
   "tracked_investor": null,
   "votes": 15,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Keep Moving, Robot",
-  "country": null,
-  "day": "2026-12-21",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.35234"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/SuhZhang/AsyncRUA"
-   },
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.35234"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://suhzhang.github.io/AsyncRUA/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Keep Moving, Robot",
-  "id": "paper-2612.35234",
-  "ids": {
-   "arxiv": "2612.35234"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Shihua Zhang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zhenxiong Tan",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xinchao Wang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper",
-   "public code"
-  ],
-  "quote": "",
-  "reasons": [
-   "From National University of Singapore",
-   "Evidence: paper, public code"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 40,
   "why": "",
   "x_post": null
  },
@@ -4681,6 +5090,67 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "country": null,
+  "day": "2026-12-18",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.31362"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
+  "id": "paper-2612.31362",
+  "ids": {
+   "arxiv": "2612.31362"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Shengqiong Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yu Zhao",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 29,
+  "why": "A large group of university and industry researchers maps the gaps left before robots and headsets can rely on it.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
   "country": null,
   "day": "2026-12-18",
@@ -5015,66 +5485,6 @@
   ],
   "tracked_investor": null,
   "votes": 1,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-  "country": null,
-  "day": "2026-12-18",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.31362"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
-   }
-  ],
-  "first_seen": "2026-12-23",
-  "headline": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-  "id": "paper-2612.31362",
-  "ids": {
-   "arxiv": "2612.31362"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [
-   {
-    "name": "Shengqiong Wu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yu Zhao",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 29,
   "why": "",
   "x_post": null
  },
@@ -10510,6 +10920,67 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+  "country": null,
+  "day": "2026-12-11",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.18627"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://lento-1.github.io"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "headline": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
+  "id": "paper-2612.18627",
+  "ids": {
+   "arxiv": "2612.18627"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yixian Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yi Nie",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From RLinf",
+   "Evidence: paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 60,
+  "why": "Researchers from Tsinghua University and two companies published it openly, so robots may not need big paid AI services.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
   "country": null,
   "day": "2026-12-11",
@@ -10679,66 +11150,6 @@
   ],
   "tracked_investor": null,
   "votes": 17,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-  "country": null,
-  "day": "2026-12-11",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.18627"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://lento-1.github.io"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-  "id": "paper-2612.18627",
-  "ids": {
-   "arxiv": "2612.18627"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Yixian Zhang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yi Nie",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From RLinf",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 60,
   "why": "",
   "x_post": null
  },
@@ -20554,6 +20965,59 @@
   "tracked_investor": null,
   "votes": null,
   "why": "Raised $1M led by Anicut Capital; its kiosks have been running since March 2025.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Ardent",
+  "country": "United States",
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "newatlas.com",
+    "source": "agent",
+    "url": "https://newatlas.com/aircraft/ardent-p1-hybrid-vtol-cargo-drone-first-hover"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "headline": "Is building a pilotless aircraft that takes off like a drone and flies like a plane.",
+  "id": "round-ardent",
+  "ids": {
+   "domain": "flyardent.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Kip Mock",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [
+   "raised $6.6M"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: raised $6.6M"
+  ],
+  "round": {
+   "amount": "$6.6M",
+   "company": "Ardent",
+   "lead": "Riot Ventures",
+   "round_type": "Pre-seed"
+  },
+  "section": "money",
+  "summary": "Is building a pilotless aircraft that takes off like a drone and flies like a plane.",
+  "topics": [
+   "Drones"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It first hovered a full-size prototype on 17 December, which it says it built in 82 days for $330,000.",
   "x_post": null
  },
  {
