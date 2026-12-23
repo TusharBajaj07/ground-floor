@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-23",
+ "searches": [
+  "robotics startup emerges from stealth December 21 2026",
+  "India startup unveils first drone OR robot December 2026 founders pre-seed Hyderabad OR Mumbai OR Delhi",
+  "\"now taking orders\" OR \"our first robot\" startup December 2026 humanoid OR robot hand launch",
+  "satellite OR space hardware startup out of stealth December 2026 first product seed",
+  "battery OR machine tools OR factory automation startup launches out of stealth December 2026",
+  "IIT OR IISc spinout December 2026 raises pre-seed robot OR chip OR drone Bengaluru",
+  "\"excited to share what we've been building\" robotics December 2026",
+  "YC launch December 2026 factory robot OR robot training data startup",
+  "chip startup comes out of stealth December 2026 AI chip for robots OR drones",
+  "\"introducing\" robot hand OR tactile sensor startup December 2026 launch",
+  "\"out of stealth\" robot OR drone December 2026 (linkedin.com, x.com, youtube.com)",
+  "India \"we left our jobs\" OR \"today we're launching\" robot Bengaluru Pune (linkedin.com, x.com, youtube.com)",
+  "Pixxel OR Skyroot alumni new hardware startup December 2026",
+  "left Tesla Optimus OR Agility Robotics OR Skydio to found new robotics company December 2026",
+  "\"founding mechanical engineer\" robotics stealth startup job December 2026",
+  "new spinout December 2026 university robot company ETH OR Oxford OR IIT Bombay OR IIT Kanpur",
+  "December 2026 incubator cohort robotics drone startups India SINE OR FSID IISc OR iHub Drishti",
+  "Show HN OR Launch HN December 2026 robot company",
+  "drone OR spacetech OR robotics startup raises seed round December 22 2026",
+  "entrackr December 2026 pre-seed drone OR robot OR spacetech OR chip startup India"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Sable Robotics",
+   "section": "launched",
+   "card": null,
+   "what": "Sells robot arms that run the machines small factories already own, pressing buttons and moving parts.",
+   "why": "It says setup takes days, so idle machines can keep working overnight; founder Dillon Johnson was at MIT and Apple.",
+   "published_at": "2026-11-30",
+   "website": "https://sablerobotics.ai",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Dillon Johnson",
+     "role": null,
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://mgmtboston.com/news/sable-robotics-launches-robot-arms-existing-factory-machines-2026-11-30",
+    "https://sablerobotics.ai/"
+   ]
+  },
+  {
+   "company": "Terrion",
+   "section": "launched",
+   "card": null,
+   "what": "Turns American coal into synthetic graphite, a material used in batteries and defence equipment.",
+   "why": "It came out of stealth with a $16.5M US Department of War agreement to make test batches and install a furnace.",
+   "published_at": "2026-12-16",
+   "website": "https://terrion.io",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$13.25M",
+    "round_type": "Seed",
+    "lead": null
+   },
+   "people": [
+    {
+     "name": "Dustin Berra",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Peter Pappano",
+     "role": "Chief Technology Officer",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://finance.yahoo.com/technology/articles/terrion-emerges-stealth-13-25m-130000368.html",
+    "https://terrion.io"
+   ]
+  },
+  {
+   "company": "Hyflex Mobility",
+   "section": "launched",
+   "card": null,
+   "what": "Makes engines for drones that need to stay in the air for a long time.",
+   "why": "A company from the Indian Institute of Science, it showed its first engine after 18 months of quiet work.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": null,
+   "people": [
+    {
+     "name": "Ravikrishna",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Prasad Boggavarapu",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.indiandefensenews.in/2026/11/hyflex-mobility-unveils-indigenous-hm.html",
+    "https://idrw.org/hyflex-mobility-hm-170-boxer-engine-hybrid-uav-power-units/",
+    "https://www.iisc.ac.in/events/iisc-based-startup-receives-gok-elevate-2024-grant/"
+   ]
+  },
+  {
+   "company": "Zero Industries",
+   "section": "money",
+   "card": null,
+   "what": "Makes a camera-based system that lets military drones find their way when satellite positioning is jammed.",
+   "why": "It says it already works with Airbus and the French and Singapore armies.",
+   "published_at": "2026-12-02",
+   "website": "https://www.zeroindustries.eu",
+   "x_post": null,
+   "country": "France",
+   "raised": {
+    "amount": "€3.2M",
+    "round_type": "Seed",
+    "lead": "Expeditions"
+   },
+   "people": [
+    {
+     "name": "Frederico Baptista",
+     "role": "Founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Álvaro Patrício",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "João Silva",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://itbrief.co.uk/story/zero-industries-raises-3-2-million-for-gps-free-drones",
+    "https://www.portugalglobal.pt/en/news/2026/dezembro/zero-industries-develops-gps-free-navigation-for-drones/",
+    "https://www.zeroindustries.eu/"
+   ]
+  },
+  {
+   "company": "Drakon Defense",
+   "section": "about_to_launch",
+   "card": "drakondefense",
+   "what": "Makes security software that stops outsiders taking over fleets of drones.",
+   "why": "Its first part, which manages the drones' digital keys, is built and tested in simulation; a first pilot comes later.",
+   "published_at": "2026-12-05",
+   "website": "https://drakondefense.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://github.com/drakondefense",
+    "https://drakondefense.com"
+   ]
+  },
+  {
+   "company": "Soryon",
+   "section": "about_to_launch",
+   "card": "soryon",
+   "what": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
+   "why": "Set up in Genoa in September 2026 by a team of robotics engineers, it won a regional start-up prize; pilot due 2027.",
+   "published_at": "2026-11-25",
+   "website": "https://soryon.com",
+   "x_post": null,
+   "country": "Italy",
+   "raised": null,
+   "people": [
+    {
+     "name": "Marco Macchia",
+     "role": "CEO",
+     "url": null
+    },
+    {
+     "name": "Andrea Manera",
+     "role": "CTO",
+     "url": null
+    },
+    {
+     "name": "Samuele Pedrazzi",
+     "role": "COO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://github.com/Soryon-hq",
+    "https://soryon.com"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Theseus Robotics",
+   "reason": "launched 7 Nov 2026"
+  },
+  {
+   "company": "Silica",
+   "reason": "launched 30 Oct 2026"
+  },
+  {
+   "company": "Minerva Humanoids",
+   "reason": "launched 6 Oct 2026"
+  },
+  {
+   "company": "Reimagine Robotics",
+   "reason": "launched 3 Aug 2026"
+  }
+ ]
+}
