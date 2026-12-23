@@ -20,6 +20,14 @@
    "CaCarbot": {
     "named": false
    },
+   "CitySync-Tech": {
+    "named": true,
+    "registered": null
+   },
+   "EDIHCorsica-ai": {
+    "named": true,
+    "registered": "2021-04-09"
+   },
    "Edge-Robotics-Studio": {
     "named": true,
     "registered": "2025-07-01"
@@ -36,9 +44,20 @@
     "named": true,
     "registered": "2026-07-22"
    },
+   "OrbitNetworks": {
+    "named": false
+   },
+   "RoboGoGoGo": {
+    "named": true,
+    "registered": "2026-12-02"
+   },
    "RoboLacyTech": {
     "named": true,
     "registered": "2026-11-24"
+   },
+   "Soryon-hq": {
+    "named": true,
+    "registered": "2025-10-13"
    },
    "VECTIN-Robotics": {
     "named": true,
@@ -55,6 +74,10 @@
    "bruhosai": {
     "named": true,
     "registered": "2026-09-16"
+   },
+   "drakondefense": {
+    "named": true,
+    "registered": "2026-01-10"
    },
    "duckomo": {
     "named": true,
@@ -101,6 +124,10 @@
    },
    "sorawresearch": {
     "named": false
+   },
+   "stochasticrobots": {
+    "named": true,
+    "registered": "2026-12-19"
    }
   }
  },
@@ -231,7 +258,7 @@
    "2612.07966": 18,
    "2612.07980": 6,
    "2612.07985": 7,
-   "2612.08887": 4,
+   "2612.08887": 5,
    "2612.09104": 1,
    "2612.09384": 17,
    "2612.09718": 26,
@@ -265,7 +292,7 @@
    "2612.16918": 37,
    "2612.17072": 80,
    "2612.17132": 24,
-   "2612.17172": 101,
+   "2612.17172": 102,
    "2612.17324": 16,
    "2612.17346": 45,
    "2612.17541": 46,
@@ -312,20 +339,24 @@
    "2612.28983": 14,
    "2612.29037": 22,
    "2612.29072": 49,
-   "2612.29342": 33,
+   "2612.29342": 35,
    "2612.29393": 14,
    "2612.29867": 1,
+   "2612.30173": 15,
    "2612.30215": 6,
    "2612.30218": 1,
    "2612.31059": 1,
-   "2612.31362": 29,
+   "2612.31362": 34,
    "2612.33569": 8,
-   "2612.33998": 0,
-   "2612.34071": 37,
-   "2612.34622": 3,
-   "2612.35038": 7,
+   "2612.33998": 14,
+   "2612.34022": 1,
+   "2612.34071": 39,
+   "2612.34622": 6,
+   "2612.35038": 9,
    "2612.35146": 15,
-   "2612.35234": 40
+   "2612.35234": 41,
+   "2612.35514": 41,
+   "2612.36781": 11
   }
  },
  "hiring": {},
@@ -368,7 +399,9 @@
     "numUsers": 3
    },
    "Alan-physical": null,
+   "Alan123": null,
    "AlexLi0228": null,
+   "Algorineko": null,
    "AmangKaban": null,
    "Amazon-FAR": {
     "_id": "68d5924a76c6b4bfe8b4ab60",
@@ -655,6 +688,7 @@
     "numModels": 0,
     "numUsers": 2
    },
+   "LamportRobotics": null,
    "LanLanHuang": null,
    "Laplx": null,
    "Lebruhbruh": null,
@@ -715,6 +749,7 @@
     "numUsers": 4
    },
    "NguyenHuuChi": null,
+   "NoWayJose02": null,
    "Noir218": null,
    "OSMIA": null,
    "OlenaG": null,
@@ -767,6 +802,7 @@
     "numModels": 18,
     "numUsers": 3
    },
+   "Remy0903": null,
    "Renesas": {
     "_id": "65041f0a0fc2f04d85863f04",
     "fullname": "Renesas",
@@ -832,6 +868,7 @@
     "numModels": 1,
     "numUsers": 3
    },
+   "Sourish31": null,
    "Sta8is": null,
    "StanleyYang": null,
    "StellarEdge": null,
@@ -1058,6 +1095,14 @@
    "arno-mni": null,
    "augmentdata": null,
    "auriclee": null,
+   "autotrust": {
+    "_id": "6a31ea81cc111842ec613a4b",
+    "fullname": "AutoTrust AI Lab",
+    "numDatasets": 3,
+    "numFollowers": 3483,
+    "numModels": 20,
+    "numUsers": 5
+   },
    "averyzhao": null,
    "axiomrobotics": {
     "_id": "6aeb3e9bae88182c0f8a7cef",
@@ -1071,6 +1116,7 @@
    "bitZhou": null,
    "bling": null,
    "bluepanda": null,
+   "bofang1227": null,
    "boiniee": null,
    "borisww": null,
    "borueihuang": null,
@@ -1083,6 +1129,7 @@
     "numModels": 0,
     "numUsers": 1
    },
+   "bx6d": null,
    "cagataydev": null,
    "celeste12333": null,
    "chae1346": null,
@@ -1190,6 +1237,7 @@
     "numUsers": 1
    },
    "haldunbalim": null,
+   "handsomeYun": null,
    "happyharry2003": null,
    "helen9975": null,
    "helldweller": null,
@@ -1197,6 +1245,7 @@
    "hershel-robotics": null,
    "hiroshi-y": null,
    "hiwe0305": null,
+   "hjqffffffffff": null,
    "hooosberg": null,
    "hpcai-tech": {
     "_id": "622ef674cd9053c15ba577c3",
@@ -1361,6 +1410,7 @@
    "mastic-choi": null,
    "matheshpitchai": null,
    "matt0302": null,
+   "maxenceSUN": null,
    "maximellerbach": null,
    "meat000124": null,
    "mega-chen": null,
@@ -1660,6 +1710,7 @@
    "sumyyyyy": null,
    "sunnyrch": null,
    "swagatk": null,
+   "syt2004": null,
    "syun88": null,
    "taeyeonc": null,
    "taichi116": null,
@@ -1731,6 +1782,7 @@
     "numModels": 3,
     "numUsers": 3
    },
+   "vnilanthi": null,
    "vruga": null,
    "walawalagoose": null,
    "wangxun1010": null,

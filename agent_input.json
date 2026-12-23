@@ -145,6 +145,23 @@
    "votes": null,
    "x_post": null
   },
+  "autotrustailab": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "AutoTrust AI Lab",
+   "day": "2026-12-23",
+   "ids": {
+    "hf": "autotrust"
+   },
+   "links": [
+    "https://huggingface.co/datasets/autotrust/workshop-robot-tasks"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 2 robotics datasets, starting with “workshop robot tasks”.",
+   "votes": null,
+   "x_post": null
+  },
   "aviern": {
    "clue": "Launch post on X",
    "company": "Aviern",
@@ -667,7 +684,7 @@
    "quote": "",
    "section": "papers",
    "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
-   "votes": 101,
+   "votes": 102,
    "x_post": null
   },
   "paper-2612.18627": {
@@ -724,24 +741,6 @@
    "section": "papers",
    "summary": "A test of whether robots can cook alongside a real person.",
    "votes": 51,
-   "x_post": null
-  },
-  "paper-2612.28590": {
-   "clue": "Paper with code or project page",
-   "company": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.28590"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.28590",
-    "https://github.com/UNIA0735/roboforcing-code"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Software learned from videos of people and robots to predict, as video, what will happen after a given movement.",
-   "votes": 22,
    "x_post": null
   },
   "paper-2612.28817": {
@@ -817,7 +816,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A much smaller robot AI matched or beat far larger ones in tests and runs in real time on one gaming graphics card.",
-   "votes": 33,
+   "votes": 35,
    "x_post": null
   },
   "paper-2612.31362": {
@@ -835,7 +834,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
-   "votes": 29,
+   "votes": 34,
    "x_post": null
   },
   "paper-2612.34071": {
@@ -855,7 +854,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
-   "votes": 37,
+   "votes": 39,
    "x_post": null
   },
   "paper-2612.35234": {
@@ -875,7 +874,26 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
-   "votes": 40,
+   "votes": 41,
+   "x_post": null
+  },
+  "paper-2612.35514": {
+   "clue": "Paper with code or project page",
+   "company": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "day": "2026-12-21",
+   "ids": {
+    "arxiv": "2612.35514"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.35514",
+    "https://simon-agentic-humanoid.github.io/",
+    "https://arxiv.org/abs/2612.35514"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing…",
+   "votes": 41,
    "x_post": null
   },
   "parallaxspace": {
@@ -1096,6 +1114,21 @@
    "quote": "",
    "section": "money",
    "summary": "Builds robots that pick plastic and other rubbish out of food and garden waste before it is composted.",
+   "votes": null,
+   "x_post": null
+  },
+  "round-hocco": {
+   "clue": "Funding news",
+   "company": "Hocco",
+   "day": "2026-12-23",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Ice cream maker Hocco has raised Rs 460 crore (around $49.5 million) from Belgium-based investment firm Sofina, as it looks to scale its manufacturing and distribution network across India. The…",
    "votes": null,
    "x_post": null
   },
@@ -1352,6 +1385,7 @@
  },
  "date": "2026-12-23",
  "raised_recently": [
+  "Hocco",
   "Epicure Robotics",
   "Ardent",
   "Minoic Intelligence",
