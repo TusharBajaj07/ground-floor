@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-24",
+ "searches": [
+  "\"emerges from stealth\" robotics startup December 23 2026",
+  "\"introducing our first robot\" startup December 2026 founder launch video",
+  "Hyderabad OR Pune startup unveils first robot December 2026 founders",
+  "Mumbai OR Delhi deep tech startup launches first drone December 2026 pre-seed",
+  "IIT Madras OR IISc spinout launch December 2026 space OR semiconductor startup unveils",
+  "defence tech startup out of stealth December 2026 interceptor OR unmanned vessel seed founders",
+  "\"today we're launching\" robot hands OR motors OR robot data December 2026 (x.com, linkedin.com, youtube.com)",
+  "TechCrunch December 2026 robotics startup comes out of stealth seed this week",
+  "chip startup emerges from stealth December 22 2026 seed photonics OR processor",
+  "battery OR machine tool OR factory automation startup launches December 2026 first product seed announcement",
+  "Bengaluru startup emerges from stealth December 2026 robotics OR drone OR satellite raises",
+  "satellite startup out of stealth December 2026 pre-seed",
+  "entrackr December 2026 raises pre-seed OR seed robotics startup December 23",
+  "\"after months of building\" OR \"we left our jobs\" robot startup India December 2026 (linkedin.com, x.com, youtube.com)",
+  "\"founding engineer\" robotics stealth startup San Francisco posted December 2026",
+  "founding engineer drone OR robot startup India hiring December 2026",
+  "former Waymo OR Zoox OR Amazon Robotics engineers found new robot startup December 2026",
+  "December 2026 incubator intake India robotics startups IIT Delhi OR IIT Guwahati OR IIIT Hyderabad",
+  "Stealth Startup Spy December 2026 robotics founder left to start robot company",
+  "India drone startup raises pre-seed December 2026 IIT Kanpur OR IIT Bombay incubated",
+  "robotics startup raises seed December 22 2026 humanoid OR warehouse OR farm robot founded 2025",
+  "India space OR chip startup raises seed December 22 2026 Inc42",
+  "YC W27 OR F26 launch robotics December 2026",
+  "\"now taking orders\" new startup robot OR drone December 2026",
+  "India robotics startup first prototype unveiled December 2026 humanoid OR robot dog"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Autofac",
+   "section": "launched",
+   "card": null,
+   "what": "Builds an automated factory that makes metal piping for rockets, reactors and data centres.",
+   "why": "The CEO welded this piping at SpaceX and later worked at Tesla and Blue Origin; no confirmed customers yet, talks are under way.",
+   "published_at": "2026-12-17",
+   "website": null,
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$4.5M",
+    "round_type": "Seed",
+    "lead": "Root Ventures"
+   },
+   "people": [
+    {
+     "name": "Blake Mouser",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Patrick Manser",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+   ]
+  },
+  {
+   "company": "Hyperhands",
+   "section": "launched",
+   "card": null,
+   "what": "Makes robot hands, moved by cable-like tendons, for companies building robots.",
+   "why": "Founded in July 2026, it officially launched at a Dubai trade show on 9 December; Apple supplier Lens Technology is a major shareholder.",
+   "published_at": "2026-12-09",
+   "website": "https://www.hyperhands.cn",
+   "x_post": null,
+   "country": "China",
+   "raised": null,
+   "people": [
+    {
+     "name": "Ryan Zhan",
+     "role": "Co-founder and Chief Commercial Officer",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/",
+    "https://www.humanoidsdaily.com/news/hyperhands-f1-tendon-driven-dexterous-hand-gitex-dubai",
+    "https://technode.global/prnasia/hyperhands-debuts-world-first-pin-free-tendon-driven-f1-dexterous-hand-at-gitex-global-2026-bringing-commercial-orders-and-global-ambitions-to-dubai/"
+   ]
+  },
+  {
+   "company": "Loombotic",
+   "section": "money",
+   "card": null,
+   "what": "Makes custom wiring bundles for robot, data-centre and medical device makers, automating the hand work.",
+   "why": "A Y Combinator company with a 25-person team; Stripe co-founder Patrick Collison joined the seed round.",
+   "published_at": "2026-12-08",
+   "website": "https://loombotic.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$5M",
+    "round_type": "Seed",
+    "lead": "Root Ventures"
+   },
+   "people": [
+    {
+     "name": "Lucas Crupi",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Ethan Breit",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+    "https://www.ycombinator.com/companies/loombotic"
+   ]
+  },
+  {
+   "company": "Soryon",
+   "section": "about_to_launch",
+   "card": "soryon",
+   "what": "Building software that sends drones and robots to inspect ports, shipyards and industrial plants.",
+   "why": "Founded in September 2026 by four robotics engineers; it is looking for a first pilot site and plans a first version in 2027.",
+   "published_at": "2026-11-25",
+   "website": "https://soryon.com",
+   "x_post": null,
+   "country": "Italy",
+   "raised": null,
+   "people": [
+    {
+     "name": "Marco Macchia",
+     "role": "CEO",
+     "url": null
+    },
+    {
+     "name": "Andrea Manera",
+     "role": "CTO",
+     "url": null
+    },
+    {
+     "name": "Samuele Pedrazzi",
+     "role": "COO",
+     "url": null
+    },
+    {
+     "name": "Lorenzo Benedetti",
+     "role": "Head of Business Development",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://soryon.com"
+   ]
+  },
+  {
+   "company": "Drakon Defense",
+   "section": "about_to_launch",
+   "card": "drakondefense",
+   "what": "Building security software that protects companies' drone fleets from hacking.",
+   "why": "The part that manages each drone's digital keys is built and tested in simulation; it is still looking for partners for a first pilot.",
+   "published_at": "2026-12-05",
+   "website": "https://drakondefense.com",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://drakondefense.com"
+   ]
+  },
+  {
+   "company": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "section": "papers",
+   "card": "paper-2612.35514",
+   "what": "AI that writes computer code can teach a humanoid robot new movements and improve by learning from its failures.",
+   "why": "From a team listed under Amazon's robotics lab; 53 of 60 trials on a real robot succeeded, pointing to cheaper ways to train robots.",
+   "published_at": "2026-12-21",
+   "website": "https://simon-agentic-humanoid.github.io/",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.35514",
+    "https://arxiv.org/abs/2612.35514"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker, not robotics or deep tech"
+  },
+  {
+   "company": "AutoTrust AI Lab",
+   "reason": "AI model lab; only dataset uploads seen, no robot product"
+  },
+  {
+   "company": "Finova Motors",
+   "reason": "founded 2019"
+  },
+  {
+   "company": "Hyprlabs",
+   "reason": "founded 2020"
+  },
+  {
+   "company": "General Autonomy",
+   "reason": "founded 2023"
+  },
+  {
+   "company": "Odin Dynamics",
+   "reason": "emerged from stealth 18 Nov 2026"
+  },
+  {
+   "company": "WATER Robotics",
+   "reason": "seed round announced 24 Aug 2026"
+  },
+  {
+   "company": "Rodeo Robotics",
+   "reason": "launch covered 12 Nov 2026"
+  },
+  {
+   "company": "Shepherd Robotics",
+   "reason": "launch posted about two months ago"
+  }
+ ]
+}
