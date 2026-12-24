@@ -34,6 +34,25 @@
    "votes": null,
    "x_post": "https://x.com/quantbagel/status/2125650766438523377"
   },
+  "actumark": {
+   "clue": "New GitHub account",
+   "company": "Actumark",
+   "day": "2026-12-21",
+   "ids": {
+    "domain": "actumark.com",
+    "github": "actumark"
+   },
+   "links": [
+    "https://github.com/actumark",
+    "https://actumark.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "The Mark of Record for Physical AI — independent Blue Book, True TCO, BOM/NDAA supply-chain risk & RUID lifecycle registry for humanoid and industrial robots.",
+   "votes": null,
+   "x_post": null
+  },
   "aktoriarobotics": {
    "clue": "Launch post on X",
    "company": "Aktoria Robotics",
@@ -53,25 +72,6 @@
    "summary": "Records people controlling robots and sells that data to robot companies.",
    "votes": null,
    "x_post": "https://x.com/karanwalia_ai/status/2133022647214895243"
-  },
-  "antropirobotics": {
-   "clue": "Launch post on X",
-   "company": "Antropi Robotics",
-   "day": "2026-11-23",
-   "ids": {
-    "x_status": "2124888098211525055"
-   },
-   "links": [
-    "https://dealroom.co/news/164723-antropi-exits-stealth-with-autonomous-cnc-factories-bootstrapped-to-prof/",
-    "https://www.launchvideo.com/directory/antropi-robotics",
-    "https://doomers.ai/launches/antropi-robotics-bengaluru-based-autonomous-cnc"
-   ],
-   "needs_writing": false,
-   "quote": "🚨 Bengaluru-based Antropi Robotics (@antropirobotics) has launched its first autonomous CNC factory. Robots load CNC machines, cameras inspect parts and its Factory OS runs production. It is already shipping precision metal parts in under 7 days, with a 24-hour target.",
-   "section": "launched",
-   "summary": "Runs a robot-operated factory that ships custom metal parts in under seven days.",
-   "votes": null,
-   "x_post": "https://x.com/RuntimeBRT/status/2124888098211525055"
   },
   "anyorobotics": {
    "clue": "US fundraise filing",
@@ -247,10 +247,10 @@
     "https://github.com/drakondefense",
     "https://drakondefense.com"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "Drone security before, during and after the flight: fleet key management, flight forensics and incident response for MAVLink drones.",
+   "summary": "Makes security software that stops outsiders taking over fleets of drones.",
    "votes": null,
    "x_post": null
   },
@@ -271,25 +271,24 @@
    "votes": null,
    "x_post": null
   },
-  "embo": {
-   "clue": "Launch post on X",
-   "company": "Embo",
-   "day": "2026-11-23",
+  "duboislabs": {
+   "clue": "New GitHub account",
+   "company": "du Bois Labs",
+   "day": "2026-12-23",
    "ids": {
-    "x_status": "2127454824325410938"
+    "domain": "duboislabs.com",
+    "github": "duboislabs"
    },
    "links": [
-    "https://theaiinsider.tech/2026/11/24/embo-raises-110m-seed-round-to-develop-world-models-for-robots/",
-    "https://bsky.app/profile/veduis.bsky.social/post/3n3dz4zdg7222",
-    "https://doomers.ai/launches/embo-cortex-model-cortex",
-    "https://doomers.ai/launches/embo"
+    "https://github.com/duboislabs",
+    "https://duboislabs.com"
    ],
-   "needs_writing": false,
-   "quote": "Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world's largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions.",
-   "section": "launched",
-   "summary": "Builds an AI brain for humanoid robots that learns from internet video.",
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Physical AI, Shipbuilding @ Maritime Engineering",
    "votes": null,
-   "x_post": "https://x.com/danijar/status/2127454824325410938"
+   "x_post": null
   },
   "ergodexai": {
    "clue": "Added to YC's directory",
@@ -362,6 +361,21 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Is designing precision robot parts to be made in the United States, starting with a sensor that feels force.",
+   "votes": null,
+   "x_post": null
+  },
+  "hyflexmobility": {
+   "clue": "Found by Claude's web search",
+   "company": "Hyflex Mobility",
+   "day": "2026-11-30",
+   "ids": {},
+   "links": [
+    "https://www.indiandefensenews.in/2026/11/hyflex-mobility-unveils-indigenous-hm.html"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes engines for drones that need to stay in the air for a long time.",
    "votes": null,
    "x_post": null
   },
@@ -472,6 +486,41 @@
    "votes": null,
    "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
   },
+  "maqiaai": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "maqia AI",
+   "day": "2026-12-23",
+   "ids": {
+    "hf": "maqia"
+   },
+   "links": [
+    "https://huggingface.co/maqia/NCM-R0.1-release"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “NCM R0.1 release”.",
+   "votes": null,
+   "x_post": null
+  },
+  "mayter": {
+   "clue": "Added to YC's directory",
+   "company": "Mayter",
+   "day": "2026-12-24",
+   "ids": {
+    "domain": "mayter.ai",
+    "yc": "mayter"
+   },
+   "links": [
+    "https://www.ycombinator.com/companies/mayter"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "launched",
+   "summary": "Robot-powered mechanic shops",
+   "votes": null,
+   "x_post": null
+  },
   "minoicintelligence": {
    "clue": "Reported leaving stealth",
    "company": "Minoic Intelligence",
@@ -579,6 +628,25 @@
    "quote": "",
    "section": "launched",
    "summary": "Building robot AI that is meant to learn the way people do.",
+   "votes": null,
+   "x_post": null
+  },
+  "onlymechs": {
+   "clue": "New GitHub account",
+   "company": "OnlyMechs",
+   "day": "2026-12-24",
+   "ids": {
+    "domain": "onlymechs.com",
+    "github": "onlymechs"
+   },
+   "links": [
+    "https://github.com/onlymechs",
+    "https://onlymechs.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Drones, robots and the computer vision that drives them. Code from an engineering log, built in public.",
    "votes": null,
    "x_post": null
   },
@@ -720,27 +788,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A new safety test found that 23 AI models often fail to avoid actions by robots that could harm people.",
-   "votes": 263,
-   "x_post": null
-  },
-  "paper-2612.27404": {
-   "clue": "Paper with code or project page",
-   "company": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-   "day": "2026-12-16",
-   "ids": {
-    "arxiv": "2612.27404"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.27404",
-    "https://huggingface.co/papers/2612.27404",
-    "https://github.com/worv-ai/COOK-E",
-    "https://worv-ai.github.io/COOK-E/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A test of whether robots can cook alongside a real person.",
-   "votes": 51,
+   "votes": 265,
    "x_post": null
   },
   "paper-2612.28817": {
@@ -761,62 +809,21 @@
    "votes": 90,
    "x_post": null
   },
-  "paper-2612.29037": {
+  "paper-2612.30173": {
    "clue": "Paper with code or project page",
-   "company": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-   "day": "2026-12-17",
+   "company": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "day": "2026-12-18",
    "ids": {
-    "arxiv": "2612.29037"
+    "arxiv": "2612.30173"
    },
    "links": [
-    "https://huggingface.co/papers/2612.29037",
-    "https://github.com/iPPLab/DirectAct",
-    "https://arxiv.org/abs/2612.29037"
+    "https://huggingface.co/papers/2612.30173"
    ],
-   "needs_writing": false,
+   "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "A simpler way of producing robot movements runs that step about eight times faster with little loss in success.",
-   "votes": 22,
-   "x_post": null
-  },
-  "paper-2612.29072": {
-   "clue": "Paper with code or project page",
-   "company": "PEAR-Go: Learning to Use Robots Efficiently",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.29072"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.29072",
-    "https://huggingface.co/papers/2612.29072",
-    "https://github.com/czg1225/PEAR-Go"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A cheaper way to train general AI models to control robots.",
-   "votes": 49,
-   "x_post": null
-  },
-  "paper-2612.29342": {
-   "clue": "Paper with code or project page",
-   "company": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-   "day": "2026-12-17",
-   "ids": {
-    "arxiv": "2612.29342"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.29342",
-    "https://github.com/DAGroup-PKU/SwiftWAM",
-    "https://arxiv.org/abs/2612.29342",
-    "https://dagroup-pku.github.io/SwiftWAM/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A much smaller robot AI matched or beat far larger ones in tests and runs in real time on one gaming graphics card.",
-   "votes": 35,
+   "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to…",
+   "votes": 56,
    "x_post": null
   },
   "paper-2612.31362": {
@@ -834,7 +841,25 @@
    "quote": "",
    "section": "papers",
    "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
-   "votes": 34,
+   "votes": 68,
+   "x_post": null
+  },
+  "paper-2612.33998": {
+   "clue": "Paper with code or project page",
+   "company": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "day": "2026-12-21",
+   "ids": {
+    "arxiv": "2612.33998"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.33998",
+    "https://github.com/xiarunyang/awesome-Rua-Harness"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime…",
+   "votes": 26,
    "x_post": null
   },
   "paper-2612.34071": {
@@ -854,7 +879,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
-   "votes": 39,
+   "votes": 40,
    "x_post": null
   },
   "paper-2612.35234": {
@@ -874,7 +899,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
-   "votes": 41,
+   "votes": 43,
    "x_post": null
   },
   "paper-2612.35514": {
@@ -893,7 +918,43 @@
    "quote": "",
    "section": "papers",
    "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing…",
-   "votes": 41,
+   "votes": 78,
+   "x_post": null
+  },
+  "paper-2612.37032": {
+   "clue": "Paper with code or project page",
+   "company": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+   "day": "2026-12-22",
+   "ids": {
+    "arxiv": "2612.37032"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.37032",
+    "https://github.com/ant-research/Touch-AoE"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the…",
+   "votes": 26,
+   "x_post": null
+  },
+  "paper-2612.37079": {
+   "clue": "Paper with code or project page",
+   "company": "Parallelizing Flows for One-Pass Action Generation",
+   "day": "2026-12-22",
+   "ids": {
+    "arxiv": "2612.37079"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.37079",
+    "https://github.com/ky-ji/OneFlow"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
+   "votes": 22,
    "x_post": null
   },
   "parallaxspace": {
@@ -984,6 +1045,23 @@
    "summary": "Sells a two-armed robot built around its own human-like hands.",
    "votes": null,
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
+  },
+  "reactivelabs": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Reactive Labs",
+   "day": "2026-12-22",
+   "ids": {
+    "hf": "reactive-labs"
+   },
+   "links": [
+    "https://huggingface.co/datasets/reactive-labs/robot-diagnostics"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Closed-loop autonomous-driving safety validation tasks across five shared worlds: urban robotaxi, highway pilot, automated valet parking, open-pit mining haul, and campus shuttle.",
+   "votes": null,
+   "x_post": null
   },
   "reflectionrobotics": {
    "clue": "Reported leaving stealth",
@@ -1097,6 +1175,21 @@
    "quote": "",
    "section": "money",
    "summary": "Makes robot kiosks that blend smoothies and protein shakes in offices.",
+   "votes": null,
+   "x_post": null
+  },
+  "round-fivelasercut": {
+   "clue": "Funding news",
+   "company": "Five Lasercut",
+   "day": "2026-12-24",
+   "ids": {},
+   "links": [
+    "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "money",
+   "summary": "Five Lasercut Metal Technology, a precision engineering and manufacturing company, has raised Rs 20 crore in a funding round led by Negen Undiscovered Value Fund, managed by Negen Capital. The round…",
    "votes": null,
    "x_post": null
   },
@@ -1278,6 +1371,59 @@
    "votes": null,
    "x_post": null
   },
+  "round-zeroindustries": {
+   "clue": "Found by Claude's web search",
+   "company": "Zero Industries",
+   "day": "2026-12-02",
+   "ids": {
+    "domain": "zeroindustries.eu"
+   },
+   "links": [
+    "https://itbrief.co.uk/story/zero-industries-raises-3-2-million-for-gps-free-drones"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Makes a camera-based system that lets military drones find their way when satellite positioning is jammed.",
+   "votes": null,
+   "x_post": null
+  },
+  "sablerobotics": {
+   "clue": "Found by Claude's web search",
+   "company": "Sable Robotics",
+   "day": "2026-11-30",
+   "ids": {
+    "domain": "sablerobotics.ai"
+   },
+   "links": [
+    "https://sablerobotics.ai/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Sells robot arms that run the machines small factories already own, pressing buttons and moving parts.",
+   "votes": null,
+   "x_post": null
+  },
+  "solumrobotics": {
+   "clue": "New GitHub account",
+   "company": "Solum Robotics",
+   "day": "2026-12-23",
+   "ids": {
+    "domain": "solumrobotics.com",
+    "github": "solum-robotics"
+   },
+   "links": [
+    "https://github.com/Solum-Robotics",
+    "https://solumrobotics.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Independent research and development in autonomous robotics, embedded systems, edge intelligence, and sustainable agriculture in extreme environments.",
+   "votes": null,
+   "x_post": null
+  },
   "somana": {
    "clue": "Hiring early staff",
    "company": "Somana",
@@ -1307,10 +1453,10 @@
     "https://github.com/Soryon-hq",
     "https://soryon.com"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "Autonomous multi-drone systems for industrial monitoring, integrating drone and sensor data. Built in Genoa, Italy.",
+   "summary": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
    "votes": null,
    "x_post": null
   },
@@ -1329,6 +1475,25 @@
    "votes": null,
    "x_post": null
   },
+  "tensbotintelligenttechnology": {
+   "clue": "New GitHub account",
+   "company": "Tensbot Intelligent Technology",
+   "day": "2026-12-23",
+   "ids": {
+    "domain": "tensbot.dev",
+    "github": "tensbot"
+   },
+   "links": [
+    "https://github.com/tensbot",
+    "https://tensbot.dev"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Embodied intelligence & industrial line automation",
+   "votes": null,
+   "x_post": null
+  },
   "tensorworld": {
    "clue": "Launch post on X",
    "company": "TensorWorld",
@@ -1338,6 +1503,7 @@
    },
    "links": [
     "https://x.com/TensorWorldAI/status/2127225895069098411",
+    "https://www.launchvideo.com/directory/tensorworld-2",
     "https://doomers.ai/launches/tensorworld"
    ],
    "needs_writing": false,
@@ -1346,6 +1512,23 @@
    "summary": "Simulates how objects move when a robot touches them, so robots can practise in software.",
    "votes": null,
    "x_post": "https://x.com/TensorWorldAI/status/2127225895069098411"
+  },
+  "terrion": {
+   "clue": "Found by Claude's web search",
+   "company": "Terrion",
+   "day": "2026-12-16",
+   "ids": {
+    "domain": "terrion.io"
+   },
+   "links": [
+    "https://finance.yahoo.com/technology/articles/terrion-emerges-stealth-13-25m-130000368.html"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Turns American coal into synthetic graphite, a material used in batteries and defence equipment.",
+   "votes": null,
+   "x_post": null
   },
   "vernerobotics": {
    "clue": "Launch post on X",
@@ -1381,10 +1564,30 @@
    "summary": "Makes battery packs in the US for small military drones.",
    "votes": null,
    "x_post": null
+  },
+  "whosontheclock": {
+   "clue": "New GitHub account",
+   "company": "Who's On The Clock?",
+   "day": "2026-12-23",
+   "ids": {
+    "domain": "whosontheclock.com",
+    "github": "whosontheclock"
+   },
+   "links": [
+    "https://github.com/whosontheclock",
+    "https://whosontheclock.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "How much of your workday AI and robots touch, for more than 900 U.S. jobs, with sources.",
+   "votes": null,
+   "x_post": null
   }
  },
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "raised_recently": [
+  "Five Lasercut",
   "Hocco",
   "Epicure Robotics",
   "Ardent",
@@ -1394,6 +1597,7 @@
   "Persim Labs",
   "SpaceRelays",
   "Voltwing",
+  "Terrion",
   "Lore Space",
   "VyomIC",
   "ASTRM Intelligence Labs",
@@ -1408,11 +1612,11 @@
   "Reflection Robotics",
   "Mecka",
   "Ceres",
+  "Zero Industries",
   "TerraFirma",
   "NUVACORE",
   "Lute",
   "Abstract",
-  "CYRAN AI",
-  "Embo"
+  "CYRAN AI"
  ]
 }

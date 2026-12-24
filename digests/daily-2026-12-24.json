@@ -1,0 +1,977 @@
+{
+ "cards": [
+  {
+   "clue": "Added to YC's directory",
+   "company": "Mayter",
+   "country": "San Francisco, CA, USA",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Y Combinator directory",
+     "source": "yc",
+     "url": "https://www.ycombinator.com/companies/mayter"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Mayter joined YC's Winter 2027 batch",
+   "id": "mayter",
+   "ids": {
+    "domain": "mayter.ai",
+    "yc": "mayter"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Sep 2026, in YC's Winter 2027 batch"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Robot-powered mechanic shops",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Found by Claude's web search",
+   "company": "Autofac",
+   "country": "United States",
+   "day": "2026-12-17",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "techcrunch.com",
+     "source": "agent",
+     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Builds an automated factory that makes metal piping for rockets, reactors and data centres.",
+   "id": "autofac",
+   "ids": {},
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Blake Mouser",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Patrick Manser",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "proof": [
+    "raised $4.5M"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: raised $4.5M"
+   ],
+   "round": {
+    "amount": "$4.5M",
+    "company": "Autofac",
+    "lead": "Root Ventures",
+    "round_type": "Seed"
+   },
+   "section": "launched",
+   "summary": "Builds an automated factory that makes metal piping for rockets, reactors and data centres.",
+   "topics": [
+    "Space"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "The CEO welded this piping at SpaceX and later worked at Tesla and Blue Origin; no confirmed customers yet, talks are under way.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39707"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/fazlurnu/MixedVarLSE"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+   "id": "paper-2612.39707",
+   "ids": {
+    "arxiv": "2612.39707"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Muhammad Fazlur Rahman",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Kemas Zakaria",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Jacco Hoekstra",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying…",
+   "topics": [
+    "Drones"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39173"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/robbyant-research/DreamTamer"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "id": "paper-2612.39173",
+   "ids": {
+    "arxiv": "2612.39173"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Haobo Li",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yanhong Zeng",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhipeng Zhang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39153"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/Antony-SS/learned-dynamics-and-symmetry"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
+   "id": "paper-2612.39153",
+   "ids": {
+    "arxiv": "2612.39153"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Antony Silvetti-Schmitt",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yiran Luo",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Frank Dellaert",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Data-driven methods have seen an explosion in popularity for learning the dynamics of real robots, but require an abundance of carefully balanced training data which is often unavailable in practice. Symmetries, both continuous and morphological, offer a powerful prior. We…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38754"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/dsubhasish09/Infoprop-JAX"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+   "id": "paper-2612.38754",
+   "ids": {
+    "arxiv": "2612.38754"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Devdutt Subhasish",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Henrik Hose",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Sebastian Trimpe",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.38446"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/AIGeeksGroup/JevBot"
+    },
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38446"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://aigeeksgroup.github.io/JevBot/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "id": "paper-2612.38446",
+   "ids": {
+    "arxiv": "2612.38446"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Tianshan Zhang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Arsh Chawla",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zeyu Zhang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper",
+    "public code"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Maincode",
+    "Evidence: paper, public code"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 11,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Roll-JEPA: Compressing the World Without Losing Control",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.37438"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/teee000/Roll-JEPA"
+    },
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.37438"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://teee000.github.io/Roll-JEPA/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Roll-JEPA: Compressing the World Without Losing Control",
+   "id": "paper-2612.37438",
+   "ids": {
+    "arxiv": "2612.37438"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Fan Yang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yuting Su",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Peiguang Jing",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper",
+    "public code"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Tianjin University",
+    "Evidence: paper, public code"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 3,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.38306"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/WURO-AI/WorldRUA"
+    },
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38306"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://wuro-ai.github.io/WorldRUA/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "id": "paper-2612.38306",
+   "ids": {
+    "arxiv": "2612.38306"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Guangyang Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhibin Qin",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Xiaohong Liu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper",
+    "public code"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Shanghai Jiao Tong University",
+    "Evidence: paper, public code"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 18,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "MV-JEPA: A World Model for Planning across Observation Conditions",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39254"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/Qingfeng-Liu/MV-JEPA"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "MV-JEPA: A World Model for Planning across Observation Conditions",
+   "id": "paper-2612.39254",
+   "ids": {
+    "arxiv": "2612.39254"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Kaibo Xiang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Qingfeng Liu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture…",
+   "topics": [],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39639"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://tacspace2026.github.io"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+   "id": "paper-2612.39639",
+   "ids": {
+    "arxiv": "2612.39639"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Xingting Li",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yifan Han",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wenbo Ding",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods often omit full 3D hand…",
+   "topics": [
+    "Energy",
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39328"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://oionus.github.io/brc"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+   "id": "paper-2612.39328",
+   "ids": {
+    "arxiv": "2612.39328"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Kunyi Tang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Shupei Gong",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Qiuguo Zhu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38342"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://sii-esilab.github.io/coco"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+   "id": "paper-2612.38342",
+   "ids": {
+    "arxiv": "2612.38342"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Alan Liang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Mengyang Li",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Runnan Chen",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Just as in human social life, most smooth motions along an urban sidewalk are continuous and permissible, while safe conduct hinges on excluding discrete inadmissible actions. Learning those boundaries from demonstrations demands broad coverage of rare encounters, whereas…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38805"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://shanexyzhang.github.io/Crossfungrasp/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+   "id": "paper-2612.38805",
+   "ids": {
+    "arxiv": "2612.38805"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Xiangyu Zhang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Aiguo Song",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhiyuan Wu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Using an object requires a functional grasp, in which a functional finger operates the functional part, such as the trigger of a drill, while the supporting fingers hold the object. Cross-embodiment grasp synthesis generates stable grasps for different dexterous hands but does…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.39252"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://robbyant-research.github.io/Ego2Dex/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+   "id": "paper-2612.39252",
+   "ids": {
+    "arxiv": "2612.39252"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Qingyu Fan",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yong Wang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zuxuan Wu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-24",
+ "kind": "daily",
+ "note": null
+}
