@@ -145,20 +145,18 @@
    "votes": null,
    "x_post": null
   },
-  "autotrustailab": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "AutoTrust AI Lab",
-   "day": "2026-12-23",
-   "ids": {
-    "hf": "autotrust"
-   },
+  "autofac": {
+   "clue": "Found by Claude's web search",
+   "company": "Autofac",
+   "day": "2026-12-17",
+   "ids": {},
    "links": [
-    "https://huggingface.co/datasets/autotrust/workshop-robot-tasks"
+    "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 2 robotics datasets, starting with “workshop robot tasks”.",
+   "section": "launched",
+   "summary": "Builds an automated factory that makes metal piping for rockets, reactors and data centres.",
    "votes": null,
    "x_post": null
   },
@@ -199,7 +197,7 @@
    "x_post": null
   },
   "chirp": {
-   "clue": "Launch video on X",
+   "clue": "Launch post on X",
    "company": "CHIRP",
    "day": "2026-12-17",
    "ids": {
@@ -207,10 +205,11 @@
    },
    "links": [
     "https://x.com/gbtechnologia/status/2133658273190461827",
-    "https://www.launchvideo.com/directory/chirp"
+    "https://www.launchvideo.com/directory/chirp",
+    "https://doomers.ai/launches/chirp-launch-on-x-91k-views-breakdown-and-stats"
    ],
    "needs_writing": false,
-   "quote": "",
+   "quote": "Today, CHIRP emerges from stealth. America does not have a shortage of ingenuity. It has a shortage of industrial capacity to pace the tidal wave of a New Industrial Revolution that is underway. A revolution brought forward by 1) the demand for embodied AI platforms and 2) the…",
    "section": "launched",
    "summary": "Makes robot parts in the US as an alternative to Chinese suppliers.",
    "votes": null,
@@ -290,6 +289,25 @@
    "votes": null,
    "x_post": null
   },
+  "dyno": {
+   "clue": "New GitHub account",
+   "company": "Dyno",
+   "day": "2026-12-24",
+   "ids": {
+    "domain": "dyno-lang.org",
+    "github": "dyno-lang"
+   },
+   "links": [
+    "https://github.com/dyno-lang",
+    "https://dyno-lang.org"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
+   "votes": null,
+   "x_post": null
+  },
   "ergodexai": {
    "clue": "Added to YC's directory",
    "company": "Ergodex AI",
@@ -326,6 +344,24 @@
    "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
    "votes": null,
    "x_post": null
+  },
+  "figurobotr1": {
+   "clue": "Launch video on X",
+   "company": "FIGUROBOT R1",
+   "day": "2026-12-18",
+   "ids": {
+    "x_status": "2133799568429179219"
+   },
+   "links": [
+    "https://www.launchvideo.com/directory/figurobot",
+    "https://doomers.ai/launches/figurobot-r1-launch-on-x-3-8k-views-breakdown-and-stats"
+   ],
+   "needs_writing": true,
+   "quote": "FIGUROBOT R1 Official Launch! Meet the World’s First Desktop Humanoid Platform 🤖 60cm tall, 27+ DOF & whole-body control 👉Get URDF Resources:👉FR-R1 Community: 👉Pre-order now: #robot #humanoid #figurobot…",
+   "section": "launched",
+   "summary": "A 60cm desktop humanoid robot platform with 27+ degrees of freedom",
+   "votes": null,
+   "x_post": "https://x.com/figurobot/status/2133799568429179219"
   },
   "generalintelligencelabs": {
    "clue": "Launch post on X",
@@ -364,6 +400,23 @@
    "votes": null,
    "x_post": null
   },
+  "hashtagrobotics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Hashtag Robotics",
+   "day": "2026-12-24",
+   "ids": {
+    "hf": "hashtagrobotics"
+   },
+   "links": [
+    "https://huggingface.co/HashtagRobotics/tag-quadruped-policies"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “tag quadruped policies”.",
+   "votes": null,
+   "x_post": null
+  },
   "hyflexmobility": {
    "clue": "Found by Claude's web search",
    "company": "Hyflex Mobility",
@@ -376,6 +429,21 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes engines for drones that need to stay in the air for a long time.",
+   "votes": null,
+   "x_post": null
+  },
+  "hyperhands": {
+   "clue": "Found by Claude's web search",
+   "company": "Hyperhands",
+   "day": "2026-12-09",
+   "ids": {},
+   "links": [
+    "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes robot hands, moved by cable-like tendons, for companies building robots.",
    "votes": null,
    "x_post": null
   },
@@ -417,6 +485,23 @@
    "votes": null,
    "x_post": "https://x.com/AarinJhaveri/status/2132534683472900565"
   },
+  "kin3tiqplaygroundlaunchonx15kviewsbreakdownandstats": {
+   "clue": "Launch post on X",
+   "company": "Kin3tiq Playground launch on X: 1.5K views, breakdown and stats",
+   "day": "2026-12-20",
+   "ids": {
+    "x_status": "2134687926206505399"
+   },
+   "links": [
+    "https://doomers.ai/launches/kin3tiq-playground-launch-on-x-1-5k-views-breakdown-and-stats"
+   ],
+   "needs_writing": true,
+   "quote": "Introducing the Kin3tiq Playground. Open a tab, raise your hand, and a robot arm moves with you. Your hand is tracked live in the browser, pinch your thumb and index finger to grip, and set the cup in the bowl. It runs on real collision physics. Push the cup and it slides, hit…",
+   "section": "launched",
+   "summary": "",
+   "votes": null,
+   "x_post": "https://x.com/kin3tiqai/status/2134687926206505399"
+  },
   "krateosky": {
    "clue": "Reported leaving stealth",
    "company": "KrateoSky",
@@ -432,6 +517,24 @@
    "summary": "Builds self-flying drones in the US for business and defence customers.",
    "votes": null,
    "x_post": null
+  },
+  "lamportrobotics": {
+   "clue": "Launch video on X",
+   "company": "Lamport Robotics",
+   "day": "2026-12-19",
+   "ids": {
+    "x_status": "2134234405006938342"
+   },
+   "links": [
+    "https://www.launchvideo.com/directory/lamport-robotics",
+    "https://doomers.ai/launches/lamport-robotics-imago-launch-on-x-34k-views-breakdown-and-stats"
+   ],
+   "needs_writing": true,
+   "quote": "Introducing Imago, our second product after Pincer1. A 1.5 m humanoid with five-finger hands and 42 joints. It ships with five professions: order picker, shelf stocker, indoor runner, machine tender and night watch. Work on the first physical prototype starts in January. The…",
+   "section": "launched",
+   "summary": "A humanoid robot with five-finger hands that works five job types",
+   "votes": null,
+   "x_post": "https://x.com/LamportRobotics/status/2134234405006938342"
   },
   "lerrem": {
    "clue": "New GitHub account",
@@ -665,6 +768,24 @@
    "votes": null,
    "x_post": null
   },
+  "origamirobotics": {
+   "clue": "Launch video on X",
+   "company": "Origami Robotics",
+   "day": "2026-12-23",
+   "ids": {
+    "x_status": "2135805576118739239"
+   },
+   "links": [
+    "https://www.launchvideo.com/directory/origami-robotics",
+    "https://doomers.ai/launches/origami-robotics-real-to-sim-pipeline-launch-on-x-14k-views-breakdown-and-stats"
+   ],
+   "needs_writing": true,
+   "quote": "Today we’re introducing Origami’s real-to-sim pipeline for capturing highly dexterous hand-object interactions almost anywhere. Some of humanity’s most valuable knowledge lives in our fingertips. Think about how much of a violinist’s ability to play is actually written on a…",
+   "section": "launched",
+   "summary": "Captures dexterous hand-object interactions almost anywhere and turns them into simulation data",
+   "votes": null,
+   "x_post": "https://x.com/DanielXieee/status/2135805576118739239"
+  },
   "paper-2611.36464": {
    "clue": "Paper with code or project page",
    "company": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
@@ -698,7 +819,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
-   "votes": 83,
+   "votes": 80,
    "x_post": null
   },
   "paper-2612.05701": {
@@ -734,7 +855,7 @@
    "quote": "",
    "section": "papers",
    "summary": "What AI assistants learn on one robot can be written down as instructions and reused on a different robot.",
-   "votes": 80,
+   "votes": 78,
    "x_post": null
   },
   "paper-2612.17172": {
@@ -752,7 +873,7 @@
    "quote": "",
    "section": "papers",
    "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
-   "votes": 102,
+   "votes": 101,
    "x_post": null
   },
   "paper-2612.18627": {
@@ -770,25 +891,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
-   "votes": 60,
-   "x_post": null
-  },
-  "paper-2612.21936": {
-   "clue": "Paper with code or project page",
-   "company": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-   "day": "2026-12-14",
-   "ids": {
-    "arxiv": "2612.21936"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.21936",
-    "https://safeai-lab-x.github.io/embodied-safeworld"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A new safety test found that 23 AI models often fail to avoid actions by robots that could harm people.",
-   "votes": 265,
+   "votes": 59,
    "x_post": null
   },
   "paper-2612.28817": {
@@ -806,42 +909,26 @@
    "quote": "",
    "section": "papers",
    "summary": "In a simulated 3D test of loosely described chores, the best AI solved 46% while people solved 88%.",
-   "votes": 90,
+   "votes": 70,
    "x_post": null
   },
-  "paper-2612.30173": {
+  "paper-2612.29072": {
    "clue": "Paper with code or project page",
-   "company": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-   "day": "2026-12-18",
+   "company": "PEAR-Go: Learning to Use Robots Efficiently",
+   "day": "2026-12-17",
    "ids": {
-    "arxiv": "2612.30173"
+    "arxiv": "2612.29072"
    },
    "links": [
-    "https://huggingface.co/papers/2612.30173"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to…",
-   "votes": 56,
-   "x_post": null
-  },
-  "paper-2612.31362": {
-   "clue": "Paper with code or project page",
-   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-   "day": "2026-12-18",
-   "ids": {
-    "arxiv": "2612.31362"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.31362",
-    "https://github.com/spatial-agi/awesome-spatial-intelligence"
+    "https://arxiv.org/abs/2612.29072",
+    "https://huggingface.co/papers/2612.29072",
+    "https://github.com/czg1225/PEAR-Go"
    ],
    "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
-   "votes": 68,
+   "summary": "A cheaper way to train general AI models to control robots.",
+   "votes": 50,
    "x_post": null
   },
   "paper-2612.33998": {
@@ -862,6 +949,24 @@
    "votes": 26,
    "x_post": null
   },
+  "paper-2612.34004": {
+   "clue": "Paper with code or project page",
+   "company": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "day": "2026-12-21",
+   "ids": {
+    "arxiv": "2612.34004"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.34004",
+    "https://github.com/meituan-longcat/EmbodiGrade"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization…",
+   "votes": 39,
+   "x_post": null
+  },
   "paper-2612.34071": {
    "clue": "Paper with code or project page",
    "company": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
@@ -879,7 +984,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
-   "votes": 40,
+   "votes": 39,
    "x_post": null
   },
   "paper-2612.35234": {
@@ -899,7 +1004,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
-   "votes": 43,
+   "votes": 39,
    "x_post": null
   },
   "paper-2612.35514": {
@@ -914,11 +1019,11 @@
     "https://simon-agentic-humanoid.github.io/",
     "https://arxiv.org/abs/2612.35514"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing…",
-   "votes": 78,
+   "summary": "AI that writes computer code can teach a humanoid robot new movements and improve by learning from its failures.",
+   "votes": 60,
    "x_post": null
   },
   "paper-2612.37032": {
@@ -936,7 +1041,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the…",
-   "votes": 26,
+   "votes": 32,
    "x_post": null
   },
   "paper-2612.37079": {
@@ -954,7 +1059,27 @@
    "quote": "",
    "section": "papers",
    "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
-   "votes": 22,
+   "votes": 93,
+   "x_post": null
+  },
+  "paper-2612.38306": {
+   "clue": "Paper with code or project page",
+   "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "day": "2026-12-23",
+   "ids": {
+    "arxiv": "2612.38306"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.38306",
+    "https://github.com/WURO-AI/WorldRUA",
+    "https://arxiv.org/abs/2612.38306",
+    "https://wuro-ai.github.io/WorldRUA/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it…",
+   "votes": 31,
    "x_post": null
   },
   "parallaxspace": {
@@ -1222,6 +1347,23 @@
    "quote": "",
    "section": "money",
    "summary": "Ice cream maker Hocco has raised Rs 460 crore (around $49.5 million) from Belgium-based investment firm Sofina, as it looks to scale its manufacturing and distribution network across India. The…",
+   "votes": null,
+   "x_post": null
+  },
+  "round-loombotic": {
+   "clue": "Found by Claude's web search",
+   "company": "Loombotic",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "loombotic.com"
+   },
+   "links": [
+    "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Makes custom wiring bundles for robot, data-centre and medical device makers, automating the hand work.",
    "votes": null,
    "x_post": null
   },
@@ -1583,14 +1725,32 @@
    "summary": "How much of your workday AI and robots touch, for more than 900 U.S. jobs, with sources.",
    "votes": null,
    "x_post": null
+  },
+  "xvirobotics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "XVI Robotics",
+   "day": "2026-12-22",
+   "ids": {
+    "hf": "xvirobotics"
+   },
+   "links": [
+    "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics dataset, starting with “xvinavbench home10”.",
+   "votes": null,
+   "x_post": null
   }
  },
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",
   "Epicure Robotics",
   "Ardent",
+  "Autofac",
   "Minoic Intelligence",
   "Aktoria Robotics",
   "Dynolt",
@@ -1612,6 +1772,7 @@
   "Reflection Robotics",
   "Mecka",
   "Ceres",
+  "Loombotic",
   "Zero Industries",
   "TerraFirma",
   "NUVACORE",
