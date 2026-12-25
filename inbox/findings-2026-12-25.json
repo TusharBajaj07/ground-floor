@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-25",
+  "searches": [
+    "\"today we're launching\" robot startup December 2026 founder",
+    "robotics startup emerges from stealth December 24 2026",
+    "Bengaluru deep tech startup unveils first product December 2026 robot OR drone founders",
+    "Hyderabad OR Chennai startup launches humanoid OR robot dog December 2026",
+    "IIT Kanpur OR IIT Kharagpur OR IISc spinout December 2026 startup launch drone OR chip OR satellite",
+    "Delhi OR Mumbai OR Pune startup out of stealth December 2026 battery OR factory automation OR defence tech",
+    "\"introducing\" \"our first robot\" December 2026 (x.com, linkedin.com, youtube.com)",
+    "\"excited to share what we've been building\" robot hands OR robot data December 2026",
+    "satellite OR space startup out of stealth seed announcement December 22 2026",
+    "defense tech startup emerges from stealth December 2026 seed drones founders",
+    "semiconductor startup emerges from stealth December 2026 seed chip",
+    "machine tool OR factory robot startup \"now taking orders\" December 2026",
+    "\"Launch HN\" December 2026 robotics OR hardware",
+    "inc42 OR entrackr December 24 2026 raises pre-seed robotics OR spacetech OR drone startup",
+    "\"first demo\" humanoid startup \"after months of building\" December 2026",
+    "\"founding engineer\" stealth robotics startup December 2026 job drone automation",
+    "left Figure OR Boston Dynamics OR Tesla Optimus to found new robotics startup December 2026",
+    "India incubator new cohort December 2026 robotics drone startups IISc ARTPARK OR T-Hub OR SINE",
+    "India robotics startup hiring founding engineer December 2026 Bengaluru stealth",
+    "university spinout robotics announced December 2026 new company spun out of lab",
+    "robotics startup launch announcement December 18 2026 seed out of stealth",
+    "therobotreport December 2026 startup emerges from stealth seed robots",
+    "Indian space startup founded 2026 unveils December 2026 satellite OR rocket engine pre-seed",
+    "December 2026 India drone OR robotics startup raises seed round founded 2025",
+    "YC Winter 2027 robot launch December 2026 (ycombinator.com)"
+  ],
+  "note": null,
+  "items": [
+    {
+      "company": "Mayter",
+      "section": "launched",
+      "card": "mayter",
+      "what": "Runs a car repair shop in San Francisco and is building robots to do routine jobs like tyres and oil changes.",
+      "why": "It is in Y Combinator's Winter 2027 batch and works from its own shop, serving drivers and vehicle fleets.",
+      "published_at": "2026-12-24",
+      "website": "https://mayter.ai",
+      "x_post": null,
+      "country": "United States",
+      "raised": null,
+      "people": [
+        {
+          "name": "Guhan Krishnan",
+          "role": "Founder and CEO",
+          "url": null
+        },
+        {
+          "name": "Swayam Shrimali",
+          "role": "Founder and CTO",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://www.ycombinator.com/companies/mayter",
+        "https://mayter.ai"
+      ]
+    },
+    {
+      "company": "LatentWorlds",
+      "section": "launched",
+      "card": null,
+      "what": "Sells software that stores and organises the recordings robot and self-driving car makers use to train their AI.",
+      "why": "Raised $31M in seed money led by Northzone; one co-founder is a former Google software engineer.",
+      "published_at": "2026-12-09",
+      "website": "https://latentworlds.ai",
+      "x_post": null,
+      "country": "Netherlands",
+      "raised": {
+        "amount": "$31M",
+        "round_type": "Seed",
+        "lead": "Northzone"
+      },
+      "people": [
+        {
+          "name": "Cristian Meo",
+          "role": "Co-founder and CEO",
+          "url": null
+        },
+        {
+          "name": "Alejandro Daniel Noel",
+          "role": "Co-founder",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://techfundingnews.com/latentworlds-31m-seed-robot-fleet-data-layer/",
+        "https://roboticsandautomationnews.com/2026/12/11/latentworlds-raises-31-million-to-build-data-infrastructure-for-physical-ai/108546/",
+        "https://latentworlds.ai"
+      ]
+    },
+    {
+      "company": "Verra Space",
+      "section": "launched",
+      "card": null,
+      "what": "Makes AI that works out what objects in orbit are and whether they risk hitting satellites.",
+      "why": "A University College London spinout that has already worked with the UK's National Space Operations Centre and raised $3M.",
+      "published_at": "2026-12-01",
+      "website": null,
+      "x_post": null,
+      "country": "United Kingdom",
+      "raised": {
+        "amount": "$3M",
+        "round_type": "Pre-seed",
+        "lead": "Caffeinated Capital"
+      },
+      "people": [
+        {
+          "name": "Charles Constant",
+          "role": "Co-founder and CEO",
+          "url": null
+        },
+        {
+          "name": "Santosh Bhattarai",
+          "role": "Co-founder",
+          "url": null
+        },
+        {
+          "name": "Tobias Ritschel",
+          "role": "Co-founder",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://www.eurekalert.org/news-releases/1154390",
+        "https://payloadspace.com/verra-space-raises-3m-pre-seed-for-physics-ai/"
+      ]
+    },
+    {
+      "company": "Nameplate",
+      "section": "about_to_launch",
+      "card": null,
+      "what": "Setting up as a US contract factory that builds robots and drones for other companies, from first units onwards.",
+      "why": "A newsletter on stealth founders says its chief worked on robot software at defence firm Anduril; the team was three.",
+      "published_at": "2026-12-14",
+      "website": "https://nameplate.co",
+      "x_post": null,
+      "country": "United States",
+      "raised": null,
+      "people": [
+        {
+          "name": "Sam Weintraub",
+          "role": "Co-founder and CEO",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://stealthstartupspy.substack.com/p/stealth-startup-spy-399",
+        "https://nameplate.co/"
+      ]
+    },
+    {
+      "company": "maqia AI",
+      "section": "about_to_launch",
+      "card": "maqiaai",
+      "what": "Makes AI software that controls robot arms and aims to keep them working when things around them change.",
+      "why": "Has published its first model with code, reports strong results in its own simulation tests, and offers pilot projects.",
+      "published_at": "2026-12-23",
+      "website": "https://maqia.ai",
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://maqia.ai/research/ncm-r0-1/",
+        "https://huggingface.co/maqia/NCM-R0.1-release"
+      ]
+    },
+    {
+      "company": "Tensbot Intelligent Technology",
+      "section": "about_to_launch",
+      "card": "tensbotintelligenttechnology",
+      "what": "Builds robot work stations that move parts, assemble and inspect them on factory lines.",
+      "why": "Its site says part of a production line is already automated on real work.",
+      "published_at": "2026-12-23",
+      "website": "https://tensbot.dev",
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://tensbot.dev",
+        "https://github.com/tensbot"
+      ]
+    },
+    {
+      "company": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "section": "papers",
+      "card": "paper-2612.35514",
+      "what": "AI that writes computer code can teach a simulated humanoid robot new movements and learn from its failures.",
+      "why": "It solved 98.4% of 1,856 simulated scenes, so new robot skills may need far less hand training. Credited to Amazon's robotics AI lab.",
+      "published_at": "2026-12-21",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.35514"
+      ]
+    },
+    {
+      "company": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "section": "papers",
+      "card": "paper-2612.30173",
+      "what": "A robot can keep talking with people and stay safe while it works out what to do next.",
+      "why": "Could help robots hold ongoing jobs such as greeting customers or guiding visitors; the authors report stable runs on a real robot.",
+      "published_at": "2026-12-18",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.30173"
+      ]
+    },
+    {
+      "company": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "section": "papers",
+      "card": "paper-2612.33998",
+      "what": "A review argues that better AI alone will not make robots reliable; the surrounding control software matters too.",
+      "why": "Points to a market for safety and monitoring software around robot AI. Authors include Southeast University and the Chinese Academy of Sciences.",
+      "published_at": "2026-12-21",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.33998"
+      ]
+    },
+    {
+      "company": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "section": "papers",
+      "card": "paper-2612.37032",
+      "what": "AI learns to estimate from head-camera video where hands touch objects and how the feel changes.",
+      "why": "Could help turn ordinary video into training material for robot hands. Researchers include a team at China's Ant Group.",
+      "published_at": "2026-12-22",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.37032"
+      ]
+    },
+    {
+      "company": "Parallelizing Flows for One-Pass Action Generation",
+      "section": "papers",
+      "card": "paper-2612.37079",
+      "what": "A software change lets existing robot AI choose its movements much faster, without retraining.",
+      "why": "The authors report up to 30 times faster action generation, which could help robots react quickly. From Tsinghua University and Velabot AI.",
+      "published_at": "2026-12-22",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.37079"
+      ]
+    }
+  ],
+  "dismissed": [
+    {
+      "company": "Actumark",
+      "reason": "database and intelligence site about other companies' robots, not a robot maker"
+    },
+    {
+      "company": "AutoTrust AI Lab",
+      "reason": "AI model lab; only dataset uploads seen, no robot product"
+    },
+    {
+      "company": "du Bois Labs",
+      "reason": "website is only a coming-soon page"
+    },
+    {
+      "company": "OnlyMechs",
+      "reason": "one engineer's personal blog"
+    },
+    {
+      "company": "Reactive Labs",
+      "reason": "open-source test environments; no sign of a company building a robot"
+    },
+    {
+      "company": "Solum Robotics",
+      "reason": "farm rover still being designed; no prototype shown"
+    },
+    {
+      "company": "Who's On The Clock?",
+      "reason": "website tracking how AI and robots affect jobs"
+    },
+    {
+      "company": "Hocco",
+      "reason": "ice cream maker, not robotics or deep tech"
+    },
+    {
+      "company": "Five Lasercut",
+      "reason": "founded 2022; makes parts for mining, farming and other industries"
+    },
+    {
+      "company": "Embo",
+      "reason": "seed round announced 23 Nov 2026"
+    },
+    {
+      "company": "Mosaic Intelligence Labs",
+      "reason": "emerged from stealth 10 Nov 2026"
+    },
+    {
+      "company": "Silica",
+      "reason": "preorders opened before 30 Oct 2026"
+    },
+    {
+      "company": "HIRO Industries",
+      "reason": "pre-orders opened 10 Nov 2026"
+    },
+    {
+      "company": "Swan Robotics",
+      "reason": "a database lists it as founded in Nov 2023"
+    },
+    {
+      "company": "SynapX",
+      "reason": "raised a large round in June 2026; not a new launch"
+    },
+    {
+      "company": "Foundational",
+      "reason": "emerged from stealth 1 Oct 2026"
+    }
+  ]
+}
