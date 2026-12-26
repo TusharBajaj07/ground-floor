@@ -1,5 +1,47 @@
 [
  {
+  "clue": "Launch post on X",
+  "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
+  "country": null,
+  "day": "2026-12-24",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "doomers.ai",
+    "source": "doomers",
+    "url": "https://doomers.ai/launches/light-origins-lightmanip-0-launch-on-x-29k-views-breakdown-and-stats"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats launched on X",
+  "id": "lightoriginslightmanip0launchonx29kviewsbreakdownandstats",
+  "ids": {
+   "x_status": "2135952698851865085"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "launch post or video"
+  ],
+  "quote": "Introducing LightManip-0. A generalist manipulation model that unifies language reasoning and real-time physical control in a single autoregressive stream. Across embodiments, tasks, and environments. One API. All robots. Zero-shot. Our API is now live. Try it on your robot.",
+  "reasons": [
+   "Looks new: small account (1,719 followers), introduces itself in its post"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": "https://x.com/LightOrigins_/status/2135952698851865085"
+ },
+ {
   "clue": "Added to YC's directory",
   "company": "Mayter",
   "country": "United States",
@@ -55,54 +97,6 @@
   "x_post": null
  },
  {
-  "clue": "Launch video on X",
-  "company": "Origami Robotics",
-  "country": null,
-  "day": "2026-12-23",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "launchvideo.com",
-    "source": "launchvideo",
-    "url": "https://www.launchvideo.com/directory/origami-robotics"
-   },
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/origami-robotics-real-to-sim-pipeline-launch-on-x-14k-views-breakdown-and-stats"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "Origami Robotics launched Real-to-Sim Pipeline",
-  "id": "origamirobotics",
-  "ids": {
-   "x_status": "2135805576118739239"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "launch post or video"
-  ],
-  "quote": "Today we’re introducing Origami’s real-to-sim pipeline for capturing highly dexterous hand-object interactions almost anywhere. Some of humanity’s most valuable knowledge lives in our fingertips. Think about how much of a violinist’s ability to play is actually written on a…",
-  "reasons": [
-   "Looks new: seed stage, small account (3,790 followers), introduces itself in its post"
-  ],
-  "round": null,
-  "section": "launched",
-  "summary": "Captures dexterous hand-object interactions almost anywhere and turns them into simulation data",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": "https://x.com/DanielXieee/status/2135805576118739239"
- },
- {
   "clue": "Reported leaving stealth",
   "company": "KrateoSky",
   "country": "United States",
@@ -153,96 +147,6 @@
   "x_post": null
  },
  {
-  "clue": "Launch post on X",
-  "company": "Kin3tiq Playground launch on X: 1.5K views, breakdown and stats",
-  "country": null,
-  "day": "2026-12-20",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/kin3tiq-playground-launch-on-x-1-5k-views-breakdown-and-stats"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "Kin3tiq Playground launch on X: 1.5K views, breakdown and stats launched on X",
-  "id": "kin3tiqplaygroundlaunchonx15kviewsbreakdownandstats",
-  "ids": {
-   "x_status": "2134687926206505399"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [],
-  "proof": [
-   "launch post or video"
-  ],
-  "quote": "Introducing the Kin3tiq Playground. Open a tab, raise your hand, and a robot arm moves with you. Your hand is tracked live in the browser, pinch your thumb and index finger to grip, and set the cup in the bowl. It runs on real collision physics. Push the cup and it slides, hit…",
-  "reasons": [
-   "Looks new: small account (570 followers), introduces itself in its post"
-  ],
-  "round": null,
-  "section": "launched",
-  "summary": "",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": "https://x.com/kin3tiqai/status/2134687926206505399"
- },
- {
-  "clue": "Launch video on X",
-  "company": "Lamport Robotics",
-  "country": null,
-  "day": "2026-12-19",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "launchvideo.com",
-    "source": "launchvideo",
-    "url": "https://www.launchvideo.com/directory/lamport-robotics"
-   },
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/lamport-robotics-imago-launch-on-x-34k-views-breakdown-and-stats"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Lamport Robotics launched Imago",
-  "id": "lamportrobotics",
-  "ids": {
-   "x_status": "2134234405006938342"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "launch post or video"
-  ],
-  "quote": "Introducing Imago, our second product after Pincer1. A 1.5 m humanoid with five-finger hands and 42 joints. It ships with five professions: order picker, shelf stocker, indoor runner, machine tender and night watch. Work on the first physical prototype starts in January. The…",
-  "reasons": [
-   "Looks new: small account (2,301 followers), introduces itself in its post"
-  ],
-  "round": null,
-  "section": "launched",
-  "summary": "A humanoid robot with five-finger hands that works five job types",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": "https://x.com/LamportRobotics/status/2134234405006938342"
- },
- {
   "clue": "Added to YC's directory",
   "company": "Phase Robotics",
   "country": "United States",
@@ -286,54 +190,6 @@
   "votes": null,
   "why": "In Y Combinator's Winter 2027 batch. It supplies robot makers instead of building a whole robot.",
   "x_post": null
- },
- {
-  "clue": "Launch video on X",
-  "company": "FIGUROBOT R1",
-  "country": null,
-  "day": "2026-12-18",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "launchvideo.com",
-    "source": "launchvideo",
-    "url": "https://www.launchvideo.com/directory/figurobot"
-   },
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/figurobot-r1-launch-on-x-3-8k-views-breakdown-and-stats"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "FIGUROBOT R1 launched",
-  "id": "figurobotr1",
-  "ids": {
-   "x_status": "2133799568429179219"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "launch post or video"
-  ],
-  "quote": "FIGUROBOT R1 Official Launch! Meet the World’s First Desktop Humanoid Platform 🤖 60cm tall, 27+ DOF & whole-body control 👉Get URDF Resources:👉FR-R1 Community: 👉Pre-order now: #robot #humanoid #figurobot…",
-  "reasons": [
-   "Looks new: small account (263 followers), introduces itself in its post"
-  ],
-  "round": null,
-  "section": "launched",
-  "summary": "A 60cm desktop humanoid robot platform with 27+ degrees of freedom",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": "https://x.com/figurobot/status/2133799568429179219"
  },
  {
   "clue": "Launch post on X",
@@ -1596,6 +1452,48 @@
   "x_post": null
  },
  {
+  "clue": "Found by Claude's web search",
+  "company": "Landfall",
+  "country": "United States",
+  "day": "2026-12-03",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "spacedirt.beehiiv.com",
+    "source": "agent",
+    "url": "https://spacedirt.beehiiv.com/p/december-s-space-dirt-mid-month-6162"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "Builds quickly set up ports where crewless boats can dock, recharge and communicate.",
+  "id": "landfall",
+  "ids": {
+   "domain": "landfall.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "John Aguillard",
+    "role": "Co-founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "launched",
+  "summary": "Builds quickly set up ports where crewless boats can dock, recharge and communicate.",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It came out of stealth with a seed round; its chief previously worked at SpaceX and drone-boat maker Saronic.",
+  "x_post": null
+ },
+ {
   "clue": "Added to YC's directory",
   "company": "Nutation Research",
   "country": "United States",
@@ -2090,145 +1988,30 @@
   "x_post": "https://x.com/april_robotics/status/2125880141888774389"
  },
  {
-  "clue": "Launch post on X",
-  "company": "Abstract",
-  "country": null,
-  "day": "2026-11-25",
+  "clue": "Shared robotics data on Hugging Face",
+  "company": "Hashtag Robotics",
+  "country": "Turkey",
+  "day": "2026-12-24",
   "evidence": [
    {
     "checked": true,
-    "label": "huggingnews.com",
+    "label": "hashtagrobotics.tr",
     "source": "agent",
-    "url": "https://huggingnews.com/startups/abstract-raises-25m-to-replace-onboard-robot-gpus-with-cloud-ai-fecdfebb"
+    "url": "https://hashtagrobotics.tr"
    },
    {
     "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/abstract"
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/HashtagRobotics/tag-quadruped-policies"
    }
   ],
-  "first_seen": "2026-12-22",
-  "headline": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
-  "id": "abstract",
+  "first_seen": "2026-12-25",
+  "headline": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
+  "id": "hashtagrobotics",
   "ids": {
-   "domain": "abstract.inc",
-   "x_status": "2125650766438523377"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "inferred",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "launch post or video",
-   "raised $2.5M",
-   "seen in two independent places"
-  ],
-  "quote": "We've raised $2.5M from HF0 to build fast & secure inference for robots. Abstract runs your robot's AI in our cloud with a 30ms round trip, so the robot doesn't need a GPU on board and costs less to build. One API key gets you eight robot models, π0.5 and MolmoAct2 included.",
-  "reasons": [
-   "Looks new: small account (3,882 followers), website registered Aug 2026",
-   "Evidence: launch post or video, raised $2.5M, seen in two independent places",
-   "Sources are probably about the same company (same name, both in robotics)"
-  ],
-  "round": {
-   "amount": "$2.5M",
-   "company": "Abstract",
-   "lead": "HF0",
-   "round_type": null
-  },
-  "section": "launched",
-  "summary": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
-  "topics": [
-   "Chips",
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "Raised $2.5M from HF0 and others; its website names NVIDIA, 1X and Innate among customers.",
-  "x_post": "https://x.com/quantbagel/status/2125650766438523377"
- },
- {
-  "clue": "Launch post on X",
-  "company": "Lute",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "techfundingnews.com",
-    "source": "agent",
-    "url": "https://techfundingnews.com/lute-raises-20m-from-otb-ventures-and-forward-one-to-give-robots-a-sense-of-touch/"
-   },
-   {
-    "checked": true,
-    "label": "X post",
-    "source": "agent",
-    "url": "https://x.com/pfbudzianowski/status/2125609202378821722"
-   },
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/lute"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
-  "id": "lute",
-  "ids": {
-   "x_status": "2125609202378821722"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "launch post or video",
-   "raised $20M",
-   "seen in two independent places"
-  ],
-  "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
-  "reasons": [
-   "Looks new: seed stage, small account (3,040 followers), introduces itself in its post",
-   "Evidence: launch post or video, raised $20M, seen in two independent places"
-  ],
-  "round": {
-   "amount": "$20M",
-   "company": "Lute",
-   "lead": "OTB Ventures and FORWARD.one",
-   "round_type": "Seed"
-  },
-  "section": "launched",
-  "summary": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "The CEO was head of AI at PolyAI. The company started in January 2026.",
-  "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
- },
- {
-  "clue": "Added to YC's directory",
-  "company": "Ergodex AI",
-  "country": "United States",
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "ycombinator.com",
-    "source": "agent",
-    "url": "https://www.ycombinator.com/companies/ergodex-ai"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Software that uses AI agents to help design computer chips and check that the designs work.",
-  "id": "ergodexai",
-  "ids": {
-   "domain": "ergodex.ai",
-   "yc": "ergodex-ai"
+   "domain": "hashtagrobotics.tr",
+   "hf": "hashtagrobotics"
   },
   "india": false,
   "lead_only": false,
@@ -2236,28 +2019,34 @@
   "new_today": false,
   "people": [
    {
-    "name": "Yugesh Kothari",
-    "role": "Founder and CEO",
+    "name": "Emine Hanedar",
+    "role": "Founder",
+    "url": null
+   },
+   {
+    "name": "Mert Özbaş",
+    "role": "CEO",
     "url": null
    }
   ],
   "proof": [
+   "public dataset or model",
    "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: website registered Apr 2025, in YC's Fall 2026 batch",
-   "Evidence: seen in two independent places"
+   "Looks new: Hugging Face account opened Aug 2026",
+   "Evidence: public dataset or model, seen in two independent places"
   ],
   "round": null,
-  "section": "launched",
-  "summary": "Software that uses AI agents to help design computer chips and check that the designs work.",
+  "section": "about_to_launch",
+  "summary": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
   "topics": [
-   "Chips"
+   "Robotics"
   ],
   "tracked_investor": null,
   "votes": null,
-  "why": "A Y Combinator company of about 12 people aimed at chip design and testing, a slow and costly step in making any new chip.",
+  "why": "Its investor slides say the software runs live, is billed per movement and has been tested on a real arm.",
   "x_post": null
  },
  {
@@ -2413,6 +2202,63 @@
  },
  {
   "clue": "Shared robotics data on Hugging Face",
+  "company": "XVI Robotics",
+  "country": "China",
+  "day": "2026-12-22",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "xvirobotics.com",
+    "source": "agent",
+    "url": "https://xvirobotics.com"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "headline": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
+  "id": "xvirobotics",
+  "ids": {
+   "domain": "xvirobotics.com",
+   "hf": "xvirobotics"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Flood Sung",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [
+   "public dataset or model",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Mar 2026",
+   "Evidence: public dataset or model, seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Its founder led trial-and-error AI training work at Moonshot AI; its robot movements are so far shown only in software.",
+  "x_post": null
+ },
+ {
+  "clue": "Shared robotics data on Hugging Face",
   "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
   "country": "China",
   "day": "2026-12-21",
@@ -2453,6 +2299,51 @@
   "tracked_investor": null,
   "votes": null,
   "why": "It released a free sample of walking data and offers commercial licences; the sample covers only one person so far.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Embr Robotics",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "stealthstartupspy.substack.com",
+    "source": "agent",
+    "url": "https://stealthstartupspy.substack.com/p/stealth-startup-spy-401"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "Building backpacks and drones that map dry vegetation and spot wildfires early for fire crews.",
+  "id": "embrrobotics",
+  "ids": {
+   "domain": "embr-robotics.ai"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Nav Vasudevan",
+    "role": "Co-founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Building backpacks and drones that map dry vegetation and spot wildfires early for fire crews.",
+  "topics": [
+   "Drones",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "A newsletter on stealth founders says its chief was a senior robotics director at Meta and worked at Amazon; the team is two.",
   "x_post": null
  },
  {
@@ -2719,6 +2610,55 @@
   "x_post": null
  },
  {
+  "clue": "Found by Claude's web search",
+  "company": "PhyAgents",
+  "country": "United States",
+  "day": "2026-12-07",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "phyagents.com",
+    "source": "agent",
+    "url": "https://phyagents.com/"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "Building robot workers that set up and repair equipment in AI data centres.",
+  "id": "phyagents",
+  "ids": {
+   "domain": "phyagents.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Kiran Joshi",
+    "role": "Co-founder and CEO",
+    "url": null
+   },
+   {
+    "name": "Mohana Moorthy",
+    "role": "Co-founder and CTO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Building robot workers that set up and repair equipment in AI data centres.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Its chief ran data-centre AI work at Intel; the other co-founder worked on AI at Apple and on self-driving cars.",
+  "x_post": null
+ },
+ {
   "clue": "New GitHub account",
   "company": "Drakon Defense",
   "country": "United States",
@@ -2964,124 +2904,6 @@
   "x_post": null
  },
  {
-  "clue": "US fundraise filing",
-  "company": "Cleanslate Robotics, Inc.",
-  "country": "United States",
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "cleanslaterobotics.us",
-    "source": "agent",
-    "url": "https://www.cleanslaterobotics.us/"
-   },
-   {
-    "checked": true,
-    "label": "US Form D filing",
-    "source": "formd",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
-  "id": "cleanslaterobotics",
-  "ids": {
-   "cik": "2166655",
-   "domain": "cleanslaterobotics.us"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "fundraise filing",
-   "seen in two independent places"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: filed a first notice of a private fundraise",
-   "Evidence: fundraise filing, seen in two independent places"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "It has a working machine and says it is setting up a first pilot with a large hospitality operator.",
-  "x_post": null
- },
- {
-  "clue": "New GitHub account",
-  "company": "Soryon",
-  "country": "Italy",
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "github.com",
-    "source": "agent",
-    "url": "https://github.com/Soryon-hq"
-   },
-   {
-    "checked": true,
-    "label": "Website",
-    "source": "github",
-    "url": "https://soryon.com"
-   }
-  ],
-  "first_seen": "2026-12-23",
-  "headline": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
-  "id": "soryon",
-  "ids": {
-   "domain": "soryon.com",
-   "github": "soryon-hq"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Marco Macchia",
-    "role": "CEO",
-    "url": null
-   },
-   {
-    "name": "Andrea Manera",
-    "role": "CTO",
-    "url": null
-   },
-   {
-    "name": "Samuele Pedrazzi",
-    "role": "COO",
-    "url": null
-   }
-  ],
-  "proof": [
-   "seen in two independent places"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: GitHub account opened Nov 2026",
-   "Evidence: seen in two independent places"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
-  "topics": [
-   "Drones",
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "Set up in Genoa in September 2026 by a team of robotics engineers, it won a regional start-up prize; pilot due 2027.",
-  "x_post": null
- },
- {
   "clue": "Paper with code or project page",
   "company": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
   "country": null,
@@ -3109,7 +2931,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yifei Zhang",
@@ -3174,7 +2996,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenzhuo Liu",
@@ -3291,6 +3113,84 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+  "country": null,
+  "day": "2026-12-24",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.40954"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/wan-research-group/EmbodiedPerf"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.40954"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://wan-research-group.github.io/EmbodiedPerf/"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "headline": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+  "id": "paper-2612.40954",
+  "ids": {
+   "arxiv": "2612.40954"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yichong Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jiayi Qian",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zishen Wan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Columbia University",
+   "Evidence: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 3,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "MoRA-World: A World Robots Can Practice In",
   "country": null,
   "day": "2026-12-24",
@@ -3317,7 +3217,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Ye Fang",
@@ -3346,7 +3246,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 14,
+  "votes": 17,
   "why": "",
   "x_post": null
  },
@@ -3384,7 +3284,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "WorldEngine AI Inc.",
@@ -3423,7 +3323,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 1,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -3455,7 +3355,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yi Zhang",
@@ -3520,7 +3420,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Ying Wu",
@@ -3583,7 +3483,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Saurav Dosi",
@@ -3648,7 +3548,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Haoyin Fan",
@@ -3712,7 +3612,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Haoxuan Xu",
@@ -3776,7 +3676,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Liding Zhang",
@@ -3814,70 +3714,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-  "country": null,
-  "day": "2026-12-24",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.40954"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://wan-research-group.github.io/EmbodiedPerf/"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-  "id": "paper-2612.40954",
-  "ids": {
-   "arxiv": "2612.40954"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [
-   {
-    "name": "Yichong Zhang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Jiayi Qian",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zishen Wan",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
   "country": null,
   "day": "2026-12-24",
@@ -3904,7 +3740,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yingji Zhong",
@@ -3968,7 +3804,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Mingrui Yu",
@@ -4032,7 +3868,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xingyi He",
@@ -4096,7 +3932,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xiang Li",
@@ -4160,7 +3996,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Aniket Gupta",
@@ -4198,6 +4034,54 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+  "country": null,
+  "day": "2026-12-24",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.41052"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+  "id": "paper-2612.41052",
+  "ids": {
+   "arxiv": "2612.41052"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Lngel Kyo",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 0,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
   "country": null,
   "day": "2026-12-24",
@@ -4224,7 +4108,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zhexuan Xu",
@@ -4288,7 +4172,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jonguk Cheon",
@@ -4352,7 +4236,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Junsung Park",
@@ -4416,7 +4300,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Haocheng Wang",
@@ -4480,7 +4364,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenzhi He",
@@ -4539,7 +4423,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Tianyi Yan",
@@ -4603,7 +4487,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Minghua Liu",
@@ -4667,7 +4551,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Junxiang Pang",
@@ -4694,6 +4578,85 @@
   "tracked_investor": null,
   "votes": null,
   "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.38306"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/WURO-AI/WorldRUA"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.38306"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://wuro-ai.github.io/WorldRUA/"
+   }
+  ],
+  "first_seen": "2026-12-24",
+  "headline": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
+  "id": "paper-2612.38306",
+  "ids": {
+   "arxiv": "2612.38306"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Guangyang Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhibin Qin",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xiaohong Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Shanghai Jiao Tong University",
+   "Evidence: paper, public code, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 31,
+  "why": "It finished 8 of 12 real trials against 5 for the best earlier method. Includes Shanghai Jiao Tong and Singapore's NUS.",
   "x_post": null
  },
  {
@@ -4965,7 +4928,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 14,
+  "votes": 15,
   "why": "",
   "x_post": null
  },
@@ -4997,7 +4960,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yin Xie",
@@ -5026,7 +4989,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 20,
+  "votes": 32,
   "why": "",
   "x_post": null
  },
@@ -5058,7 +5021,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Mohamed Khalid M Jaffar",
@@ -5175,84 +5138,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-  "country": null,
-  "day": "2026-12-23",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.38306"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/WURO-AI/WorldRUA"
-   },
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.38306"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://wuro-ai.github.io/WorldRUA/"
-   }
-  ],
-  "first_seen": "2026-12-24",
-  "headline": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-  "id": "paper-2612.38306",
-  "ids": {
-   "arxiv": "2612.38306"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Guangyang Wu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zhibin Qin",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xiaohong Liu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper",
-   "public code"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Shanghai Jiao Tong University",
-   "Evidence: paper, public code"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 31,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "Fast Touch Processing via Tactile Token Pruning",
   "country": null,
   "day": "2026-12-23",
@@ -5279,7 +5164,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Max Haufe",
@@ -5342,7 +5227,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Matthew McDermott",
@@ -5844,7 +5729,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xinyu Lian",
@@ -5877,7 +5762,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 7,
+  "votes": 9,
   "why": "",
   "x_post": null
  },
@@ -6101,7 +5986,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenzhen Li",
@@ -6229,7 +6114,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Pavan Mantripragada",
@@ -6421,7 +6306,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jinyi Sun",
@@ -6758,7 +6643,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 93,
+  "votes": 94,
   "why": "The authors report up to 30 times faster action generation, which could help robots react quickly. From Tsinghua University and Velabot AI.",
   "x_post": null
  },
@@ -6820,7 +6705,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 32,
+  "votes": 33,
   "why": "Could help turn ordinary video into training material for robot hands. Researchers include a team at China's Ant Group.",
   "x_post": null
  },
@@ -7207,6 +7092,66 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+  "country": null,
+  "day": "2026-12-22",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.35130"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/hahnyuan/MetaEDA-Bench"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "headline": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+  "id": "paper-2612.35130",
+  "ids": {
+   "arxiv": "2612.35130"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yi Ren",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhihang Yuan",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90…",
+  "topics": [
+   "Chips"
+  ],
+  "tracked_investor": null,
+  "votes": 2,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
   "country": null,
   "day": "2026-12-22",
@@ -7278,7 +7223,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 12,
+  "votes": 6,
   "why": "",
   "x_post": null
  },
@@ -7459,7 +7404,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 25,
+  "votes": 29,
   "why": "",
   "x_post": null
  },
@@ -8738,6 +8683,68 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+  "country": null,
+  "day": "2026-12-21",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.34004"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/meituan-longcat/EmbodiGrade"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "headline": "Robot AI that does well on lab tasks still struggles badly with real-world work, a new test finds.",
+  "id": "paper-2612.34004",
+  "ids": {
+   "arxiv": "2612.34004"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Heqing Yang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yang Yi",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "From LongCat",
+   "Evidence: public code, paper, seen in two independent places"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot AI that does well on lab tasks still struggles badly with real-world work, a new test finds.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 39,
+  "why": "Lab demos may overstate what robots can do on the job. Authors are mostly from China's Meituan, with Beihang University.",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "Keep Moving, Robot",
   "country": null,
   "day": "2026-12-21",
@@ -8873,7 +8880,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 26,
+  "votes": 27,
   "why": "Points to a market for safety and monitoring software around robot AI. Authors include Southeast University and the Chinese Academy of Sciences.",
   "x_post": null
  },
@@ -9006,69 +9013,8 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 60,
+  "votes": 61,
   "why": "It solved 98.4% of 1,856 simulated scenes, so new robot skills may need far less hand training. Credited to Amazon's robotics AI lab.",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "country": null,
-  "day": "2026-12-21",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2612.34004"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/meituan-longcat/EmbodiGrade"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "id": "paper-2612.34004",
-  "ids": {
-   "arxiv": "2612.34004"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [
-   {
-    "name": "Heqing Yang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yang Yi",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From LongCat",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 39,
-  "why": "",
   "x_post": null
  },
  {
@@ -9290,7 +9236,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jinwoo Lee",
@@ -11788,7 +11734,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 22,
+  "votes": 21,
   "why": "The authors report it acts 5 to 50 times faster than earlier methods that reason at length before moving.",
   "x_post": null
  },
@@ -11921,7 +11867,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 48,
+  "votes": 157,
   "why": "A large group of university and industry researchers maps the gaps left before robots and headsets can rely on it.",
   "x_post": null
  },
@@ -12195,7 +12141,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -12406,7 +12352,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [],
   "proof": [
    "paper"
@@ -12476,7 +12422,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 45,
+  "votes": 46,
   "why": "",
   "x_post": null
  },
@@ -17711,7 +17657,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 7,
+  "votes": 8,
   "why": "",
   "x_post": null
  },
@@ -19263,7 +19209,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 6,
+  "votes": 7,
   "why": "",
   "x_post": null
  },
@@ -23311,7 +23257,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 16,
+  "votes": 17,
   "why": "",
   "x_post": null
  },
@@ -25051,793 +24997,6 @@
   ],
   "tracked_investor": null,
   "votes": 3,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34347"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/AIRIS-bench/AIRIS"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
-  "id": "paper-2611.34347",
-  "ids": {
-   "arxiv": "2611.34347"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Yuchen Zhou",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Hongsheng Wu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Tencent",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Embodied agents operating around people must not only recognize social cues, but also decide when the available evidence is sufficient, whether to intervene, and how to respond without violating social norms. Existing benchmarks typically evaluate these abilities in isolation…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 18,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.33925"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/aim-uofa/WorldReforge"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
-  "id": "paper-2611.33925",
-  "ids": {
-   "arxiv": "2611.33925"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Zhiyue Zhao",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Mingyu Liu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Zhejiang University",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robot world models are increasingly used to evaluate and plan policies, yet robot training data are dominated by successful demonstrations. Off the happy path, when a grasp is misaligned or mistimed and the object is pushed, tilted, or slips, their predictions break down…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 13,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34671"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/RobbinW/DemoFoundry"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
-  "id": "paper-2611.34671",
-  "ids": {
-   "arxiv": "2611.34671"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Ruixiang Wang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xinyue Yao",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Scaling robot learning requires demonstrations that combine realistic visual observations with reliable action supervision. Simulation-based synthesis faces a substantial visual gap relative to real environments, while video-only generation struggles to maintain physically…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 5,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.33579"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/wongyun-yu/DexEngine"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-  "id": "paper-2611.33579",
-  "ids": {
-   "arxiv": "2611.33579"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Wongyun Yu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Honggeun Kim",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From POSTECH Computer Vision Lab",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 7,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.33922"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/AIGeeksGroup/iMFPO"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
-  "id": "paper-2611.33922",
-  "ids": {
-   "arxiv": "2611.33922"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Lisiyu Pan",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Ting Huang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Peking University",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Flow-based generative policies offer expressive action modeling for embodied control, yet achieving efficient one-step generation under reward-driven policy optimization remains challenging. In particular, evolving action distributions during online reinforcement learning may…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 11,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Metric 4D Modeling for Embodied Perception",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.35119"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/facebookresearch/rlr_scale4d"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Metric 4D Modeling for Embodied Perception",
-  "id": "paper-2611.35119",
-  "ids": {
-   "arxiv": "2611.35119"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Di Liu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xuweiyi Chen",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Meta",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 5,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34675"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/kaiknower/RoboEvo2"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-  "id": "paper-2611.34675",
-  "ids": {
-   "arxiv": "2611.34675"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Chenzhi Liu",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Jiehong Lin",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robots should adapt to unfamiliar environments and acquire new skills through interaction, then execute those skills efficiently with practice. Vision-language-action policies provide efficient control, but often need additional human demonstrations to handle unfamiliar…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 14,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.33915"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
-  "id": "paper-2611.33915",
-  "ids": {
-   "arxiv": "2611.33915"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Zeyang Guan",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Qihao Zhao",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Nanyang Technological University",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "General-purpose multimodal foundation models enable robots to adapt during deployment from observations and execution feedback, without task-specific demonstrations or training. However, the robot retains what it learns only in the model's working context. Once the task ends…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 14,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.33560"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/lmsdss/Skeptic"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-  "id": "paper-2611.33560",
-  "ids": {
-   "arxiv": "2611.33560"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Wenfang Sun",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Jianghao Deng",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Video & Image Sense Lab",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 1,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34778"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/google-research/x-as-policies"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-  "id": "paper-2611.34778",
-  "ids": {
-   "arxiv": "2611.34778"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Yuxiang Lai",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Jike Zhong",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Google",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 12,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.28732"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://entangle-robotics.github.io/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-  "id": "paper-2611.28732",
-  "ids": {
-   "arxiv": "2611.28732"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Chendong Xiang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Chengwen Zhang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 36,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34750"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://serenos.github.io/solve-website"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
-  "id": "paper-2611.34750",
-  "ids": {
-   "arxiv": "2611.34750"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Xiang Li",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Hongyu Zhou",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From NVIDIA",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 4,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.34043"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://baaiy0610.github.io/WISER-RL/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-  "id": "paper-2611.34043",
-  "ids": {
-   "arxiv": "2611.34043"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Kwunhang Wong",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yang Bai",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From University of Hong Kong",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 33,
   "why": "",
   "x_post": null
  },
@@ -27616,160 +26775,5 @@
   "votes": null,
   "why": "It announced a round of over $200 million led by Coatue, with Arm planning to invest, at a value above $2.2 billion once closed.",
   "x_post": "https://x.com/NUVACOREAI/status/2127387663217074234"
- },
- {
-  "clue": "Launch post on X",
-  "company": "Lute",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "techfundingnews.com",
-    "source": "agent",
-    "url": "https://techfundingnews.com/lute-raises-20m-from-otb-ventures-and-forward-one-to-give-robots-a-sense-of-touch/"
-   },
-   {
-    "checked": true,
-    "label": "doomers.ai",
-    "source": "doomers",
-    "url": "https://doomers.ai/launches/lute"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
-  "id": "round-lute",
-  "ids": {
-   "x_status": "2125609202378821722"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "launch post or video",
-   "raised $20M",
-   "seen in two independent places"
-  ],
-  "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
-  "reasons": [
-   "Evidence: launch post or video, raised $20M, seen in two independent places"
-  ],
-  "round": {
-   "amount": "$20M",
-   "company": "Lute",
-   "lead": "OTB Ventures and FORWARD.one",
-   "round_type": "Seed"
-  },
-  "section": "money",
-  "summary": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "The CEO was head of AI at PolyAI. The company started in January 2026.",
-  "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
- },
- {
-  "clue": "Found by Claude's web search",
-  "company": "Abstract",
-  "country": null,
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "huggingnews.com",
-    "source": "agent",
-    "url": "https://huggingnews.com/startups/abstract-raises-25m-to-replace-onboard-robot-gpus-with-cloud-ai-fecdfebb"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
-  "id": "round-abstract",
-  "ids": {
-   "domain": "abstract.inc"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "inferred",
-  "new_today": false,
-  "people": [],
-  "proof": [
-   "raised $2.5M"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: raised $2.5M",
-   "Sources are probably about the same company (same name, both in robotics)"
-  ],
-  "round": {
-   "amount": "$2.5M",
-   "company": "Abstract",
-   "lead": "HF0",
-   "round_type": null
-  },
-  "section": "money",
-  "summary": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
-  "topics": [
-   "Chips",
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "Raised $2.5M from HF0 and others; its website names NVIDIA, 1X and Innate among customers.",
-  "x_post": null
- },
- {
-  "clue": "Found by Claude's web search",
-  "company": "CYRAN AI",
-  "country": "India",
-  "day": "2026-11-25",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "entrackr.com",
-    "source": "agent",
-    "url": "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Makes AI for defence and industry that works on site without an internet connection.",
-  "id": "round-cyranai",
-  "ids": {},
-  "india": true,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Manan Suri",
-    "role": "Founder",
-    "url": null
-   }
-  ],
-  "proof": [
-   "raised $5.4M"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: raised $5.4M"
-  ],
-  "round": {
-   "amount": "$5.4M",
-   "company": "CYRAN AI",
-   "lead": "Singularity Strategic Autonomy Fund",
-   "round_type": null
-  },
-  "section": "money",
-  "summary": "Makes AI for defence and industry that works on site without an internet connection.",
-  "topics": [
-   "Defence"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "IIT Delhi spinout led by a professor there; its incubator reports about $5.4M from the Singularity Strategic Autonomy Fund.",
-  "x_post": null
  }
 ]

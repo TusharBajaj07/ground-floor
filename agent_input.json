@@ -15,44 +15,6 @@
    "votes": null,
    "x_post": null
   },
-  "abstract": {
-   "clue": "Launch post on X",
-   "company": "Abstract",
-   "day": "2026-11-25",
-   "ids": {
-    "domain": "abstract.inc",
-    "x_status": "2125650766438523377"
-   },
-   "links": [
-    "https://huggingnews.com/startups/abstract-raises-25m-to-replace-onboard-robot-gpus-with-cloud-ai-fecdfebb",
-    "https://doomers.ai/launches/abstract"
-   ],
-   "needs_writing": false,
-   "quote": "We've raised $2.5M from HF0 to build fast & secure inference for robots. Abstract runs your robot's AI in our cloud with a 30ms round trip, so the robot doesn't need a GPU on board and costs less to build. One API key gets you eight robot models, π0.5 and MolmoAct2 included.",
-   "section": "launched",
-   "summary": "Runs robots' AI on its own remote computers, so robot makers don't need costly chips inside each robot.",
-   "votes": null,
-   "x_post": "https://x.com/quantbagel/status/2125650766438523377"
-  },
-  "actumark": {
-   "clue": "New GitHub account",
-   "company": "Actumark",
-   "day": "2026-12-21",
-   "ids": {
-    "domain": "actumark.com",
-    "github": "actumark"
-   },
-   "links": [
-    "https://github.com/actumark",
-    "https://actumark.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "The Mark of Record for Physical AI — independent Blue Book, True TCO, BOM/NDAA supply-chain risk & RUID lifecycle registry for humanoid and industrial robots.",
-   "votes": null,
-   "x_post": null
-  },
   "aktoriarobotics": {
    "clue": "Launch post on X",
    "company": "Aktoria Robotics",
@@ -215,25 +177,6 @@
    "votes": null,
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
-  "cleanslaterobotics": {
-   "clue": "US fundraise filing",
-   "company": "Cleanslate Robotics, Inc.",
-   "day": "2026-11-25",
-   "ids": {
-    "cik": "2166655",
-    "domain": "cleanslaterobotics.us"
-   },
-   "links": [
-    "https://www.cleanslaterobotics.us/",
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166655&type=D"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "A machine that scrapes dirty dishes before they go into a commercial dishwasher.",
-   "votes": null,
-   "x_post": null
-  },
   "drakondefense": {
    "clue": "New GitHub account",
    "company": "Drakon Defense",
@@ -270,25 +213,6 @@
    "votes": null,
    "x_post": null
   },
-  "duboislabs": {
-   "clue": "New GitHub account",
-   "company": "du Bois Labs",
-   "day": "2026-12-23",
-   "ids": {
-    "domain": "duboislabs.com",
-    "github": "duboislabs"
-   },
-   "links": [
-    "https://github.com/duboislabs",
-    "https://duboislabs.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Physical AI, Shipbuilding @ Maritime Engineering",
-   "votes": null,
-   "x_post": null
-  },
   "dyno": {
    "clue": "New GitHub account",
    "company": "Dyno",
@@ -305,24 +229,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
-   "votes": null,
-   "x_post": null
-  },
-  "ergodexai": {
-   "clue": "Added to YC's directory",
-   "company": "Ergodex AI",
-   "day": "2026-11-25",
-   "ids": {
-    "domain": "ergodex.ai",
-    "yc": "ergodex-ai"
-   },
-   "links": [
-    "https://www.ycombinator.com/companies/ergodex-ai"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "launched",
-   "summary": "Software that uses AI agents to help design computer chips and check that the designs work.",
    "votes": null,
    "x_post": null
   },
@@ -362,6 +268,23 @@
    "summary": "A 60cm desktop humanoid robot platform with 27+ degrees of freedom",
    "votes": null,
    "x_post": "https://x.com/figurobot/status/2133799568429179219"
+  },
+  "gammarobotics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Gamma Robotics",
+   "day": "2026-12-24",
+   "ids": {
+    "hf": "gammarobotics"
+   },
+   "links": [
+    "https://huggingface.co/GammaRobotics/Gamma-Zero"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “Gamma Zero”.",
+   "votes": null,
+   "x_post": null
   },
   "generalintelligencelabs": {
    "clue": "Launch post on X",
@@ -536,6 +459,23 @@
    "votes": null,
    "x_post": "https://x.com/LamportRobotics/status/2134234405006938342"
   },
+  "latentworlds": {
+   "clue": "Found by Claude's web search",
+   "company": "LatentWorlds",
+   "day": "2026-12-09",
+   "ids": {
+    "domain": "latentworlds.ai"
+   },
+   "links": [
+    "https://techfundingnews.com/latentworlds-31m-seed-robot-fleet-data-layer/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Sells software that stores and organises the recordings robot and self-driving car makers use to train their AI.",
+   "votes": null,
+   "x_post": null
+  },
   "lerrem": {
    "clue": "New GitHub account",
    "company": "Lerrem",
@@ -555,6 +495,23 @@
    "votes": null,
    "x_post": null
   },
+  "lightoriginslightmanip0launchonx29kviewsbreakdownandstats": {
+   "clue": "Launch post on X",
+   "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
+   "day": "2026-12-24",
+   "ids": {
+    "x_status": "2135952698851865085"
+   },
+   "links": [
+    "https://doomers.ai/launches/light-origins-lightmanip-0-launch-on-x-29k-views-breakdown-and-stats"
+   ],
+   "needs_writing": true,
+   "quote": "Introducing LightManip-0. A generalist manipulation model that unifies language reasoning and real-time physical control in a single autoregressive stream. Across embodiments, tasks, and environments. One API. All robots. Zero-shot. Our API is now live. Try it on your robot.",
+   "section": "launched",
+   "summary": "",
+   "votes": null,
+   "x_post": "https://x.com/LightOrigins_/status/2135952698851865085"
+  },
   "lorespace": {
    "clue": "Found by Claude's web search",
    "company": "Lore Space",
@@ -570,39 +527,22 @@
    "votes": null,
    "x_post": null
   },
-  "lute": {
-   "clue": "Launch post on X",
-   "company": "Lute",
-   "day": "2026-11-25",
-   "ids": {
-    "x_status": "2125609202378821722"
-   },
-   "links": [
-    "https://techfundingnews.com/lute-raises-20m-from-otb-ventures-and-forward-one-to-give-robots-a-sense-of-touch/",
-    "https://x.com/pfbudzianowski/status/2125609202378821722",
-    "https://doomers.ai/launches/lute"
-   ],
-   "needs_writing": false,
-   "quote": "I am excited to share: we have raised $20M in seed funding to put physical intelligence to work. At Lute, we're building a new family of foundation models based on tactile input. After 10 months of building and deploying across retail and integrators we are announcing our seed…",
-   "section": "launched",
-   "summary": "Builds robot AI that uses touch as well as sight, for shops and warehouses.",
-   "votes": null,
-   "x_post": "https://x.com/pfbudzianowski/status/2125609202378821722"
-  },
   "maqiaai": {
    "clue": "Shared robotics data on Hugging Face",
    "company": "maqia AI",
    "day": "2026-12-23",
    "ids": {
+    "domain": "maqia.ai",
     "hf": "maqia"
    },
    "links": [
+    "https://maqia.ai/research/ncm-r0-1/",
     "https://huggingface.co/maqia/NCM-R0.1-release"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "Uploaded 1 robotics model, starting with “NCM R0.1 release”.",
+   "summary": "Makes AI software that controls robot arms and aims to keep them working when things around them change.",
    "votes": null,
    "x_post": null
   },
@@ -617,10 +557,10 @@
    "links": [
     "https://www.ycombinator.com/companies/mayter"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Robot-powered mechanic shops",
+   "summary": "Runs a car repair shop in San Francisco and is building robots to do routine jobs like tyres and oil changes.",
    "votes": null,
    "x_post": null
   },
@@ -678,6 +618,23 @@
    "votes": null,
    "x_post": "https://x.com/hasnainbaig06/status/2128534690630193366"
   },
+  "nameplate": {
+   "clue": "Found by Claude's web search",
+   "company": "Nameplate",
+   "day": "2026-12-14",
+   "ids": {
+    "domain": "nameplate.co"
+   },
+   "links": [
+    "https://nameplate.co/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Setting up as a US contract factory that builds robots and drones for other companies, from first units onwards.",
+   "votes": null,
+   "x_post": null
+  },
   "nanjingbsrintelligencetechnology": {
    "clue": "Shared robotics data on Hugging Face",
    "company": "Nanjing BSR Intelligence Technology Co., Ltd.",
@@ -734,25 +691,6 @@
    "votes": null,
    "x_post": null
   },
-  "onlymechs": {
-   "clue": "New GitHub account",
-   "company": "OnlyMechs",
-   "day": "2026-12-24",
-   "ids": {
-    "domain": "onlymechs.com",
-    "github": "onlymechs"
-   },
-   "links": [
-    "https://github.com/onlymechs",
-    "https://onlymechs.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Drones, robots and the computer vision that drives them. Code from an engineering log, built in public.",
-   "votes": null,
-   "x_post": null
-  },
   "oraqonlabs": {
    "clue": "Found by Claude's web search",
    "company": "Oraqon Labs",
@@ -785,24 +723,6 @@
    "summary": "Captures dexterous hand-object interactions almost anywhere and turns them into simulation data",
    "votes": null,
    "x_post": "https://x.com/DanielXieee/status/2135805576118739239"
-  },
-  "paper-2611.36464": {
-   "clue": "Paper with code or project page",
-   "company": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-   "day": "2026-11-26",
-   "ids": {
-    "arxiv": "2611.36464"
-   },
-   "links": [
-    "https://huggingface.co/papers/2611.36464",
-    "https://github.com/NJU-LINK/EmbodiedExploreGym"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "In a new virtual world where AI must explore and remember to finish chores, the best model completed 67%.",
-   "votes": 89,
-   "x_post": null
   },
   "paper-2612.04362": {
    "clue": "Paper with code or project page",
@@ -931,22 +851,22 @@
    "votes": 50,
    "x_post": null
   },
-  "paper-2612.33998": {
+  "paper-2612.31362": {
    "clue": "Paper with code or project page",
-   "company": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-   "day": "2026-12-21",
+   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "day": "2026-12-18",
    "ids": {
-    "arxiv": "2612.33998"
+    "arxiv": "2612.31362"
    },
    "links": [
-    "https://huggingface.co/papers/2612.33998",
-    "https://github.com/xiarunyang/awesome-Rua-Harness"
+    "https://huggingface.co/papers/2612.31362",
+    "https://github.com/spatial-agi/awesome-spatial-intelligence"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime…",
-   "votes": 26,
+   "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
+   "votes": 157,
    "x_post": null
   },
   "paper-2612.34004": {
@@ -1022,8 +942,8 @@
    "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "AI that writes computer code can teach a humanoid robot new movements and improve by learning from its failures.",
-   "votes": 60,
+   "summary": "AI that writes computer code can teach a simulated humanoid robot new movements and learn from its failures.",
+   "votes": 61,
    "x_post": null
   },
   "paper-2612.37032": {
@@ -1037,11 +957,11 @@
     "https://huggingface.co/papers/2612.37032",
     "https://github.com/ant-research/Touch-AoE"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the…",
-   "votes": 32,
+   "summary": "AI learns to estimate from head-camera video where hands touch objects and how the feel changes.",
+   "votes": 33,
    "x_post": null
   },
   "paper-2612.37079": {
@@ -1055,11 +975,11 @@
     "https://huggingface.co/papers/2612.37079",
     "https://github.com/ky-ji/OneFlow"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
-   "votes": 93,
+   "summary": "A software change lets existing robot AI choose its movements much faster, without retraining.",
+   "votes": 94,
    "x_post": null
   },
   "paper-2612.38306": {
@@ -1080,6 +1000,24 @@
    "section": "papers",
    "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it…",
    "votes": 31,
+   "x_post": null
+  },
+  "paper-2612.38897": {
+   "clue": "Paper with code or project page",
+   "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "day": "2026-12-23",
+   "ids": {
+    "arxiv": "2612.38897"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.38897",
+    "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous…",
+   "votes": 32,
    "x_post": null
   },
   "parallaxspace": {
@@ -1171,23 +1109,6 @@
    "votes": null,
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
   },
-  "reactivelabs": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Reactive Labs",
-   "day": "2026-12-22",
-   "ids": {
-    "hf": "reactive-labs"
-   },
-   "links": [
-    "https://huggingface.co/datasets/reactive-labs/robot-diagnostics"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Closed-loop autonomous-driving safety validation tasks across five shared worlds: urban robotaxi, highway pilot, automated valet parking, open-pit mining haul, and campus shuttle.",
-   "votes": null,
-   "x_post": null
-  },
   "reflectionrobotics": {
    "clue": "Reported leaving stealth",
    "company": "Reflection Robotics",
@@ -1253,21 +1174,6 @@
    "quote": "",
    "section": "money",
    "summary": "Software that links the Indian military's sensors, drones and command systems into one shared picture.",
-   "votes": null,
-   "x_post": null
-  },
-  "round-cyranai": {
-   "clue": "Found by Claude's web search",
-   "company": "CYRAN AI",
-   "day": "2026-11-25",
-   "ids": {},
-   "links": [
-    "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "money",
-   "summary": "Makes AI for defence and industry that works on site without an internet connection.",
    "votes": null,
    "x_post": null
   },
@@ -1547,25 +1453,6 @@
    "votes": null,
    "x_post": null
   },
-  "solumrobotics": {
-   "clue": "New GitHub account",
-   "company": "Solum Robotics",
-   "day": "2026-12-23",
-   "ids": {
-    "domain": "solumrobotics.com",
-    "github": "solum-robotics"
-   },
-   "links": [
-    "https://github.com/Solum-Robotics",
-    "https://solumrobotics.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Independent research and development in autonomous robotics, embedded systems, edge intelligence, and sustainable agriculture in extreme environments.",
-   "votes": null,
-   "x_post": null
-  },
   "somana": {
    "clue": "Hiring early staff",
    "company": "Somana",
@@ -1580,25 +1467,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Builds custom robots and machines that work in the factories of very large companies.",
-   "votes": null,
-   "x_post": null
-  },
-  "soryon": {
-   "clue": "New GitHub account",
-   "company": "Soryon",
-   "day": "2026-11-25",
-   "ids": {
-    "domain": "soryon.com",
-    "github": "soryon-hq"
-   },
-   "links": [
-    "https://github.com/Soryon-hq",
-    "https://soryon.com"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Is building software that sends drones and ground robots to check ports and industrial sites after alarms.",
    "votes": null,
    "x_post": null
   },
@@ -1626,13 +1494,13 @@
     "github": "tensbot"
    },
    "links": [
-    "https://github.com/tensbot",
-    "https://tensbot.dev"
+    "https://tensbot.dev",
+    "https://github.com/tensbot"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "Embodied intelligence & industrial line automation",
+   "summary": "Builds robot work stations that move parts, assemble and inspect them on factory lines.",
    "votes": null,
    "x_post": null
   },
@@ -1690,6 +1558,21 @@
    "votes": null,
    "x_post": "https://x.com/VerneRobotics/status/2127417389834740215"
   },
+  "verraspace": {
+   "clue": "Found by Claude's web search",
+   "company": "Verra Space",
+   "day": "2026-12-01",
+   "ids": {},
+   "links": [
+    "https://www.eurekalert.org/news-releases/1154390"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes AI that works out what objects in orbit are and whether they risk hitting satellites.",
+   "votes": null,
+   "x_post": null
+  },
   "voltwing": {
    "clue": "Found by Claude's web search",
    "company": "Voltwing",
@@ -1704,25 +1587,6 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes battery packs in the US for small military drones.",
-   "votes": null,
-   "x_post": null
-  },
-  "whosontheclock": {
-   "clue": "New GitHub account",
-   "company": "Who's On The Clock?",
-   "day": "2026-12-23",
-   "ids": {
-    "domain": "whosontheclock.com",
-    "github": "whosontheclock"
-   },
-   "links": [
-    "https://github.com/whosontheclock",
-    "https://whosontheclock.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "How much of your workday AI and robots touch, for more than 900 U.S. jobs, with sources.",
    "votes": null,
    "x_post": null
   },
@@ -1744,7 +1608,7 @@
    "x_post": null
   }
  },
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",
@@ -1770,14 +1634,13 @@
   "Prime Minute",
   "World Mechanics",
   "Reflection Robotics",
+  "LatentWorlds",
   "Mecka",
   "Ceres",
   "Loombotic",
   "Zero Industries",
   "TerraFirma",
-  "NUVACORE",
-  "Lute",
-  "Abstract",
-  "CYRAN AI"
+  "Verra Space",
+  "NUVACORE"
  ]
 }

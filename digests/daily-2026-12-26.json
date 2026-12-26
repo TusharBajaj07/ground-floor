@@ -1,0 +1,202 @@
+{
+ "cards": [
+  {
+   "clue": "Launch post on X",
+   "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
+   "country": null,
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "doomers.ai",
+     "source": "doomers",
+     "url": "https://doomers.ai/launches/light-origins-lightmanip-0-launch-on-x-29k-views-breakdown-and-stats"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "headline": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats launched on X",
+   "id": "lightoriginslightmanip0launchonx29kviewsbreakdownandstats",
+   "ids": {
+    "x_status": "2135952698851865085"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "Introducing LightManip-0. A generalist manipulation model that unifies language reasoning and real-time physical control in a single autoregressive stream. Across embodiments, tasks, and environments. One API. All robots. Zero-shot. Our API is now live. Try it on your robot.",
+   "reasons": [
+    "Looks new: small account (1,719 followers), introduces itself in its post"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": "https://x.com/LightOrigins_/status/2135952698851865085"
+  },
+  {
+   "clue": "Found by Claude's web search",
+   "company": "Embr Robotics",
+   "country": null,
+   "day": "2026-12-21",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "stealthstartupspy.substack.com",
+     "source": "agent",
+     "url": "https://stealthstartupspy.substack.com/p/stealth-startup-spy-401"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "headline": "Building backpacks and drones that map dry vegetation and spot wildfires early for fire crews.",
+   "id": "embrrobotics",
+   "ids": {
+    "domain": "embr-robotics.ai"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Nav Vasudevan",
+     "role": "Co-founder and CEO",
+     "url": null
+    }
+   ],
+   "proof": [],
+   "quote": "",
+   "reasons": [],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Building backpacks and drones that map dry vegetation and spot wildfires early for fire crews.",
+   "topics": [
+    "Drones",
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "A newsletter on stealth founders says its chief was a senior robotics director at Meta and worked at Amazon; the team is two.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "country": null,
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.41052"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "headline": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "id": "paper-2612.41052",
+   "ids": {
+    "arxiv": "2612.41052"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Lngel Kyo",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 0,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.35130"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/hahnyuan/MetaEDA-Bench"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "headline": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "id": "paper-2612.35130",
+   "ids": {
+    "arxiv": "2612.35130"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yi Ren",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhihang Yuan",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90…",
+   "topics": [
+    "Chips"
+   ],
+   "tracked_investor": null,
+   "votes": 2,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-26",
+ "kind": "daily",
+ "note": null
+}
