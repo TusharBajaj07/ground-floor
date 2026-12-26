@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-26",
+ "searches": [
+  "robotics startup out of stealth December 24 2026",
+  "\"today we're launching\" robot OR drone company December 2026 founder",
+  "Bengaluru startup unveils first robot December 2026",
+  "Mumbai OR Pune OR Delhi deep tech startup launches drone OR satellite first product December 2026",
+  "Hyderabad startup unveils humanoid OR chip OR space hardware December 2026 founders",
+  "IIT OR IISc spinout December 2026 raises pre-seed robotics OR semiconductor OR battery",
+  "\"excited to share what we've been building\" OR \"introducing\" robot hand startup December 2026 (linkedin.com, x.com, youtube.com)",
+  "chip startup emerges from stealth December 23 2026 seed",
+  "factory automation OR machine tool startup launches first product December 2026 seed founders",
+  "defense tech startup out of stealth December 2026 unmanned seed founded 2025",
+  "battery OR motor startup emerges from stealth December 2026",
+  "\"our first robot\" \"we left our jobs\" OR \"after months of building\" December 2026",
+  "satellite OR space startup out of stealth December 2026 seed announcement",
+  "entrackr OR inc42 December 25 2026 raises seed robotics OR drone OR spacetech startup",
+  "robot training data startup launch December 2026 Y Combinator",
+  "\"founding engineer\" stealth robotics startup December 2026 hiring",
+  "\"first engineer\" drone OR robot startup India hiring December 2026",
+  "leaves Boston Dynamics OR Figure OR Skydio to start new robotics company December 2026",
+  "India incubator new cohort December 2026 robotics drone startups IIT Madras OR ARTPARK OR SINE",
+  "new university spinout robot company announced December 2026",
+  "YourStory OR Inc42 December 2026 Indian robotics startup founded 2026 pre-seed robot prototype",
+  "new startup launch December 2026 humanoid home robot preorder",
+  "Chennai OR Kochi OR Ahmedabad startup unveils drone OR robot December 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Landfall",
+   "section": "launched",
+   "card": null,
+   "what": "Builds quickly set up ports where crewless boats can dock, recharge and communicate.",
+   "why": "It came out of stealth with a seed round; its chief previously worked at SpaceX and drone-boat maker Saronic.",
+   "published_at": "2026-12-03",
+   "website": "https://landfall.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "John Aguillard",
+     "role": "Co-founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://spacedirt.beehiiv.com/p/december-s-space-dirt-mid-month-6162",
+    "https://stealthstartupspy.substack.com/p/stealth-startup-spy-398",
+    "https://landfall.com/"
+   ]
+  },
+  {
+   "company": "Embr Robotics",
+   "section": "about_to_launch",
+   "card": null,
+   "what": "Building backpacks and drones that map dry vegetation and spot wildfires early for fire crews.",
+   "why": "A newsletter on stealth founders says its chief was a senior robotics director at Meta and worked at Amazon; the team is two.",
+   "published_at": "2026-12-21",
+   "website": "https://www.embr-robotics.ai",
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [
+    {
+     "name": "Nav Vasudevan",
+     "role": "Co-founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://stealthstartupspy.substack.com/p/stealth-startup-spy-401",
+    "https://www.embr-robotics.ai/"
+   ]
+  },
+  {
+   "company": "PhyAgents",
+   "section": "about_to_launch",
+   "card": null,
+   "what": "Building robot workers that set up and repair equipment in AI data centres.",
+   "why": "Its chief ran data-centre AI work at Intel; the other co-founder worked on AI at Apple and on self-driving cars.",
+   "published_at": "2026-12-07",
+   "website": "https://phyagents.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Kiran Joshi",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Mohana Moorthy",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://phyagents.com/",
+    "https://stealthstartupspy.substack.com/p/stealth-startup-spy-397"
+   ]
+  },
+  {
+   "company": "XVI Robotics",
+   "section": "about_to_launch",
+   "card": "xvirobotics",
+   "what": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
+   "why": "Its founder led trial-and-error AI training work at Moonshot AI; its robot movements are so far shown only in software.",
+   "published_at": "2026-12-22",
+   "website": "https://xvirobotics.com",
+   "x_post": null,
+   "country": "China",
+   "raised": null,
+   "people": [
+    {
+     "name": "Flood Sung",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://xvirobotics.com",
+    "https://floodsung.github.io/",
+    "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
+   ]
+  },
+  {
+   "company": "Hashtag Robotics",
+   "section": "about_to_launch",
+   "card": "hashtagrobotics",
+   "what": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
+   "why": "Its investor slides say the software runs live, is billed per movement and has been tested on a real arm.",
+   "published_at": "2026-12-24",
+   "website": "https://hashtagrobotics.tr",
+   "x_post": null,
+   "country": "Turkey",
+   "raised": null,
+   "people": [
+    {
+     "name": "Emine Hanedar",
+     "role": "Founder",
+     "url": null
+    },
+    {
+     "name": "Mert Özbaş",
+     "role": "CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://hashtagrobotics.tr",
+    "https://hashtagrobotics.tr/en/investors/pitch-deck"
+   ]
+  },
+  {
+   "company": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "section": "papers",
+   "card": "paper-2612.34004",
+   "what": "Robot AI that does well on lab tasks still struggles badly with real-world work, a new test finds.",
+   "why": "Lab demos may overstate what robots can do on the job. Authors are mostly from China's Meituan, with Beihang University.",
+   "published_at": "2026-12-21",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.34004"
+   ]
+  },
+  {
+   "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "section": "papers",
+   "card": "paper-2612.38306",
+   "what": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
+   "why": "It finished 8 of 12 real trials against 5 for the best earlier method. Includes Shanghai Jiao Tong and Singapore's NUS.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.38306",
+    "https://wuro-ai.github.io/WorldRUA/"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Dyno",
+   "reason": "open-source programming language project; no company named"
+  },
+  {
+   "company": "FIGUROBOT R1",
+   "reason": "further product from a company founded in 2024 that launched a companion robot on 19 Oct 2026"
+  },
+  {
+   "company": "Kin3tiq Playground launch on X: 1.5K views, breakdown and stats",
+   "reason": "browser demo and crypto-token data project; no company or founders named"
+  },
+  {
+   "company": "Lamport Robotics",
+   "reason": "humanoid is still a design; first physical prototype not yet built"
+  },
+  {
+   "company": "Origami Robotics",
+   "reason": "YC Winter 2026 company; product update after its glove launched 21 Oct 2026"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "founded 2022; makes parts for mining, farming and other industries"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker, not robotics or deep tech"
+  }
+ ]
+}
