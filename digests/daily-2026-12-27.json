@@ -1,0 +1,49 @@
+{
+ "cards": [
+  {
+   "clue": "Launch video on X",
+   "company": "Akai Space",
+   "country": "India",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/akai-space"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "headline": "Akai Space launched AkaiEgo Tac1",
+   "id": "akaispace",
+   "ids": {
+    "x_status": "2136084481031410006"
+   },
+   "india": true,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: seed stage"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "A parallel-jaw tactile gripper for robot learning and data collection",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": "https://x.com/akaispacexyz/status/2136084481031410006"
+  }
+ ],
+ "date": "2026-12-27",
+ "kind": "daily",
+ "note": null
+}
