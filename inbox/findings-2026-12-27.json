@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-27",
+ "searches": [
+  "robotics startup emerges from stealth seed December 2026 this week",
+  "\"introducing our first robot\" founder December 2026 (x.com, linkedin.com, youtube.com)",
+  "Indian drone startup unveils first product December 2026 founded 2025",
+  "Bengaluru robotics startup raises pre-seed December 2026 humanoid OR warehouse robot",
+  "Pune OR Delhi OR Hyderabad OR Mumbai deeptech startup chip OR battery OR satellite seed round December 2026",
+  "IIT Kanpur OR IIT Bombay OR IISc spinout unveils robot December 2026",
+  "\"now taking orders\" OR \"pre-orders open\" startup robot December 2026",
+  "satellite startup announces pre-seed out of stealth December 22 2026",
+  "stealth startup robotics founder left Tesla OR Waymo OR Unitree December 2026",
+  "China embodied intelligence startup angel round December 2026",
+  "\"founding engineer\" drone startup December 2026 India",
+  "defence tech startup emerges from stealth December 2026 Europe",
+  "Stealth Startup Spy December 2026 robotics drone founders",
+  "India 2026 robotics startup raises pre-seed robot arm OR drone OR underwater robot",
+  "robot hand OR robot motors startup out of stealth December 2026",
+  "chip startup out of stealth December 2026 seed photonics OR edge AI",
+  "battery OR materials OR machine tool startup emerges from stealth December 2026",
+  "university spinout humanoid OR drone company launch December 2026",
+  "entrackr December 2026 seed round drone OR space OR robotics startup India",
+  "IIT Madras OR ARTPARK OR T-Hub December 2026 new incubator cohort robotics drone startups",
+  "researcher leaves DeepMind OR Physical Intelligence OR NVIDIA to found robotics startup December 2026",
+  "stealth robotics founding engineer job San Francisco December 2026",
+  "Indian startup unveils robot prototype December 2026 Ahmedabad OR Kochi OR Chennai OR Indore",
+  "Show HN OR Launch HN December 2026 robot startup"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Beacon Photonics",
+   "section": "launched",
+   "card": null,
+   "what": "Makes tiny lasers built into computer chips, for quantum computers, sensors and AI data centres.",
+   "why": "Raised a seed round as it came out of stealth; it is led by co-founders Gordon Keeler and Christopher Poulton.",
+   "published_at": "2026-12-08",
+   "website": "https://www.beaconphotonics.com/",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$20M",
+    "round_type": "Seed",
+    "lead": "Playground Global"
+   },
+   "people": [
+    {
+     "name": "Gordon Keeler",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Christopher Poulton",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://compoundsemiconductor.net/article/126092/DARPA-backed_photonics_spin-out_raises_20m",
+    "https://thequantuminsider.com/2026/12/08/beacon-photonics-raises-20-million-silicon-laser-technology/"
+   ]
+  },
+  {
+   "company": "LogicOrigin",
+   "section": "launched",
+   "card": null,
+   "what": "Chinese start-up whose software lets AI write the instructions that steer robots in factories and services.",
+   "why": "Founded in August 2026, it is led by the former head of a robot AI team at chip maker Horizon Robotics.",
+   "published_at": "2026-12-10",
+   "website": null,
+   "x_post": null,
+   "country": "China",
+   "raised": {
+    "amount": "$15M",
+    "round_type": "Angel",
+    "lead": "Hesai Technology"
+   },
+   "people": [
+    {
+     "name": "Yin Wei",
+     "role": "CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://dealroom.co/news/180714-china-s-logicorigin-raises-15-million-to-build-a-physical-claude-code/",
+    "https://ventureburn.com/logicorigin-raises-15-million/"
+   ]
+  },
+  {
+   "company": "AtomCrest",
+   "section": "money",
+   "card": null,
+   "what": "Building a system that spots hidden flaws in materials while they are being made, for manufacturers.",
+   "why": "It has a working lab prototype aimed at battery and chip makers; it still has to prove itself on a factory line.",
+   "published_at": "2026-12-10",
+   "website": null,
+   "x_post": null,
+   "country": "India",
+   "raised": {
+    "amount": "Rs 10 crore",
+    "round_type": "Pre-seed",
+    "lead": "Speciale Invest"
+   },
+   "people": [
+    {
+     "name": "Shubhabroto Mukherjee",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Amee Shah",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://indianstartupnews.com/funding/deeptech-startup-atomcrest-raises-rs-10-crore-to-catch-material-defects-before-they-cost-manufacturers-12895860",
+    "https://www.ciol.com/funding-acquistion-merger/atomcrest-raises-10-crore-to-build-ai-led-material-inspection-tech-12899520"
+   ]
+  },
+  {
+   "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "section": "papers",
+   "card": "paper-2612.38897",
+   "what": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
+   "why": "It matched or beat a rival on 10 tests using 2 to 24 times less data, which could cut the cost of video AI.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.38897",
+    "https://arxiv.org/abs/2612.38897"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Gamma Robotics",
+   "reason": "only robot software tested in simulation uploaded; no website, founders or product shown"
+  },
+  {
+   "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
+   "reason": "further model release; the company raised a Pre-A round in August 2026, past seed stage"
+  }
+ ]
+}
