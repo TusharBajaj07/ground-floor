@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-28",
+ "searches": [
+  "\"today we're launching\" robot startup founder December 27 2026",
+  "Bengaluru startup unveils first robot OR drone December 2026 founders pre-seed",
+  "Mumbai OR Pune startup launches first satellite OR chip OR battery product December 2026",
+  "Delhi OR Hyderabad deep tech startup out of stealth December 2026 defence drones OR factory automation",
+  "IIT Delhi OR IIT Hyderabad OR IISc spinout launches robot December 2026",
+  "robotics startup emerges from stealth December 28 2026",
+  "\"after months of building\" OR \"we left our jobs to build\" robot startup (linkedin.com, x.com, youtube.com)",
+  "satellite OR space startup emerges from stealth December 2026 pre-seed",
+  "humanoid OR robot hand startup introducing first product December 2026",
+  "robot data startup launches December 2026 seed",
+  "chip startup emerges from stealth December 2026 seed",
+  "entrackr December 2026 pre-seed robotics OR drone OR spacetech startup raises",
+  "\"founding engineer\" stealth robotics startup India December 2026 Bengaluru",
+  "\"founding engineer\" stealth automation robotics startup December 2026 San Francisco OR Europe",
+  "leaving Agility OR 1X OR Zipline OR ANYbotics to start a new robotics company December 2026",
+  "new spinout robotics December 2026 ETH Zurich OR CMU OR MIT OR IIT Madras",
+  "India incubator December 2026 new cohort robotics drones SINE OR FITT OR iCreate OR T-Hub",
+  "Indian startup raises funding December 23-24 2026 drone OR robotics OR spacetech seed",
+  "Launch HN OR Show HN robot hardware December 2026",
+  "battery OR motor OR machine tool startup out of stealth December 2026 seed",
+  "underwater OR agricultural OR inspection robot startup first product December 2026",
+  "robot pre-orders new startup December 2026",
+  "\"first demo\" India founder robot OR drone December 2026 (linkedin.com, x.com, youtube.com)",
+  "defence tech startup emerges from stealth December 2026 pre-seed Ukraine OR Europe",
+  "Founders Inc Blueprint II batch December 2026 robotics teams",
+  "IIT Madras OR IIT Bombay student founders unveil drone OR robot prototype December 2026"
+ ],
+ "note": "A quiet Christmas week with few new launches. The ones we found aim at practical jobs: Mayter is building robots for routine car servicing, and KrateoSky makes self-flying drones in the US for business and defence customers.",
+ "items": [
+  {
+   "company": "Veylantis",
+   "section": "about_to_launch",
+   "card": "veylantis",
+   "what": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+   "why": "Seeking pre-seed money: the wheeled base is built and mine finding works in simulation, but no radar or arm is fitted yet.",
+   "published_at": "2026-12-26",
+   "website": "https://veylantis.io",
+   "x_post": null,
+   "country": "Ukraine",
+   "raised": null,
+   "people": [
+    {
+     "name": "Alina Tiutiunnyk",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Mike Schaeffer",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Bogdan Tishchenko",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://veylantis.io",
+    "https://github.com/veylantis"
+   ]
+  },
+  {
+   "company": "Exsilico",
+   "section": "about_to_launch",
+   "card": null,
+   "what": "Building a lab run by AI and robots that invents new materials, starting with ones for batteries and chips.",
+   "why": "Built a 1,600 sq ft robot lab in seven weeks at the Founders, Inc. programme and is raising $4M.",
+   "published_at": "2026-12-08",
+   "website": "https://www.exsilico.ai",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "John Dagdelen",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Hugo Hernández",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://www.exsilico.ai"
+   ]
+  },
+  {
+   "company": "Viscous Robotics",
+   "section": "about_to_launch",
+   "card": null,
+   "what": "Building a two-armed underwater robot to take on jobs that human divers do today, such as polishing ship propellers.",
+   "why": "One robot arm already works in a test tank; the full underwater vehicle is still in development.",
+   "published_at": "2026-12-08",
+   "website": "https://viscousrobotics.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Gavin Chan",
+     "role": "Founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://viscousrobotics.com"
+   ]
+  },
+  {
+   "company": "Makoti",
+   "section": "about_to_launch",
+   "card": null,
+   "what": "A homebuilder planning to use a tracked robot with an arm to put up house wall frames on the building site.",
+   "why": "Run by two brothers who grew up building houses; it is raising $2M and has only shown small bench tests so far.",
+   "published_at": "2026-12-08",
+   "website": "https://makoti.build",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "JD Keller",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Zak Keller",
+     "role": "Co-founder and CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://f.inc/portfolio/makoti"
+   ]
+  },
+  {
+   "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "section": "papers",
+   "card": "paper-2612.38897",
+   "what": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
+   "why": "It matched or beat a rival on 10 tests using 2 to 24 times less data, which could cut the cost of video AI.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.38897",
+    "https://arxiv.org/abs/2612.38897"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Akai Space",
+   "reason": "further product from a company already shipping robot data-capture hardware; active since at least 2025"
+  },
+  {
+   "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
+   "reason": "further model release; the company raised a Pre-A round in August 2026, past seed stage"
+  },
+  {
+   "company": "Gamma Robotics",
+   "reason": "only robot software tested in simulation uploaded; no website, founders or product shown"
+  },
+  {
+   "company": "COPP",
+   "reason": "open-source motion planning project, not a new company"
+  },
+  {
+   "company": "Telenauts",
+   "reason": "one person's research project, not a company"
+  },
+  {
+   "company": "LuchLabs",
+   "reason": "personal hobby site"
+  },
+  {
+   "company": "Yuga AI Labs",
+   "reason": "business software and web development services; no robot product"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "laser cutting and metal parts manufacturer raising growth money, not a new technology company"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker"
+  }
+ ]
+}
