@@ -1,0 +1,107 @@
+{
+ "cards": [
+  {
+   "clue": "Show HN post",
+   "company": "RoboticsLab",
+   "country": null,
+   "day": "2026-12-27",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hacker News",
+     "source": "hackernews",
+     "url": "https://news.ycombinator.com/item?id=51071947"
+    },
+    {
+     "checked": true,
+     "label": "Website",
+     "source": "hackernews",
+     "url": "https://roboticslab.work/"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "headline": "RoboticsLab – Interactive 3D microcontroller workbench in WebGL",
+   "id": "roboticslab",
+   "ids": {
+    "domain": "roboticslab.work"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Dec 2026, introduces itself in its post"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Interactive 3D microcontroller workbench in WebGL",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "country": null,
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.40783"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "headline": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "id": "paper-2612.40783",
+   "ids": {
+    "arxiv": "2612.40783"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Weiyao Zhang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Guojin Zhong",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Fudan University",
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 6,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-28",
+ "kind": "daily",
+ "note": null
+}

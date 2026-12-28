@@ -1,0 +1,869 @@
+{
+ "cards": [
+  {
+   "clue": "Launch video on X",
+   "company": "XVI Robotics",
+   "country": "China",
+   "day": "2026-12-25",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "xvirobotics.com",
+     "source": "agent",
+     "url": "https://xvirobotics.com"
+    },
+    {
+     "checked": true,
+     "label": "launchvideo.com",
+     "source": "launchvideo",
+     "url": "https://www.launchvideo.com/directory/xvi-robotics"
+    },
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "headline": "XVI Robotics launched XVI NavBench",
+   "id": "xvirobotics",
+   "ids": {
+    "domain": "xvirobotics.com",
+    "hf": "xvirobotics",
+    "x_status": "2136484712487289317"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "inferred",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Flood Sung",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "proof": [
+    "public dataset or model",
+    "launch post or video",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Mar 2026, seed stage",
+    "Evidence: public dataset or model, launch post or video, seen in two independent places",
+    "Sources are probably about the same company (same name, both in robotics)"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Its founder led trial-and-error AI training work at Moonshot AI; its robot movements are so far shown only in software.",
+   "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
+  },
+  {
+   "clue": "Added to YC's directory",
+   "company": "Mayter",
+   "country": "United States",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "ycombinator.com",
+     "source": "agent",
+     "url": "https://www.ycombinator.com/companies/mayter"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Runs a car repair shop in San Francisco and is building robots to do routine jobs like tyres and oil changes.",
+   "id": "mayter",
+   "ids": {
+    "domain": "mayter.ai",
+    "yc": "mayter"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Guhan Krishnan",
+     "role": "Founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Swayam Shrimali",
+     "role": "Founder and CTO",
+     "url": null
+    }
+   ],
+   "proof": [
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Sep 2026, in YC's Winter 2027 batch",
+    "Evidence: seen in two independent places"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Runs a car repair shop in San Francisco and is building robots to do routine jobs like tyres and oil changes.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "It is in Y Combinator's Winter 2027 batch and works from its own shop, serving drivers and vehicle fleets.",
+   "x_post": null
+  },
+  {
+   "clue": "Show HN post",
+   "company": "RoboticsLab",
+   "country": null,
+   "day": "2026-12-27",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hacker News",
+     "source": "hackernews",
+     "url": "https://news.ycombinator.com/item?id=51071947"
+    },
+    {
+     "checked": true,
+     "label": "Website",
+     "source": "hackernews",
+     "url": "https://roboticslab.work/"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "headline": "RoboticsLab – Interactive 3D microcontroller workbench in WebGL",
+   "id": "roboticslab",
+   "ids": {
+    "domain": "roboticslab.work"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Dec 2026, introduces itself in its post"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Interactive 3D microcontroller workbench in WebGL",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Hashtag Robotics",
+   "country": "Turkey",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "hashtagrobotics.tr",
+     "source": "agent",
+     "url": "https://hashtagrobotics.tr"
+    },
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/HashtagRobotics/tag-quadruped-policies"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "headline": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
+   "id": "hashtagrobotics",
+   "ids": {
+    "domain": "hashtagrobotics.tr",
+    "hf": "hashtagrobotics"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Emine Hanedar",
+     "role": "Founder",
+     "url": null
+    },
+    {
+     "name": "Mert Özbaş",
+     "role": "CEO",
+     "url": null
+    }
+   ],
+   "proof": [
+    "public dataset or model",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Aug 2026",
+    "Evidence: public dataset or model, seen in two independent places"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Its investor slides say the software runs live, is billed per movement and has been tested on a real arm.",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "maqia AI",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "maqia.ai",
+     "source": "agent",
+     "url": "https://maqia.ai/research/ncm-r0-1/"
+    },
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/maqia/NCM-R0.1-release"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Makes AI software that controls robot arms and aims to keep them working when things around them change.",
+   "id": "maqiaai",
+   "ids": {
+    "domain": "maqia.ai",
+    "hf": "maqia"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "public dataset or model",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Dec 2026",
+    "Evidence: public dataset or model, seen in two independent places"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Makes AI software that controls robot arms and aims to keep them working when things around them change.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Has published its first model with code, reports strong results in its own simulation tests, and offers pilot projects.",
+   "x_post": null
+  },
+  {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Aulë Labs Inc.",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/api/organizations/Embodal/overview"
+    },
+    {
+     "checked": true,
+     "label": "Hugging Face",
+     "source": "huggingface",
+     "url": "https://huggingface.co/datasets/Embodal/egocentric-sample"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Sells first-person video of tradespeople doing paid jobs, to teach humanoid robots. Trades as Embodal.",
+   "id": "aulëlabs",
+   "ids": {
+    "hf": "embodal"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "public dataset or model",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: Hugging Face account opened Dec 2026",
+    "Evidence: public dataset or model, seen in two independent places"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Sells first-person video of tradespeople doing paid jobs, to teach humanoid robots. Trades as Embodal.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "It records real jobs with consent from workers and households, and has put out a three-hour sample; funding: none found.",
+   "x_post": null
+  },
+  {
+   "clue": "New GitHub account",
+   "company": "Veylantis",
+   "country": "Ukraine",
+   "day": "2026-12-26",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "veylantis.io",
+     "source": "agent",
+     "url": "https://veylantis.io"
+    },
+    {
+     "checked": true,
+     "label": "GitHub",
+     "source": "github",
+     "url": "https://github.com/veylantis"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "headline": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+   "id": "veylantis",
+   "ids": {
+    "domain": "veylantis.io",
+    "github": "veylantis"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Alina Tiutiunnyk",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Mike Schaeffer",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Bogdan Tishchenko",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "proof": [
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: GitHub account opened Dec 2026",
+    "Evidence: seen in two independent places"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Seeking pre-seed money: the wheeled base is built and mine finding works in simulation, but no radar or arm is fitted yet.",
+   "x_post": null
+  },
+  {
+   "clue": "New GitHub account",
+   "company": "Tensbot Intelligent Technology",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "tensbot.dev",
+     "source": "agent",
+     "url": "https://tensbot.dev"
+    },
+    {
+     "checked": true,
+     "label": "GitHub",
+     "source": "github",
+     "url": "https://github.com/tensbot"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Builds robot work stations that move parts, assemble and inspect them on factory lines.",
+   "id": "tensbotintelligenttechnology",
+   "ids": {
+    "domain": "tensbot.dev",
+    "github": "tensbot"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Dec 2026, GitHub account opened Dec 2026",
+    "Evidence: seen in two independent places"
+   ],
+   "round": null,
+   "section": "about_to_launch",
+   "summary": "Builds robot work stations that move parts, assemble and inspect them on factory lines.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Its site says part of a production line is already automated on real work.",
+   "x_post": null
+  },
+  {
+   "clue": "Funding news",
+   "company": "Five Lasercut",
+   "country": "India",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
+   "id": "round-fivelasercut",
+   "ids": {},
+   "india": true,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "raised Rs 20 Cr"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: raised Rs 20 Cr"
+   ],
+   "round": {
+    "amount": "Rs 20 Cr",
+    "company": "Five Lasercut",
+    "lead": "Negen Capital",
+    "round_type": null
+   },
+   "section": "money",
+   "summary": "Five Lasercut Metal Technology, a precision engineering and manufacturing company, has raised Rs 20 crore in a funding round led by Negen Undiscovered Value Fund, managed by Negen Capital. The round…",
+   "topics": [
+    "Manufacturing"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Funding news",
+   "company": "Hocco",
+   "country": "India",
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Entrackr",
+     "source": "entrackr",
+     "url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "headline": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+   "id": "round-hocco",
+   "ids": {},
+   "india": true,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [],
+   "proof": [
+    "raised Rs 460 Cr"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: raised Rs 460 Cr"
+   ],
+   "round": {
+    "amount": "Rs 460 Cr",
+    "company": "Hocco",
+    "lead": null,
+    "round_type": null
+   },
+   "section": "money",
+   "summary": "Ice cream maker Hocco has raised Rs 460 crore (around $49.5 million) from Belgium-based investment firm Sofina, as it looks to scale its manufacturing and distribution network across India. The…",
+   "topics": [
+    "Manufacturing"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Parallelizing Flows for One-Pass Action Generation",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/papers/2612.37079"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/ky-ji/OneFlow"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "A software change lets existing robot AI choose its movements much faster, without retraining.",
+   "id": "paper-2612.37079",
+   "ids": {
+    "arxiv": "2612.37079"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Kangye Ji",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yanze Zou",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Tsinghua University",
+    "Evidence: public code, paper, seen in two independent places"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A software change lets existing robot AI choose its movements much faster, without retraining.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 91,
+   "why": "The authors report up to 30 times faster action generation, which could help robots react quickly. From Tsinghua University and Velabot AI.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/papers/2612.37032"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/ant-research/Touch-AoE"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "AI learns to estimate from head-camera video where hands touch objects and how the feel changes.",
+   "id": "paper-2612.37032",
+   "ids": {
+    "arxiv": "2612.37032"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Yifan Yang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yanlin Jin",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Ant Digital",
+    "Evidence: public code, paper, seen in two independent places"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "AI learns to estimate from head-camera video where hands touch objects and how the feel changes.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 34,
+   "why": "Could help turn ordinary video into training material for robot hands. Researchers include a team at China's Ant Group.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/papers/2612.38897"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "headline": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
+   "id": "paper-2612.38897",
+   "ids": {
+    "arxiv": "2612.38897"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Yin Xie",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yunyao Yan",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "From LMMs-Lab",
+    "Evidence: public code, paper, seen in two independent places"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 32,
+   "why": "It matched or beat a rival on 10 tests using 2 to 24 times less data, which could cut the cost of video AI.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "country": null,
+   "day": "2026-12-23",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/papers/2612.38306"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/WURO-AI/WorldRUA"
+    },
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.38306"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://wuro-ai.github.io/WorldRUA/"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
+   "id": "paper-2612.38306",
+   "ids": {
+    "arxiv": "2612.38306"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Guangyang Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhibin Qin",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Xiaohong Liu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper",
+    "public code",
+    "seen in two independent places"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Shanghai Jiao Tong University",
+    "Evidence: paper, public code, seen in two independent places"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 31,
+   "why": "It finished 8 of 12 real trials against 5 for the best earlier method. Includes Shanghai Jiao Tong and Singapore's NUS.",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "country": null,
+   "day": "2026-12-22",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.37522"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/captain-robotics/mobile-manipulation-survey"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "headline": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "id": "paper-2612.37522",
+   "ids": {
+    "arxiv": "2612.37522"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": false,
+   "people": [
+    {
+     "name": "Douyu Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yinghua Hong",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Wuhan Univeristy",
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 29,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-28",
+ "kind": "weekly",
+ "note": "A quiet Christmas week with few new launches. The ones we found aim at practical jobs: Mayter is building robots for routine car servicing, and KrateoSky makes self-flying drones in the US for business and defence customers."
+}

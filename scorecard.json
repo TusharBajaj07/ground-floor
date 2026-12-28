@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22",
- "found": 5,
+ "checked": "2026-12-28",
+ "found": 7,
  "launches": [
   {
    "announced": "2026-11-26",
@@ -8,6 +8,7 @@
    "earlier": "Hugging Face dataset dated 16 Feb, 283 days before (may have been private then)",
    "learned_from": "LinkedIn feed, by eye",
    "where": [
+    "Claude web search",
     "doomers.ai",
     "launchvideo.com"
    ]
@@ -18,6 +19,7 @@
    "earlier": null,
    "learned_from": "X post",
    "where": [
+    "Claude web search",
     "doomers.ai"
    ]
   },
@@ -27,6 +29,7 @@
    "earlier": null,
    "learned_from": "Bluesky post",
    "where": [
+    "Claude web search",
     "doomers.ai"
    ]
   },
@@ -36,7 +39,8 @@
    "earlier": null,
    "learned_from": "TechCrunch",
    "where": [
-    "Bluesky"
+    "Bluesky",
+    "Claude web search"
    ]
   },
   {
@@ -44,14 +48,18 @@
    "company": "Minoic Intelligence",
    "earlier": null,
    "learned_from": "Bluesky post",
-   "where": []
+   "where": [
+    "Claude web search"
+   ]
   },
   {
    "announced": "2026-12-17",
    "company": "KrateoSky",
    "earlier": null,
    "learned_from": "Bluesky post",
-   "where": []
+   "where": [
+    "Claude web search"
+   ]
   },
   {
    "announced": "2026-11-23",
@@ -59,6 +67,7 @@
    "earlier": null,
    "learned_from": "Bluesky post",
    "where": [
+    "Claude web search",
     "doomers.ai",
     "launchvideo.com"
    ]
@@ -93,7 +102,7 @@
   }
  ],
  "live": {
-  "count": 0,
-  "median_days": null
+  "count": 54,
+  "median_days": 4.5
  }
 }

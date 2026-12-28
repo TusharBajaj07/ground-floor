@@ -1,45 +1,115 @@
 [
  {
-  "clue": "Launch video on X",
-  "company": "Akai Space",
-  "country": "India",
-  "day": "2026-12-24",
+  "clue": "Show HN post",
+  "company": "RoboticsLab",
+  "country": null,
+  "day": "2026-12-27",
   "evidence": [
    {
     "checked": true,
-    "label": "launchvideo.com",
-    "source": "launchvideo",
-    "url": "https://www.launchvideo.com/directory/akai-space"
+    "label": "Hacker News",
+    "source": "hackernews",
+    "url": "https://news.ycombinator.com/item?id=51071947"
+   },
+   {
+    "checked": true,
+    "label": "Website",
+    "source": "hackernews",
+    "url": "https://roboticslab.work/"
    }
   ],
-  "first_seen": "2026-12-27",
-  "headline": "Akai Space launched AkaiEgo Tac1",
-  "id": "akaispace",
+  "first_seen": "2026-12-28",
+  "headline": "RoboticsLab – Interactive 3D microcontroller workbench in WebGL",
+  "id": "roboticslab",
   "ids": {
-   "x_status": "2136084481031410006"
+   "domain": "roboticslab.work"
   },
-  "india": true,
+  "india": false,
   "lead_only": false,
   "match": "confirmed",
   "new_today": true,
   "people": [],
-  "proof": [
-   "launch post or video"
-  ],
+  "proof": [],
   "quote": "",
   "reasons": [
-   "Looks new: seed stage"
+   "Looks new: website registered Dec 2026, introduces itself in its post"
   ],
   "round": null,
   "section": "launched",
-  "summary": "A parallel-jaw tactile gripper for robot learning and data collection",
+  "summary": "Interactive 3D microcontroller workbench in WebGL",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
   "votes": null,
   "why": "",
-  "x_post": "https://x.com/akaispacexyz/status/2136084481031410006"
+  "x_post": null
+ },
+ {
+  "clue": "Launch video on X",
+  "company": "XVI Robotics",
+  "country": "China",
+  "day": "2026-12-25",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "xvirobotics.com",
+    "source": "agent",
+    "url": "https://xvirobotics.com"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/xvi-robotics"
+   },
+   {
+    "checked": true,
+    "label": "Hugging Face",
+    "source": "huggingface",
+    "url": "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "headline": "XVI Robotics launched XVI NavBench",
+  "id": "xvirobotics",
+  "ids": {
+   "domain": "xvirobotics.com",
+   "hf": "xvirobotics",
+   "x_status": "2136484712487289317"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "inferred",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Flood Sung",
+    "role": "Founder and CEO",
+    "url": null
+   }
+  ],
+  "proof": [
+   "public dataset or model",
+   "launch post or video",
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: Hugging Face account opened Mar 2026, seed stage",
+   "Evidence: public dataset or model, launch post or video, seen in two independent places",
+   "Sources are probably about the same company (same name, both in robotics)"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Its founder led trial-and-error AI training work at Moonshot AI; its robot movements are so far shown only in software.",
+  "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
  },
  {
   "clue": "Added to YC's directory",
@@ -800,6 +870,12 @@
     "checked": true,
     "label": "launchvideo.com",
     "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/neocambrian-ai-2"
+   },
+   {
+    "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
     "url": "https://www.launchvideo.com/directory/neocambrian-ai"
    },
    {
@@ -824,7 +900,7 @@
   },
   "india": true,
   "lead_only": false,
-  "match": "confirmed",
+  "match": "inferred",
   "new_today": false,
   "people": [
    {
@@ -841,7 +917,8 @@
   "quote": "How far can human data take us towards general-purpose robotics? Today, we're proud to introduce Cambrian-0. Our 5B vision-language-action model, pre-trained only on handheld-gripper data, exclusively from our data corpus.",
   "reasons": [
    "Looks new: seed stage, small account (2,138 followers), Hugging Face account opened Jun 2026",
-   "Evidence: launch post or video, public dataset or model, seen in two independent places"
+   "Evidence: launch post or video, public dataset or model, seen in two independent places",
+   "Sources are probably about the same company (same X account)"
   ],
   "round": null,
   "section": "launched",
@@ -2048,6 +2125,72 @@
   "x_post": null
  },
  {
+  "clue": "New GitHub account",
+  "company": "Veylantis",
+  "country": "Ukraine",
+  "day": "2026-12-26",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "veylantis.io",
+    "source": "agent",
+    "url": "https://veylantis.io"
+   },
+   {
+    "checked": true,
+    "label": "GitHub",
+    "source": "github",
+    "url": "https://github.com/veylantis"
+   }
+  ],
+  "first_seen": "2026-12-27",
+  "headline": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+  "id": "veylantis",
+  "ids": {
+   "domain": "veylantis.io",
+   "github": "veylantis"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Alina Tiutiunnyk",
+    "role": "Co-founder and CEO",
+    "url": null
+   },
+   {
+    "name": "Mike Schaeffer",
+    "role": "Co-founder",
+    "url": null
+   },
+   {
+    "name": "Bogdan Tishchenko",
+    "role": "Co-founder",
+    "url": null
+   }
+  ],
+  "proof": [
+   "seen in two independent places"
+  ],
+  "quote": "",
+  "reasons": [
+   "Looks new: GitHub account opened Dec 2026",
+   "Evidence: seen in two independent places"
+  ],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Seeking pre-seed money: the wheeled base is built and mine finding works in simulation, but no radar or arm is fitted yet.",
+  "x_post": null
+ },
+ {
   "clue": "Shared robotics data on Hugging Face",
   "company": "Hashtag Robotics",
   "country": "Turkey",
@@ -2258,63 +2401,6 @@
   "tracked_investor": null,
   "votes": null,
   "why": "It records real jobs with consent from workers and households, and has put out a three-hour sample; funding: none found.",
-  "x_post": null
- },
- {
-  "clue": "Shared robotics data on Hugging Face",
-  "company": "XVI Robotics",
-  "country": "China",
-  "day": "2026-12-22",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "xvirobotics.com",
-    "source": "agent",
-    "url": "https://xvirobotics.com"
-   },
-   {
-    "checked": true,
-    "label": "Hugging Face",
-    "source": "huggingface",
-    "url": "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
-  "id": "xvirobotics",
-  "ids": {
-   "domain": "xvirobotics.com",
-   "hf": "xvirobotics"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Flood Sung",
-    "role": "Founder and CEO",
-    "url": null
-   }
-  ],
-  "proof": [
-   "public dataset or model",
-   "seen in two independent places"
-  ],
-  "quote": "",
-  "reasons": [
-   "Looks new: Hugging Face account opened Mar 2026",
-   "Evidence: public dataset or model, seen in two independent places"
-  ],
-  "round": null,
-  "section": "about_to_launch",
-  "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "Its founder led trial-and-error AI training work at Moonshot AI; its robot movements are so far shown only in software.",
   "x_post": null
  },
  {
@@ -2667,6 +2753,150 @@
   "tracked_investor": null,
   "votes": null,
   "why": "Its first robot, Min0, runs AI on the machine itself; prices and funding: none found.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Exsilico",
+  "country": "United States",
+  "day": "2026-12-08",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "eomag.io",
+    "source": "agent",
+    "url": "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   }
+  ],
+  "first_seen": "2026-12-28",
+  "headline": "Building a lab run by AI and robots that invents new materials, starting with ones for batteries and chips.",
+  "id": "exsilico",
+  "ids": {
+   "domain": "exsilico.ai"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "John Dagdelen",
+    "role": "Co-founder and CEO",
+    "url": null
+   },
+   {
+    "name": "Hugo Hernández",
+    "role": "Co-founder and CTO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Building a lab run by AI and robots that invents new materials, starting with ones for batteries and chips.",
+  "topics": [
+   "Chips",
+   "Energy",
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Built a 1,600 sq ft robot lab in seven weeks at the Founders, Inc. programme and is raising $4M.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Makoti",
+  "country": "United States",
+  "day": "2026-12-08",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "eomag.io",
+    "source": "agent",
+    "url": "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   }
+  ],
+  "first_seen": "2026-12-28",
+  "headline": "A homebuilder planning to use a tracked robot with an arm to put up house wall frames on the building site.",
+  "id": "makoti",
+  "ids": {
+   "domain": "makoti.build"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "JD Keller",
+    "role": "Co-founder and CEO",
+    "url": null
+   },
+   {
+    "name": "Zak Keller",
+    "role": "Co-founder and CTO",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "A homebuilder planning to use a tracked robot with an arm to put up house wall frames on the building site.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Run by two brothers who grew up building houses; it is raising $2M and has only shown small bench tests so far.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Viscous Robotics",
+  "country": "United States",
+  "day": "2026-12-08",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "eomag.io",
+    "source": "agent",
+    "url": "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   }
+  ],
+  "first_seen": "2026-12-28",
+  "headline": "Building a two-armed underwater robot to take on jobs that human divers do today, such as polishing ship propellers.",
+  "id": "viscousrobotics",
+  "ids": {
+   "domain": "viscousrobotics.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Gavin Chan",
+    "role": "Founder",
+    "url": null
+   }
+  ],
+  "proof": [],
+  "quote": "",
+  "reasons": [],
+  "round": null,
+  "section": "about_to_launch",
+  "summary": "Building a two-armed underwater robot to take on jobs that human divers do today, such as polishing ship propellers.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "One robot arm already works in a test tank; the full underwater vehicle is still in development.",
   "x_post": null
  },
  {
@@ -4089,6 +4319,60 @@
   ],
   "tracked_investor": null,
   "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+  "country": null,
+  "day": "2026-12-24",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.40783"
+   }
+  ],
+  "first_seen": "2026-12-28",
+  "headline": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+  "id": "paper-2612.40783",
+  "ids": {
+   "arxiv": "2612.40783"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Weiyao Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Guojin Zhong",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Fudan University",
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 6,
   "why": "",
   "x_post": null
  },
@@ -5823,7 +6107,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 10,
+  "votes": 11,
   "why": "",
   "x_post": null
  },
@@ -6336,6 +6620,77 @@
   ],
   "tracked_investor": null,
   "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.37610"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.37610"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://geyi-fan.github.io/Talk2Switch/"
+   }
+  ],
+  "first_seen": "2026-12-24",
+  "headline": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+  "id": "paper-2612.37610",
+  "ids": {
+   "arxiv": "2612.37610"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Geyi Fan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yuji Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yansong Tang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Tsinghua-IVG",
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 19,
   "why": "",
   "x_post": null
  },
@@ -7207,7 +7562,7 @@
    "Chips"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 3,
   "why": "",
   "x_post": null
  },
@@ -8228,70 +8583,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-  "country": null,
-  "day": "2026-12-22",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.37610"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://geyi-fan.github.io/Talk2Switch/"
-   }
-  ],
-  "first_seen": "2026-12-24",
-  "headline": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-  "id": "paper-2612.37610",
-  "ids": {
-   "arxiv": "2612.37610"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Geyi Fan",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yuji Wang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Yansong Tang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
   "country": null,
   "day": "2026-12-22",
@@ -9074,7 +9365,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 61,
+  "votes": 62,
   "why": "It solved 98.4% of 1,856 simulated scenes, so new robot skills may need far less hand training. Credited to Amazon's robotics AI lab.",
   "x_post": null
  },
@@ -10452,7 +10743,7 @@
   "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed…",
   "topics": [],
   "tracked_investor": null,
-  "votes": 9,
+  "votes": 10,
   "why": "",
   "x_post": null
  },
@@ -15322,7 +15613,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 1,
   "why": "",
   "x_post": null
  },
@@ -18374,7 +18665,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 101,
+  "votes": 102,
   "why": "A Peking University group built it as an open model trained only in simulation, which could cut the cost of setting up new robots.",
   "x_post": null
  },
@@ -19508,7 +19799,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 15,
+  "votes": 16,
   "why": "",
   "x_post": null
  },
@@ -21303,7 +21594,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 8,
+  "votes": 9,
   "why": "",
   "x_post": null
  },
@@ -21417,7 +21708,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 42,
+  "votes": 43,
   "why": "",
   "x_post": null
  },
@@ -21532,7 +21823,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 80,
+  "votes": 81,
   "why": "Its makers, MirroS, are releasing it openly, giving buyers and builders a shared way to compare robot AI.",
   "x_post": null
  },
@@ -21714,7 +22005,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 3,
+  "votes": 4,
   "why": "",
   "x_post": null
  },
@@ -21835,7 +22126,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 49,
+  "votes": 50,
   "why": "",
   "x_post": null
  },
@@ -21894,7 +22185,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 4,
+  "votes": 5,
   "why": "",
   "x_post": null
  },
@@ -21948,7 +22239,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 3,
+  "votes": 4,
   "why": "",
   "x_post": null
  },
@@ -22121,7 +22412,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 1,
+  "votes": 2,
   "why": "",
   "x_post": null
  },
@@ -22182,7 +22473,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 6,
+  "votes": 7,
   "why": "",
   "x_post": null
  },
@@ -22303,7 +22594,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 4,
+  "votes": 5,
   "why": "",
   "x_post": null
  },
@@ -22364,7 +22655,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 32,
+  "votes": 33,
   "why": "",
   "x_post": null
  },
@@ -22425,7 +22716,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 47,
+  "votes": 48,
   "why": "",
   "x_post": null
  },
@@ -22546,7 +22837,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 17,
+  "votes": 18,
   "why": "",
   "x_post": null
  },
@@ -22667,7 +22958,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 13,
+  "votes": 14,
   "why": "",
   "x_post": null
  },
@@ -22788,7 +23079,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 18,
+  "votes": 19,
   "why": "",
   "x_post": null
  },
@@ -23135,7 +23426,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 9,
+  "votes": 10,
   "why": "",
   "x_post": null
  },
@@ -23257,7 +23548,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 20,
+  "votes": 21,
   "why": "",
   "x_post": null
  },
@@ -23318,7 +23609,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 17,
+  "votes": 18,
   "why": "",
   "x_post": null
  },
@@ -23379,7 +23670,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 12,
+  "votes": 13,
   "why": "",
   "x_post": null
  },
@@ -23912,432 +24203,6 @@
   ],
   "tracked_investor": null,
   "votes": 9,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37247"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/Songyao-Jin/less-fusion-same-action"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
-  "id": "paper-2611.37247",
-  "ids": {
-   "arxiv": "2611.37247"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Songyao Jin",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Kun Zhou",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity…",
-  "topics": [
-   "Energy",
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 0,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37854"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/GalaxyGeneralRobotics/ALV"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
-  "id": "paper-2611.37854",
-  "ids": {
-   "arxiv": "2611.37854"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Cao Zhuo",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zhang Yingsheng",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From galbot",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 18,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37946"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/ethz-vlg/jojo4d"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-  "id": "paper-2611.37946",
-  "ids": {
-   "arxiv": "2611.37946"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Johannes Weidenfeller",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Frano Rajič",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Computer Vision and Learning Group, ETH Zürich",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 3,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37830"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/colin-de/Metric-VLA"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
-  "id": "paper-2611.37830",
-  "ids": {
-   "arxiv": "2611.37830"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Weihang Li",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Junwen Huang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Technical University of Munich",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 2,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37676"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/rally-robot/rally"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
-  "id": "paper-2611.37676",
-  "ids": {
-   "arxiv": "2611.37676"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Hanjun Yoo",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Kelvin Li",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From University of California, Berkeley",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 6,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37268"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/AtomRecur/VimRobo"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
-  "id": "paper-2611.37268",
-  "ids": {
-   "arxiv": "2611.37268"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Qiuchen Wang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Shunyu Liu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Nanyang Technological University",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Reasoning over long-horizon embodied experience requires models to understand how visual evidence relates to motion, location, and time. However, existing methods reconstruct scenes or build explicit scene graphs offline, providing limited flexibility for organizing…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 9,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-  "country": null,
-  "day": "2026-11-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.37211"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://fascetta.github.io/SPELL/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-  "id": "paper-2611.37211",
-  "ids": {
-   "arxiv": "2611.37211"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Christian Bianchi",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Mehdi Amlal",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Sapienza University of Rome",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 6,
   "why": "",
   "x_post": null
  },
@@ -25166,6 +25031,12 @@
     "label": "entrackr.com",
     "source": "agent",
     "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+   },
+   {
+    "checked": true,
+    "label": "Entrackr",
+    "source": "entrackr",
+    "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252"
    }
   ],
   "first_seen": "2026-12-22",
@@ -25189,13 +25060,13 @@
    }
   ],
   "proof": [
-   "raised Rs 47.65 crore",
+   "raised $5 Mn",
    "seen in two independent places"
   ],
   "quote": "",
   "reasons": [
-   "Evidence: raised Rs 47.65 crore, seen in two independent places",
-   "Sources are probably about the same company (same name, checked by Claude)"
+   "Evidence: raised $5 Mn, seen in two independent places",
+   "Sources are probably about the same company (same name, both in defence)"
   ],
   "round": {
    "amount": "Rs 48 Cr",
@@ -25209,7 +25080,7 @@
    "Defence",
    "Drones"
   ],
-  "tracked_investor": "Accel",
+  "tracked_investor": "Accel, Speciale Invest",
   "votes": null,
   "why": "Founded in 2025, it drew a second investment from Accel, which led this $5.2 million round.",
   "x_post": null

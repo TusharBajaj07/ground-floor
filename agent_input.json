@@ -140,6 +140,23 @@
    "votes": null,
    "x_post": "https://x.com/ycombinator/status/2131435373410836902"
   },
+  "beaconphotonics": {
+   "clue": "Found by Claude's web search",
+   "company": "Beacon Photonics",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "beaconphotonics.com"
+   },
+   "links": [
+    "https://compoundsemiconductor.net/article/126092/DARPA-backed_photonics_spin-out_raises_20m"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Makes tiny lasers built into computer chips, for quantum computers, sensors and AI data centres.",
+   "votes": null,
+   "x_post": null
+  },
   "ceres": {
    "clue": "Found by Claude's web search",
    "company": "Ceres",
@@ -264,23 +281,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
-   "votes": null,
-   "x_post": null
-  },
-  "gammarobotics": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Gamma Robotics",
-   "day": "2026-12-24",
-   "ids": {
-    "hf": "gammarobotics"
-   },
-   "links": [
-    "https://huggingface.co/GammaRobotics/Gamma-Zero"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 1 robotics model, starting with “Gamma Zero”.",
    "votes": null,
    "x_post": null
   },
@@ -477,22 +477,20 @@
    "votes": null,
    "x_post": null
   },
-  "lightoriginslightmanip0launchonx29kviewsbreakdownandstats": {
-   "clue": "Launch post on X",
-   "company": "Light Origins LightManip-0 launch on X: 29K views, breakdown and stats",
-   "day": "2026-12-24",
-   "ids": {
-    "x_status": "2135952698851865085"
-   },
+  "logicorigin": {
+   "clue": "Found by Claude's web search",
+   "company": "LogicOrigin",
+   "day": "2026-12-10",
+   "ids": {},
    "links": [
-    "https://doomers.ai/launches/light-origins-lightmanip-0-launch-on-x-29k-views-breakdown-and-stats"
+    "https://dealroom.co/news/180714-china-s-logicorigin-raises-15-million-to-build-a-physical-claude-code/"
    ],
-   "needs_writing": true,
-   "quote": "Introducing LightManip-0. A generalist manipulation model that unifies language reasoning and real-time physical control in a single autoregressive stream. Across embodiments, tasks, and environments. One API. All robots. Zero-shot. Our API is now live. Try it on your robot.",
+   "needs_writing": false,
+   "quote": "",
    "section": "launched",
-   "summary": "",
+   "summary": "Chinese start-up whose software lets AI write the instructions that steer robots in factories and services.",
    "votes": null,
-   "x_post": "https://x.com/LightOrigins_/status/2135952698851865085"
+   "x_post": null
   },
   "lorespace": {
    "clue": "Found by Claude's web search",
@@ -663,6 +661,7 @@
    },
    "links": [
     "https://x.com/NeocambrianAI/status/2132897908630638860",
+    "https://www.launchvideo.com/directory/neocambrian-ai-2",
     "https://www.launchvideo.com/directory/neocambrian-ai",
     "https://huggingface.co/datasets/neocambrian-ai/Neocambrian-UMI-1000",
     "https://doomers.ai/launches/neocambrian-ai"
@@ -722,7 +721,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
-   "votes": 80,
+   "votes": 81,
    "x_post": null
   },
   "paper-2612.05701": {
@@ -776,7 +775,7 @@
    "quote": "",
    "section": "papers",
    "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
-   "votes": 101,
+   "votes": 102,
    "x_post": null
   },
   "paper-2612.18627": {
@@ -854,64 +853,6 @@
    "votes": 50,
    "x_post": null
   },
-  "paper-2612.34004": {
-   "clue": "Paper with code or project page",
-   "company": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34004"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.34004",
-    "https://github.com/meituan-longcat/EmbodiGrade"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robot AI that does well on lab tasks still struggles badly with real-world work, a new test finds.",
-   "votes": 39,
-   "x_post": null
-  },
-  "paper-2612.34071": {
-   "clue": "Paper with code or project page",
-   "company": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.34071"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.34071",
-    "https://github.com/cyw-3d/CoSiT",
-    "https://arxiv.org/abs/2612.34071",
-    "https://cyw-3d.github.io/projects/CoSiT/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robots that first rehearse a task in a realistic computer copy of the scene then do it with fewer moves and less time.",
-   "votes": 39,
-   "x_post": null
-  },
-  "paper-2612.35234": {
-   "clue": "Paper with code or project page",
-   "company": "Keep Moving, Robot",
-   "day": "2026-12-21",
-   "ids": {
-    "arxiv": "2612.35234"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.35234",
-    "https://github.com/SuhZhang/AsyncRUA",
-    "https://arxiv.org/abs/2612.35234",
-    "https://suhzhang.github.io/AsyncRUA/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robots run by AI that reads images and text can keep moving while it works out the next step.",
-   "votes": 38,
-   "x_post": null
-  },
   "paper-2612.35514": {
    "clue": "Paper with code or project page",
    "company": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
@@ -928,7 +869,7 @@
    "quote": "",
    "section": "papers",
    "summary": "AI that writes computer code can teach a simulated humanoid robot new movements and learn from its failures.",
-   "votes": 61,
+   "votes": 62,
    "x_post": null
   },
   "paper-2612.37032": {
@@ -967,6 +908,43 @@
    "votes": 91,
    "x_post": null
   },
+  "paper-2612.37522": {
+   "clue": "Paper with code or project page",
+   "company": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "day": "2026-12-22",
+   "ids": {
+    "arxiv": "2612.37522"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.37522",
+    "https://github.com/captain-robotics/mobile-manipulation-survey"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to…",
+   "votes": 29,
+   "x_post": null
+  },
+  "paper-2612.37610": {
+   "clue": "Paper with code or project page",
+   "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "day": "2026-12-23",
+   "ids": {
+    "arxiv": "2612.37610"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.37610",
+    "https://arxiv.org/abs/2612.37610",
+    "https://geyi-fan.github.io/Talk2Switch/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic…",
+   "votes": 19,
+   "x_post": null
+  },
   "paper-2612.38306": {
    "clue": "Paper with code or project page",
    "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
@@ -987,6 +965,26 @@
    "votes": 31,
    "x_post": null
   },
+  "paper-2612.38446": {
+   "clue": "Paper with code or project page",
+   "company": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "day": "2026-12-23",
+   "ids": {
+    "arxiv": "2612.38446"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.38446",
+    "https://github.com/AIGeeksGroup/JevBot",
+    "https://arxiv.org/abs/2612.38446",
+    "https://aigeeksgroup.github.io/JevBot/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds…",
+   "votes": 15,
+   "x_post": null
+  },
   "paper-2612.38897": {
    "clue": "Paper with code or project page",
    "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
@@ -998,11 +996,29 @@
     "https://huggingface.co/papers/2612.38897",
     "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
    ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
+   "votes": 32,
+   "x_post": null
+  },
+  "paper-2612.40964": {
+   "clue": "Paper with code or project page",
+   "company": "MoRA-World: A World Robots Can Practice In",
+   "day": "2026-12-24",
+   "ids": {
+    "arxiv": "2612.40964"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.40964",
+    "https://github.com/morphi-ai/MoRA-World"
+   ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous…",
-   "votes": 32,
+   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that…",
+   "votes": 20,
    "x_post": null
   },
   "parallaxspace": {
@@ -1092,6 +1108,23 @@
    "votes": null,
    "x_post": null
   },
+  "primotion": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Primotion",
+   "day": "2026-12-24",
+   "ids": {
+    "hf": "primotion-ai"
+   },
+   "links": [
+    "https://huggingface.co/primotion-ai/Paidex"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “Paidex”.",
+   "votes": null,
+   "x_post": null
+  },
   "proception": {
    "clue": "Launch post on X",
    "company": "Proception",
@@ -1164,6 +1197,24 @@
    "votes": null,
    "x_post": null
   },
+  "roboticslab": {
+   "clue": "Show HN post",
+   "company": "RoboticsLab",
+   "day": "2026-12-27",
+   "ids": {
+    "domain": "roboticslab.work"
+   },
+   "links": [
+    "https://news.ycombinator.com/item?id=51071947",
+    "https://roboticslab.work/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "launched",
+   "summary": "Interactive 3D microcontroller workbench in WebGL",
+   "votes": null,
+   "x_post": null
+  },
   "round-astrmintelligencelabs": {
    "clue": "Funding news",
    "company": "ASTRM Intelligence Labs",
@@ -1176,6 +1227,21 @@
    "quote": "",
    "section": "money",
    "summary": "Software that links the Indian military's sensors, drones and command systems into one shared picture.",
+   "votes": null,
+   "x_post": null
+  },
+  "round-atomcrest": {
+   "clue": "Found by Claude's web search",
+   "company": "AtomCrest",
+   "day": "2026-12-10",
+   "ids": {},
+   "links": [
+    "https://indianstartupnews.com/funding/deeptech-startup-atomcrest-raises-rs-10-crore-to-catch-material-defects-before-they-cost-manufacturers-12895860"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Building a system that spots hidden flaws in materials while they are being made, for manufacturers.",
    "votes": null,
    "x_post": null
   },
@@ -1381,7 +1447,8 @@
    "day": "2026-12-15",
    "ids": {},
    "links": [
-    "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+    "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282",
+    "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252"
    ],
    "needs_writing": false,
    "quote": "",
@@ -1561,6 +1628,23 @@
    "votes": null,
    "x_post": null
   },
+  "verletrobotics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "Verlet Robotics",
+   "day": "2026-12-27",
+   "ids": {
+    "hf": "verlet-data"
+   },
+   "links": [
+    "https://huggingface.co/datasets/verlet-data/bio-lab-samples"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Bimanual YAM teleoperation of bio lab tasks on a white countertop, recorded by Verlet in December 2026.",
+   "votes": null,
+   "x_post": null
+  },
   "vernerobotics": {
    "clue": "Launch post on X",
    "company": "Verne Robotics",
@@ -1613,6 +1697,25 @@
    "votes": null,
    "x_post": null
   },
+  "vibezoo": {
+   "clue": "New GitHub account",
+   "company": "VibeZoo",
+   "day": "2026-12-26",
+   "ids": {
+    "domain": "vibezoo.world",
+    "github": "vibezoo-world"
+   },
+   "links": [
+    "https://github.com/VibeZoo-World",
+    "https://vibezoo.world"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Explore 3D scenes and build reproducible worlds for embodied AI with VibeZoo.",
+   "votes": null,
+   "x_post": null
+  },
   "voltwing": {
    "clue": "Found by Claude's web search",
    "company": "Voltwing",
@@ -1631,23 +1734,25 @@
    "x_post": null
   },
   "xvirobotics": {
-   "clue": "Shared robotics data on Hugging Face",
+   "clue": "Launch video on X",
    "company": "XVI Robotics",
-   "day": "2026-12-22",
+   "day": "2026-12-25",
    "ids": {
     "domain": "xvirobotics.com",
-    "hf": "xvirobotics"
+    "hf": "xvirobotics",
+    "x_status": "2136484712487289317"
    },
    "links": [
     "https://xvirobotics.com",
+    "https://www.launchvideo.com/directory/xvi-robotics",
     "https://huggingface.co/datasets/xvirobotics/xvinavbench_home10"
    ],
    "needs_writing": false,
    "quote": "",
-   "section": "about_to_launch",
+   "section": "launched",
    "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
    "votes": null,
-   "x_post": null
+   "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
   },
   "yugaailabs": {
    "clue": "New GitHub account",
@@ -1669,7 +1774,7 @@
    "x_post": null
   }
  },
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",
@@ -1693,10 +1798,13 @@
   "Nabhdrishti Aerospace",
   "Instinct Robotics",
   "Prime Minute",
+  "LogicOrigin",
+  "AtomCrest",
   "World Mechanics",
   "Reflection Robotics",
   "LatentWorlds",
   "Mecka",
+  "Beacon Photonics",
   "Ceres",
   "Loombotic",
   "Zero Industries",
