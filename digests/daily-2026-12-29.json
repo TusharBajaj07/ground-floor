@@ -1,0 +1,958 @@
+{
+ "cards": [
+  {
+   "clue": "Found by Claude's web search",
+   "company": "LatentVerse",
+   "country": "China",
+   "day": "2026-12-24",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "X post",
+     "source": "agent",
+     "url": "https://x.com/LatentVerse_AI/status/2136193004461555810"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Beijing start-up releasing robot AI that follows plain-language instructions to steer many kinds of robot arms.",
+   "id": "latentverse",
+   "ids": {
+    "domain": "latentversetech.com",
+    "x_status": "2136193004461555810"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Hu Yucheng",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Zhang Jianke",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "proof": [
+    "launch post or video"
+   ],
+   "quote": "",
+   "reasons": [
+    "Looks new: website registered Jul 2026"
+   ],
+   "round": null,
+   "section": "launched",
+   "summary": "Beijing start-up releasing robot AI that follows plain-language instructions to steer many kinds of robot arms.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Founded in 2026 by Tsinghua PhD students and backed by Vertex Ventures and Linear Capital; its first model is free for non-commercial use.",
+   "x_post": "https://x.com/LatentVerse_AI/status/2136193004461555810"
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44558"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/yaowu-ai/actbridge-robodojo-submission"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+   "id": "paper-2612.44558",
+   "ids": {
+    "arxiv": "2612.44558"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Honggang Jiang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wen Tian",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Donghai Shi",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "DM1-Flash: Towards Dexterous Intelligence",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44337"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/dexmal/opendm"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "DM1-Flash: Towards Dexterous Intelligence",
+   "id": "paper-2612.44337",
+   "ids": {
+    "arxiv": "2612.44337"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Dexmal Team",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Open-world manipulation requires dexterous intelligence, the ability to integrate reasoning with precise motor control. We introduce DM1-Flash, a lightweight 5B-parameter robot foundation model that unifies both capabilities within a single policy. DM1-Flash combines text…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Inverse Forcing for World Action Modeling",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44619"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/FudanCVL/Inverse-Forcing"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Inverse Forcing for World Action Modeling",
+   "id": "paper-2612.44619",
+   "ids": {
+    "arxiv": "2612.44619"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Lihong Lin",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Kaining Ying",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Henghui Ding",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.45193"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/fast-rua/ORA"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+   "id": "paper-2612.45193",
+   "ids": {
+    "arxiv": "2612.45193"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yuanbo Yang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yulun Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Hao Zhang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it remains unclear what open-weight models need from a harness. We present ORA, an…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.44071"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/ReaganWu/TouchOrPose"
+    },
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44071"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://reaganwu.github.io/TouchOrPose"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "id": "paper-2612.44071",
+   "ids": {
+    "arxiv": "2612.44071"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Zhuoyu Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wenhui Ou",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Heshan Li",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper",
+    "public code"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper, public code"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 0,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44457"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/yichaofu/TCR-Diffusion"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning",
+   "id": "paper-2612.44457",
+   "ids": {
+    "arxiv": "2612.44457"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yichao Fu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Shangde Gao",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Ke Liu",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Diffusion policies have emerged as a powerful policy class for offline reinforcement learning (RL) due to their ability to model complex, multimodal action distributions through iterative denoising. However, in offline RL, expressivity alone is not enough. Generated actions are…",
+   "topics": [],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44241"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://eth-pbl.github.io/quadruped-guide-robot/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users",
+   "id": "paper-2612.44241",
+   "ids": {
+    "arxiv": "2612.44241"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Davide Plozza",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Pietro Bonazzi",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Michele Magno",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Guide robots for blind and low-vision (BLV) travelers must do more than follow collision-free routes. When traversing a building requires actions the robot cannot perform, such as operating elevator controls, travel depends on handoffs between robot and user. We present a…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44292"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://humblegamer.github.io/aeroeva/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search",
+   "id": "paper-2612.44292",
+   "ids": {
+    "arxiv": "2612.44292"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Tianyi Gao",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Danielle Beaulieu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Nathan Jacobs",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Efficient aerial search for human-specified goals requires anticipating what each move will reveal. Content next to the current view is often predictable even when distant regions are not, yet existing agents remain limited in turning such local foresight into better actions…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.45000"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://biham2027.github.io/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+   "id": "paper-2612.45000",
+   "ids": {
+    "arxiv": "2612.45000"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yoonyoung Cho",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Dongjae Moon",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Beomjoon Kim",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "General-terrain humanoid locomotion requires coordinated control to accommodate diverse terrain constraints, such as elevation changes, obstacles, and overhead clearances. When learning behaviors that satisfy such diverse conditions, two challenges arise: first, conflicting…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44872"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://huggingface.co/spaces/shun1968/cobot-admittance-embodied"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control",
+   "id": "paper-2612.44872",
+   "ids": {
+    "arxiv": "2612.44872"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Zhiyi Cheng",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Shun Cheng",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Variable admittance control adjusts collaborative-robot compliance across free motion, contact, and hand-guiding, yet concurrent modulation of virtual stiffness $K_d(t)$ and inertia $M_d(t)$ with fixed-step execution introduces both parameter-variation power and numerical…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44926"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://wrchen530.github.io/kinvas/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+   "id": "paper-2612.44926",
+   "ids": {
+    "arxiv": "2612.44926"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Weirong Chen",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Duncan Frost",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yawar Siddiqui",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44446"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://humanoid-fdm.github.io"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
+   "id": "paper-2612.44446",
+   "ids": {
+    "arxiv": "2612.44446"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Hanjun Kim",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Dong-Guw Lee",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Ayoung Kim",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Safe humanoid navigation on stairs and cluttered terrain requires anticipating how a walking policy responds to commands. Learned forward dynamics models (FDMs) predict motion and failure risk, but accuracy on recorded trajectories (rollouts) does not ensure reliable risk…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44993"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://yoontaecho.github.io/pact/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
+   "id": "paper-2612.44993",
+   "ids": {
+    "arxiv": "2612.44993"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yoontae Cho",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Junhyek Han",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Beomjoon Kim",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "To work in human environments, humanoid robots must traverse scenes that constrain the whole body, such as ladders, hurdle courses, and windows. Since such traversal is hard to learn from a sparse task reward, tracking demonstrations with reinforcement learning has emerged as a…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Paidex: Dense Interaction Caption is All You Need",
+   "country": null,
+   "day": "2026-12-28",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.44304"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://primotion-ai.github.io/Paidex/"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "headline": "Paidex: Dense Interaction Caption is All You Need",
+   "id": "paper-2612.44304",
+   "ids": {
+    "arxiv": "2612.44304"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Primotion Team",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Shiyi Liang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhiheng Ma",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-29",
+ "kind": "daily",
+ "note": null
+}

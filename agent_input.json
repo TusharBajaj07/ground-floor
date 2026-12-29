@@ -15,23 +15,6 @@
    "votes": null,
    "x_post": null
   },
-  "akaispace": {
-   "clue": "Launch video on X",
-   "company": "Akai Space",
-   "day": "2026-12-24",
-   "ids": {
-    "x_status": "2136084481031410006"
-   },
-   "links": [
-    "https://www.launchvideo.com/directory/akai-space"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "launched",
-   "summary": "A parallel-jaw tactile gripper for robot learning and data collection",
-   "votes": null,
-   "x_post": "https://x.com/akaispacexyz/status/2136084481031410006"
-  },
   "aktoriarobotics": {
    "clue": "Launch post on X",
    "company": "Aktoria Robotics",
@@ -193,22 +176,22 @@
    "votes": null,
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
-  "copp": {
+  "deplunai": {
    "clue": "New GitHub account",
-   "company": "COPP",
-   "day": "2026-12-27",
+   "company": "Deplun.AI",
+   "day": "2026-12-09",
    "ids": {
-    "domain": "copp.pro",
-    "github": "copp-pro"
+    "domain": "deplun.com",
+    "github": "deplunai"
    },
    "links": [
-    "https://github.com/COPP-PRO",
-    "https://copp.pro"
+    "https://github.com/DeplunAI",
+    "https://deplun.com"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "We build open-source tools for high-performance trajectory optimization in robotics and CNC machining.",
+   "summary": "Global AI Commercial Gateway — 17 Flagship Models (BYOK), GPU Compute, Embodied AI (ROS2/MQTT) & 4/3/3 FDE Delivery across 16 languages.",
    "votes": null,
    "x_post": null
   },
@@ -281,6 +264,23 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Robot AI that predicts in software what will happen when a robot or person moves things around.",
+   "votes": null,
+   "x_post": null
+  },
+  "exsilico": {
+   "clue": "Found by Claude's web search",
+   "company": "Exsilico",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "exsilico.ai"
+   },
+   "links": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Building a lab run by AI and robots that invents new materials, starting with ones for batteries and chips.",
    "votes": null,
    "x_post": null
   },
@@ -477,6 +477,23 @@
    "votes": null,
    "x_post": null
   },
+  "limxdynamics": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "LimX Dynamics",
+   "day": "2026-12-29",
+   "ids": {
+    "hf": "limxdynamics"
+   },
+   "links": [
+    "https://huggingface.co/datasets/limxdynamics/tron2-beans"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics dataset, starting with “tron2 beans”.",
+   "votes": null,
+   "x_post": null
+  },
   "logicorigin": {
    "clue": "Found by Claude's web search",
    "company": "LogicOrigin",
@@ -507,22 +524,39 @@
    "votes": null,
    "x_post": null
   },
-  "luchlabs": {
+  "lowaltitude": {
    "clue": "New GitHub account",
-   "company": "LuchLabs",
-   "day": "2026-12-25",
+   "company": "Low Altitude",
+   "day": "2026-12-12",
    "ids": {
-    "domain": "luchlabs.de",
-    "github": "luchlabs"
+    "domain": "lowaltitude.dev",
+    "github": "lowaltitudedev"
    },
    "links": [
-    "https://github.com/luchlabs",
-    "https://luchlabs.de"
+    "https://github.com/lowaltitudedev",
+    "https://lowaltitude.dev"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "Here, I document what I create in the evenings and on weekends: robots, sensor systems, home automation, and software.",
+   "summary": "Technical engineering blog for UAV and drone developers covering PX4, ArduPilot, MAVLink telemetry, flight log analysis, simulation, and autonomous systems.",
+   "votes": null,
+   "x_post": null
+  },
+  "makoti": {
+   "clue": "Found by Claude's web search",
+   "company": "Makoti",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "makoti.build"
+   },
+   "links": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "A homebuilder planning to use a tracked robot with an arm to put up house wall frames on the building site.",
    "votes": null,
    "x_post": null
   },
@@ -872,24 +906,6 @@
    "votes": 62,
    "x_post": null
   },
-  "paper-2612.37032": {
-   "clue": "Paper with code or project page",
-   "company": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-   "day": "2026-12-22",
-   "ids": {
-    "arxiv": "2612.37032"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.37032",
-    "https://github.com/ant-research/Touch-AoE"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "AI learns to estimate from head-camera video where hands touch objects and how the feel changes.",
-   "votes": 34,
-   "x_post": null
-  },
   "paper-2612.37079": {
    "clue": "Paper with code or project page",
    "company": "Parallelizing Flows for One-Pass Action Generation",
@@ -908,22 +924,24 @@
    "votes": 91,
    "x_post": null
   },
-  "paper-2612.37522": {
+  "paper-2612.37438": {
    "clue": "Paper with code or project page",
-   "company": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "day": "2026-12-22",
+   "company": "Roll-JEPA: Compressing the World Without Losing Control",
+   "day": "2026-12-23",
    "ids": {
-    "arxiv": "2612.37522"
+    "arxiv": "2612.37438"
    },
    "links": [
-    "https://huggingface.co/papers/2612.37522",
-    "https://github.com/captain-robotics/mobile-manipulation-survey"
+    "https://huggingface.co/papers/2612.37438",
+    "https://github.com/teee000/Roll-JEPA",
+    "https://arxiv.org/abs/2612.37438",
+    "https://teee000.github.io/Roll-JEPA/"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to…",
-   "votes": 29,
+   "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation…",
+   "votes": 9,
    "x_post": null
   },
   "paper-2612.37610": {
@@ -942,7 +960,7 @@
    "quote": "",
    "section": "papers",
    "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic…",
-   "votes": 19,
+   "votes": 30,
    "x_post": null
   },
   "paper-2612.38306": {
@@ -982,7 +1000,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds…",
-   "votes": 15,
+   "votes": 16,
    "x_post": null
   },
   "paper-2612.38897": {
@@ -1000,7 +1018,43 @@
    "quote": "",
    "section": "papers",
    "summary": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
-   "votes": 32,
+   "votes": 33,
+   "x_post": null
+  },
+  "paper-2612.39800": {
+   "clue": "Paper with code or project page",
+   "company": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+   "day": "2026-12-23",
+   "ids": {
+    "arxiv": "2612.39800"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.39800",
+    "https://arxiv.org/abs/2612.39800",
+    "https://yinoqifu00.github.io/parts-to-sim/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but…",
+   "votes": 11,
+   "x_post": null
+  },
+  "paper-2612.40783": {
+   "clue": "Paper with code or project page",
+   "company": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "day": "2026-12-24",
+   "ids": {
+    "arxiv": "2612.40783"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.40783"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed…",
+   "votes": 11,
    "x_post": null
   },
   "paper-2612.40964": {
@@ -1018,7 +1072,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that…",
-   "votes": 20,
+   "votes": 21,
    "x_post": null
   },
   "parallaxspace": {
@@ -1053,6 +1107,23 @@
    "summary": "Teaches robots fine hand skills by watching ordinary videos of people.",
    "votes": null,
    "x_post": "https://x.com/leo_chenghui/status/2133232181715796210"
+  },
+  "phanesai": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "PHANES AI",
+   "day": "2026-12-29",
+   "ids": {
+    "hf": "phanes-ai"
+   },
+   "links": [
+    "https://huggingface.co/PHANES-AI/TouchWAM-Bench2Dex"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Uploaded 1 robotics model, starting with “TouchWAM Bench2Dex”.",
+   "votes": null,
+   "x_post": null
   },
   "phaserobotics": {
    "clue": "Added to YC's directory",
@@ -1143,6 +1214,25 @@
    "summary": "Sells a two-armed robot built around its own human-like hands.",
    "votes": null,
    "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
+  },
+  "rankring": {
+   "clue": "New GitHub account",
+   "company": "RANKRING",
+   "day": "2026-12-28",
+   "ids": {
+    "domain": "rankring.org",
+    "github": "rankring"
+   },
+   "links": [
+    "https://github.com/rankring",
+    "https://rankring.org"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Robot combat for hard mathematics — 5 KB WASM & GPU fighters, zero-Mathlib Lean 4 proofs, voluntary GIFT/ solvers.",
+   "votes": null,
+   "x_post": null
   },
   "reflectionrobotics": {
    "clue": "Reported leaving stealth",
@@ -1554,25 +1644,6 @@
    "votes": null,
    "x_post": null
   },
-  "telenauts": {
-   "clue": "New GitHub account",
-   "company": "Telenauts",
-   "day": "2026-12-24",
-   "ids": {
-    "domain": "telenauts.com",
-    "github": "telenauts"
-   },
-   "links": [
-    "https://github.com/telenauts",
-    "https://telenauts.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Open research for remote-controlled robots",
-   "votes": null,
-   "x_post": null
-  },
   "tensbotintelligenttechnology": {
    "clue": "New GitHub account",
    "company": "Tensbot Intelligent Technology",
@@ -1625,6 +1696,25 @@
    "quote": "",
    "section": "launched",
    "summary": "Turns American coal into synthetic graphite, a material used in batteries and defence equipment.",
+   "votes": null,
+   "x_post": null
+  },
+  "vayrolabs": {
+   "clue": "New GitHub account",
+   "company": "Vayro Labs",
+   "day": "2026-12-19",
+   "ids": {
+    "domain": "vayrolab.com",
+    "github": "vayro-labs"
+   },
+   "links": [
+    "https://github.com/vayro-labs",
+    "https://vayrolab.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Physical AI, made accessible. Understand complex systems. Experiment with real data. Deploy on real hardware.",
    "votes": null,
    "x_post": null
   },
@@ -1687,13 +1777,13 @@
     "github": "veylantis"
    },
    "links": [
-    "https://github.com/veylantis",
-    "https://veylantis.io"
+    "https://veylantis.io",
+    "https://github.com/veylantis"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "about_to_launch",
-   "summary": "A robot to find what is buried, landmines first. A robotics startup from Ukraine. One product: the robot DR-00.1 with our own AI software.",
+   "summary": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
    "votes": null,
    "x_post": null
   },
@@ -1713,6 +1803,23 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Explore 3D scenes and build reproducible worlds for embodied AI with VibeZoo.",
+   "votes": null,
+   "x_post": null
+  },
+  "viscousrobotics": {
+   "clue": "Found by Claude's web search",
+   "company": "Viscous Robotics",
+   "day": "2026-12-08",
+   "ids": {
+    "domain": "viscousrobotics.com"
+   },
+   "links": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Building a two-armed underwater robot to take on jobs that human divers do today, such as polishing ship propellers.",
    "votes": null,
    "x_post": null
   },
@@ -1753,28 +1860,9 @@
    "summary": "Beijing start-up building the software and a body for general-purpose humanoid robots.",
    "votes": null,
    "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
-  },
-  "yugaailabs": {
-   "clue": "New GitHub account",
-   "company": "Yuga AI Labs",
-   "day": "2026-12-20",
-   "ids": {
-    "domain": "yuga.company",
-    "github": "yugaailabs"
-   },
-   "links": [
-    "https://github.com/YugaAILabs",
-    "https://yuga.company"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Kanpur-based software, AI and robotics company building custom ERP, HRMS, dealer management, web development and AI automation solutions. https://yuga.company",
-   "votes": null,
-   "x_post": null
   }
  },
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",

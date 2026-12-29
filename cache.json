@@ -134,6 +134,10 @@
     "named": true,
     "registered": "2026-08-23"
    },
+   "lowaltitudedev": {
+    "named": true,
+    "registered": "2026-12-12"
+   },
    "luchlabs": {
     "named": true,
     "registered": null
@@ -157,6 +161,10 @@
    "qaztech-labs": {
     "named": true,
     "registered": "2025-07-18"
+   },
+   "rankring": {
+    "named": true,
+    "registered": "2026-12-28"
    },
    "robodim": {
     "named": false
@@ -184,6 +192,10 @@
     "named": true,
     "registered": "2026-12-23"
    },
+   "vayro-labs": {
+    "named": true,
+    "registered": "2026-06-19"
+   },
    "veylantis": {
     "named": true,
     "registered": null
@@ -199,8 +211,6 @@
   "votes": {
    "2609.25498": 1,
    "2609.30115": 1,
-   "2611.38517": 9,
-   "2611.38866": 14,
    "2611.39249": 0,
    "2611.39431": 14,
    "2611.39655": 26,
@@ -331,6 +341,7 @@
    "2612.26425": 6,
    "2612.27229": 2,
    "2612.27404": 50,
+   "2612.27445": 5,
    "2612.28238": 4,
    "2612.28590": 21,
    "2612.28817": 69,
@@ -347,7 +358,7 @@
    "2612.30218": 1,
    "2612.31059": 3,
    "2612.31345": 21,
-   "2612.31362": 43,
+   "2612.31362": 46,
    "2612.33569": 8,
    "2612.33904": 1,
    "2612.33998": 27,
@@ -356,29 +367,32 @@
    "2612.34071": 39,
    "2612.34622": 10,
    "2612.35038": 9,
-   "2612.35130": 3,
-   "2612.35146": 16,
+   "2612.35130": 4,
+   "2612.35146": 17,
    "2612.35234": 38,
    "2612.35514": 62,
    "2612.36781": 9,
    "2612.37032": 34,
    "2612.37079": 91,
-   "2612.37438": 8,
+   "2612.37438": 9,
    "2612.37516": 6,
    "2612.37522": 29,
-   "2612.37610": 19,
+   "2612.37610": 30,
    "2612.37736": 3,
    "2612.37754": 5,
    "2612.38306": 31,
-   "2612.38446": 15,
-   "2612.38897": 32,
+   "2612.38446": 16,
+   "2612.38897": 33,
    "2612.39173": 5,
    "2612.39800": 11,
    "2612.40532": 4,
-   "2612.40783": 6,
+   "2612.40783": 11,
    "2612.40954": 3,
-   "2612.40964": 20,
-   "2612.41052": 0
+   "2612.40964": 21,
+   "2612.41052": 0,
+   "2612.41448": 3,
+   "2612.42338": 2,
+   "2612.44071": 0
   }
  },
  "hiring": {},
@@ -541,6 +555,7 @@
    "Carlosssmart": null,
    "Casper666": null,
    "Chaenn": null,
+   "ChenJadeder": null,
    "Chengyao631": null,
    "Choiszt": null,
    "ChopinChen": null,
@@ -563,6 +578,14 @@
     "numFollowers": 4,
     "numModels": 3,
     "numUsers": 3
+   },
+   "DAVIAN-Robotics": {
+    "_id": "68f61ab10a6265597402e1b1",
+    "fullname": "DAVIAN Robotics",
+    "numDatasets": 72,
+    "numFollowers": 48,
+    "numModels": 28,
+    "numUsers": 15
    },
    "DORLR": null,
    "DRT506": null,
@@ -593,6 +616,7 @@
    "DiegoACorreia": null,
    "Dimios45": null,
    "DinoDitto": null,
+   "Donghyun1228": null,
    "Dongkkka": null,
    "Duck2151": null,
    "DuckyData-US": {
@@ -603,6 +627,7 @@
     "numModels": 0,
     "numUsers": 1
    },
+   "Dwipz": null,
    "E2EWAM": {
     "_id": "6b201c04556de5564d0efe28",
     "fullname": "E2EWAM",
@@ -667,6 +692,14 @@
    "ForenlyAI": null,
    "FrankeMING": null,
    "Freakyban": null,
+   "FudanCVL": {
+    "_id": "68942389bd697013fd0c2df8",
+    "fullname": "FudanCVL",
+    "numDatasets": 26,
+    "numFollowers": 56,
+    "numModels": 19,
+    "numUsers": 26
+   },
    "FurkanNar": null,
    "GS-World": {
     "_id": "6b23c386ba78ca3b33f668fc",
@@ -769,6 +802,7 @@
    "Idontknowmaxime": null,
    "IkariShinji": null,
    "Ilniczak": null,
+   "ImagineerFeng": null,
    "InspiringWaves": null,
    "Ishaan-codes11": null,
    "Ishtiaqdev": null,
@@ -779,8 +813,10 @@
    "JackZhang1101": null,
    "JackieMM": null,
    "Jakgal9": null,
+   "Jani1802": null,
    "JasonYANG170": null,
    "JavideuS": null,
+   "Jessie459": null,
    "JonEnci7": null,
    "Jonathanlin": null,
    "JrLuimira": null,
@@ -842,6 +878,7 @@
    "Liu7389": null,
    "LongoCris": null,
    "Louis1283": null,
+   "LucaMacesanu": null,
    "LuckyDong95": null,
    "Luis-Felipe-265": null,
    "LunLi": null,
@@ -855,6 +892,7 @@
    "Mario12355": null,
    "MarshCurrant": null,
    "Mauruk": null,
+   "Maxwell-HSU": null,
    "May62987": null,
    "MendelBeans": null,
    "Metacognition-AI": {
@@ -877,12 +915,14 @@
    "Mikeyyyyhyyhyyyyyh": null,
    "Mikkiaa": null,
    "MingyuLiu": null,
+   "MinhDuk": null,
    "MinstrelsyXia": null,
    "MintIce": null,
    "Morris0401": null,
    "Mraz9": null,
    "Mumi5487": null,
    "MuxinZhou": null,
+   "NEVODESIGN": null,
    "NIATphysicalAI": null,
    "NOHAPTIC": {
     "_id": "6af70b82a17481035c8dcc58",
@@ -897,6 +937,14 @@
    "NoWayJose02": null,
    "Noir218": null,
    "OSMIA": null,
+   "Official-Space-AI": {
+    "_id": "6adab9a20ff30de25c113f7d",
+    "fullname": "SpaceAI",
+    "numDatasets": 2,
+    "numFollowers": 6,
+    "numModels": 0,
+    "numUsers": 5
+   },
    "OlaDimensions": {
     "_id": "6ac74be6f985607ed72d9ef9",
     "fullname": "Ola Dimensions",
@@ -915,6 +963,7 @@
     "numModels": 8,
     "numUsers": 2
    },
+   "OpenDriveLab-org": null,
    "OpenHUTB": {
     "_id": "6b2dd768c3ed32bfe0f43aa5",
     "fullname": "OpenHUTB",
@@ -948,6 +997,14 @@
     "numUsers": 2
    },
    "P-240771": null,
+   "PHANES-AI": {
+    "_id": "6b0539c51d4a3f84390ef667",
+    "fullname": "PHANES AI",
+    "numDatasets": 12,
+    "numFollowers": 13,
+    "numModels": 6,
+    "numUsers": 7
+   },
    "PPPFFFYYY": null,
    "Panchesco4": null,
    "Perhovin": null,
@@ -1053,6 +1110,14 @@
    "Rudra1ssb": null,
    "RutamBhagat": null,
    "Ruzruzz": null,
+   "SFAgen": {
+    "_id": "6b33515fb325944dc63f02e4",
+    "fullname": "Simulation-free augmentation generator",
+    "numDatasets": 19,
+    "numFollowers": 2,
+    "numModels": 13,
+    "numUsers": 2
+   },
    "SII-ZhangYiFei": null,
    "Sakits": null,
    "SamShumChun": null,
@@ -1078,9 +1143,19 @@
    "ShaunAtInclusive": null,
    "ShayManor": null,
    "ShiroAkiyama": null,
+   "Shixuan0022": null,
    "Shrikant01": null,
    "SiFace": null,
    "SieloRobotics": null,
+   "SimAIHub": null,
+   "SleshAI": {
+    "_id": "6b03f39a1ceb613019cadca7",
+    "fullname": "Slesh",
+    "numDatasets": 2,
+    "numFollowers": 1,
+    "numModels": 0,
+    "numUsers": 1
+   },
    "SlotWorld": {
     "_id": "6ad9822e7af4c4796a22dd3d",
     "fullname": "SlotWorld",
@@ -1106,6 +1181,7 @@
     "numModels": 29,
     "numUsers": 5
    },
+   "TOPNYAN": null,
    "TRI-ML": {
     "_id": "63360dd88a858c0785bd5b14",
     "fullname": "Toyota Research Institute",
@@ -1137,6 +1213,8 @@
     "numModels": 4,
     "numUsers": 1
    },
+   "ToonH128": null,
+   "TrainThemAI": null,
    "TuWaveGod": null,
    "UFACTORY": {
     "_id": "66bdc034499365465ad32d74",
@@ -1323,6 +1401,14 @@
    "angkul07": null,
    "annkols": null,
    "ar-mine": null,
+   "arena-rosnav": {
+    "_id": "6a2ec3f83994a73cfbe556d9",
+    "fullname": "Arena-ROSNav",
+    "numDatasets": 1,
+    "numFollowers": 4,
+    "numModels": 24,
+    "numUsers": 4
+   },
    "arif-dev": null,
    "arkojit1": null,
    "arlenhigh89": null,
@@ -1357,6 +1443,7 @@
    },
    "barnal": null,
    "bbalasub": null,
+   "beiyurobotics": null,
    "best-junyu": null,
    "bitZhou": null,
    "blazerapter": null,
@@ -1389,6 +1476,7 @@
    "chihyungwang": null,
    "chingandy": null,
    "chirag-implies": null,
+   "chloephyll": null,
    "chomeed": null,
    "chrisw-shadow": null,
    "chronoagentic": {
@@ -1399,6 +1487,7 @@
     "numModels": 0,
     "numUsers": 1
    },
+   "cnpcshangbo": null,
    "codedaemon1-1": null,
    "colin1842": null,
    "csingh27": null,
@@ -1412,9 +1501,19 @@
    "daniel1688": null,
    "danielritchie": null,
    "dantes0115": null,
+   "dardan-robotics": {
+    "_id": "6b325d292507ff74cd7c1bd1",
+    "fullname": "Dardan Robotics, Inc.",
+    "numDatasets": 19,
+    "numFollowers": 1,
+    "numModels": 10,
+    "numUsers": 1
+   },
    "dashi": null,
    "dataclue-ai": null,
+   "davian-internvlam1-dataset": null,
    "dbaroli": null,
+   "deetersa1234": null,
    "deformable-bench": {
     "_id": "6a5a2b12c670a7a21ef27714",
     "fullname": "deformable benchmark",
@@ -1439,6 +1538,7 @@
    "diwank": null,
    "dobei": null,
    "doganay-sirintuna": null,
+   "dongjin630": null,
    "dorii22": null,
    "dow0w": null,
    "dromos-robotics": {
@@ -1452,6 +1552,7 @@
    "drwahl": null,
    "dts1347": null,
    "ducido": null,
+   "dunsqui": null,
    "eddykang06": null,
    "eetudigi": null,
    "elan-latif": null,
@@ -1480,6 +1581,7 @@
    "freddyhh": null,
    "funny-ice": null,
    "fzdarsky": null,
+   "gadzhiaskhabaliev": null,
    "gatilin": null,
    "generaldeployment": {
     "_id": "6b00b5a29dbcaf9a0f87ee82",
@@ -1520,6 +1622,7 @@
    "hiroshi-y": null,
    "hiwe0305": null,
    "hjqffffffffff": null,
+   "hmkang": null,
    "hnuu": null,
    "hooosberg": null,
    "hosseinhkh": null,
@@ -1586,6 +1689,7 @@
     "numModels": 1,
     "numUsers": 4
    },
+   "jhajhariaarnav": null,
    "jianghongye": null,
    "jibaoyuan": null,
    "jimmy0214": null,
@@ -1644,6 +1748,7 @@
    "knight7024": null,
    "kob0105": null,
    "kobayashi1225": null,
+   "kokakoramo": null,
    "kramp": null,
    "ksaraaaaa": null,
    "kulsum1": null,
@@ -1659,6 +1764,7 @@
     "numUsers": 2
    },
    "lazz3737": null,
+   "lcdevkot": null,
    "leapshared": null,
    "learner1119": null,
    "lee3636": null,
@@ -1698,6 +1804,14 @@
    "levikennedyncsu": null,
    "liam-huggingface": null,
    "lilmkyung": null,
+   "limxdynamics": {
+    "_id": "69c3aba2daefb3087113e214",
+    "fullname": "LimX Dynamics",
+    "numDatasets": 10,
+    "numFollowers": 40,
+    "numModels": 9,
+    "numUsers": 18
+   },
    "liorbenhorin-nv": null,
    "lishuhuan": null,
    "litetune": {
@@ -1709,9 +1823,11 @@
     "numUsers": 1
    },
    "little-tiger": null,
+   "liuchaoyi": null,
    "liviutacu11": null,
    "liwq229": null,
    "lj24": null,
+   "lsalomme": null,
    "lsy2021": null,
    "lucazanett": null,
    "luikdb": null,
@@ -1740,11 +1856,13 @@
    "masato-ka": null,
    "mastic-choi": null,
    "matheshpitchai": null,
+   "mathildekappel": null,
    "matt0302": null,
    "maxenceSUN": null,
    "maximellerbach": null,
    "meat000124": null,
    "mega-chen": null,
+   "metanoetes": null,
    "mimikHF": {
     "_id": "6ac83d5a053962fdbe1e548d",
     "fullname": "mimik",
@@ -1803,6 +1921,7 @@
    "nhmacwan": null,
    "nicolesplaining": null,
    "nihaocris": null,
+   "nikitamounier": null,
    "niklas-goby": null,
    "nimendra-ag": null,
    "niraula-shub": null,
@@ -1848,6 +1967,14 @@
    },
    "oPalestrinha": null,
    "oggata": null,
+   "openrob-furg": {
+    "_id": "69d5aa06869ebeb0aed890a1",
+    "fullname": "OpenRob Project",
+    "numDatasets": 5,
+    "numFollowers": 5,
+    "numModels": 7,
+    "numUsers": 4
+   },
    "openrobobench": {
     "_id": "6b248ead77a7d85c6a4a70fd",
     "fullname": "OpenRoboBench",
@@ -2018,10 +2145,12 @@
    "sadtommy": null,
    "saken6": null,
    "sammyliu": null,
+   "samuelajala01": null,
    "sanfmin": null,
    "sangminkim": null,
    "sanjibpatra5": null,
    "sarathkumar-sk": null,
+   "schiang100": null,
    "se3labs": {
     "_id": "6ac587764b41cf9a44b11964",
     "fullname": "SE3 Labs ",
@@ -2051,6 +2180,7 @@
    "shuren2": null,
    "shuzen001": null,
    "siamaky1984": null,
+   "siddhanttilekar": null,
    "simheo": null,
    "simplexityrobotics": {
     "_id": "6afc53274c5940b843c696f2",
@@ -2078,6 +2208,7 @@
     "numModels": 0,
     "numUsers": 2
    },
+   "skycn110": null,
    "smudger29uk": null,
    "sniper-qian": null,
    "so101-team": {
@@ -2131,6 +2262,7 @@
    "supermanai6666": null,
    "swagatk": null,
    "sydai": null,
+   "syedmahaboob542": null,
    "syt2004": null,
    "syun88": null,
    "szcharlesji": null,
@@ -2151,6 +2283,7 @@
     "numUsers": 12
    },
    "ted88168": null,
+   "tennyyyin": null,
    "thinkautonomous": null,
    "thorstengreil": null,
    "tianlezeng": null,
@@ -2174,6 +2307,7 @@
     "numUsers": 1
    },
    "trossenai": null,
+   "trshen925": null,
    "tt1225": null,
    "tungluu2203": null,
    "turling": null,
@@ -2189,6 +2323,7 @@
     "numUsers": 5
    },
    "ugenc": null,
+   "urdfbase": null,
    "utmRobotics": null,
    "v1vek": null,
    "vasquez-66": null,
@@ -2211,6 +2346,8 @@
    "vertexnova": null,
    "vincenttseng26": null,
    "vis22": null,
+   "vivinvinh212": null,
+   "vkleban": null,
    "vla-robot-sorting": {
     "_id": "6afaaf8b4072cdc526ce625d",
     "fullname": "vla-robot-sorting",
@@ -2233,11 +2370,13 @@
     "numModels": 5,
     "numUsers": 12
    },
+   "wangteqi": null,
    "wangxun1010": null,
    "wasil11": null,
    "watcher77": null,
    "wdashidsdfd": null,
    "weiqi124": null,
+   "weiweilo": null,
    "winston-junjie-feng": null,
    "witcheer": null,
    "wolfL": null,
@@ -2251,6 +2390,7 @@
    },
    "xen0morph": null,
    "xheng1934": null,
+   "xhguo802": null,
    "xiang3340": null,
    "xiangfan00": null,
    "xiaoleichu": null,
