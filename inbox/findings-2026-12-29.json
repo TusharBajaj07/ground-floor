@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-29",
+ "searches": [
+  "today we're launching robot startup founder December 28 2026",
+  "Bengaluru startup first robot unveil December 2026 pre-seed founders",
+  "IIT spinout OR IISc startup introducing drone OR robot December 2026 India",
+  "robotics startup out of stealth December 28 2026 seed",
+  "entrackr OR inc42 December 28 2026 pre-seed robotics drone defence spacetech semiconductor India",
+  "Mumbai OR Pune OR Hyderabad OR Delhi startup unveils satellite OR chip OR battery OR humanoid December 2026",
+  "\"excited to share what we've been building\" robot OR drone December 2026 (linkedin.com, x.com, youtube.com)",
+  "\"we left our jobs to build\" OR \"after months of building\" robot startup December 2026",
+  "drone startup first demo December 2026 founders India (linkedin.com, x.com, youtube.com)",
+  "robot hand OR humanoid startup now taking orders December 2026",
+  "battery OR machine tool OR factory automation stealth late December 2026 pre-seed",
+  "satellite OR chip startup out of stealth December 2026 pre-seed",
+  "founding engineer stealth robotics startup India December 2026",
+  "IIT Kanpur SIIC OR IITM OR ARTPARK new cohort December 2026 robotics drones",
+  "former Boston Dynamics OR Figure OR Tesla Optimus engineer new robotics company December 2026",
+  "university spinout robotics December 2026 ETH OR EPFL OR Imperial OR CMU",
+  "Launch HN robotics December 2026",
+  "underwater OR agriculture OR inspection OR construction robot startup first robot December 2026",
+  "defence tech startup emerges from stealth December 2026 interceptor drone pre-seed",
+  "robot training data startup December 2026 seed India",
+  "Indian deeptech pre-seed 22-28 December 2026 (entrackr, inc42, yourstory)",
+  "founder leaving to start robotics company India December 2026 (x.com, linkedin.com)",
+  "student founders robot OR drone prototype December 2026 IIT Madras OR IIT Bombay OR BITS",
+  "Y Combinator launch December 2026 new robot company W27"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "LatentVerse",
+   "section": "launched",
+   "card": null,
+   "what": "Beijing start-up releasing robot AI that follows plain-language instructions to steer many kinds of robot arms.",
+   "why": "Founded in 2026 by Tsinghua PhD students and backed by Vertex Ventures and Linear Capital; its first model is free for non-commercial use.",
+   "published_at": "2026-12-24",
+   "website": "https://latentversetech.com",
+   "x_post": "https://x.com/LatentVerse_AI/status/2136193004461555810",
+   "country": "China",
+   "raised": null,
+   "people": [
+    {
+     "name": "Hu Yucheng",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Zhang Jianke",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://launcharchive.ai/launches/versal--x_2136193004461555810",
+    "https://dailyaibrief.com/news/latentverse-angel-round-versal-robot-foundation-model-gitmbarf",
+    "https://eu.36kr.com/en/p/3934484753398918",
+    "https://xerj.org/science/versal-9b-robot-model"
+   ]
+  },
+  {
+   "company": "Clarum Electronic Systems",
+   "section": "launched",
+   "card": null,
+   "what": "Estonian start-up making a device that fakes radar and radio signals to fool enemy scouts.",
+   "why": "Founded by a Ukrainian war veteran who worked in military intelligence; the device fits on drones or crewless boats to make decoys look real.",
+   "published_at": "2026-11-30",
+   "website": null,
+   "x_post": null,
+   "country": "Estonia",
+   "raised": null,
+   "people": [
+    {
+     "name": "Dmitry Putyata",
+     "role": "Founder and CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://militarnyi.com/en/news/mockingbird-vs-russian-intelligence-estonia-clarum-electronic-systems/",
+    "https://en.lb.ua/news/2026/12/01/52336_estonias_clarum_electronic.html",
+    "https://techradar.com/pro/make-them-see-what-isnt-there-a-ukrainian-veteran-just-unveiled-mockingbird-an-rf-decoy-system-that-projects-fake-radar-fields-phantom-armor-columns-and-false-uav-positions-up-to-100-km-away"
+   ]
+  },
+  {
+   "company": "Veylantis",
+   "section": "about_to_launch",
+   "card": "veylantis",
+   "what": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
+   "why": "Seeking pre-seed money: the wheeled base is built and mine finding works in simulation, but no radar or arm is fitted yet.",
+   "published_at": "2026-12-26",
+   "website": "https://veylantis.io",
+   "x_post": null,
+   "country": "Ukraine",
+   "raised": null,
+   "people": [
+    {
+     "name": "Alina Tiutiunnyk",
+     "role": "Co-founder and CEO",
+     "url": null
+    },
+    {
+     "name": "Mike Schaeffer",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Bogdan Tishchenko",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://veylantis.io",
+    "https://github.com/veylantis"
+   ]
+  },
+  {
+   "company": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "section": "papers",
+   "card": "paper-2612.37522",
+   "what": "A review of how robots that both move around and use their arms coordinate the two, and when that helps.",
+   "why": "By a team from seven universities including Tsinghua and Wuhan, it maps the open problems facing makers of mobile robot helpers.",
+   "published_at": "2026-12-22",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.37522",
+    "https://arxiv.org/abs/2612.37522"
+   ]
+  },
+  {
+   "company": "MoRA-World: A World Robots Can Practice In",
+   "section": "papers",
+   "card": "paper-2612.40964",
+   "what": "An AI-generated practice world lets robots train and be tested without tying up real machines.",
+   "why": "Adding its simulated practice lifted average real-robot success on five tasks from 18% to 66%, which could cut training costs.",
+   "published_at": "2026-12-24",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.40964",
+    "https://arxiv.org/abs/2612.40964"
+   ]
+  },
+  {
+   "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "section": "papers",
+   "card": "paper-2612.37610",
+   "what": "Robots can be told to change a task halfway and carry on from where they are, without starting over.",
+   "why": "In real-robot tests with typed instructions, a Tsinghua team raised success from 24% to 60%, which matters for robots working beside people.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.37610",
+    "https://arxiv.org/abs/2612.37610"
+   ]
+  },
+  {
+   "company": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "section": "papers",
+   "card": "paper-2612.38446",
+   "what": "A robot picks its next move by answering quick multiple-choice questions instead of writing out long reasoning.",
+   "why": "It needed a third of a second per move against 217 seconds for a slower rival, and succeeded in 100 of 120 real-robot trials.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.38446",
+    "https://arxiv.org/abs/2612.38446"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Akai Space",
+   "reason": "further product from a company already shipping robot data-capture hardware; active since at least 2025"
+  },
+  {
+   "company": "COPP",
+   "reason": "open-source motion planning project, not a new company"
+  },
+  {
+   "company": "Telenauts",
+   "reason": "one person's research project, not a company"
+  },
+  {
+   "company": "LuchLabs",
+   "reason": "personal hobby site"
+  },
+  {
+   "company": "Yuga AI Labs",
+   "reason": "business software and web development services; no robot product"
+  },
+  {
+   "company": "RoboticsLab",
+   "reason": "interactive 3D web demo of hobby circuit boards; no company shown"
+  },
+  {
+   "company": "Primotion",
+   "reason": "only a research model release seen; no company website, product or funding shown"
+  },
+  {
+   "company": "Verlet Robotics",
+   "reason": "already public: covered by The New Times on 29 Oct 2026"
+  },
+  {
+   "company": "VibeZoo",
+   "reason": "platform for sharing simulation files; no company shown"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "laser cutting and metal parts manufacturer raising growth money, not a new technology company"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker"
+  },
+  {
+   "company": "Dream Labs",
+   "reason": "launched 19 Oct 2026"
+  },
+  {
+   "company": "Pai Defence",
+   "reason": "announced 24 Nov 2026, more than 30 days ago"
+  }
+ ]
+}
