@@ -88,7 +88,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Hu Yucheng",
@@ -618,6 +618,12 @@
    },
    {
     "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/persim-labs"
+   },
+   {
+    "checked": true,
     "label": "doomers.ai",
     "source": "doomers",
     "url": "https://doomers.ai/launches/persim-labs"
@@ -1125,6 +1131,12 @@
    },
    {
     "checked": true,
+    "label": "launchvideo.com",
+    "source": "launchvideo",
+    "url": "https://www.launchvideo.com/directory/instinct-robotics"
+   },
+   {
+    "checked": true,
     "label": "Bluesky post by robotics.biz",
     "source": "bluesky",
     "url": "https://bsky.app/profile/robotics.biz/post/3n4fwobfans2p"
@@ -1508,6 +1520,46 @@
   "tracked_investor": null,
   "votes": null,
   "why": "Founded by UC Berkeley and MIT researchers (formerly Opticore), it came out of stealth with $65M from backers including Sequoia and Micron.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "Autom Robotics",
+  "country": "United States",
+  "day": "2026-12-05",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "interestingengineering.com",
+    "source": "agent",
+    "url": "https://interestingengineering.com/videos/this-robot-cleans-up-after-construction-crews-then-checks-their-work"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "A narrow two-armed robot that cleans construction sites overnight and checks the work against building plans.",
+  "id": "automrobotics",
+  "ids": {
+   "domain": "automrobotics.com"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [],
+  "proof": [],
+  "quote": "",
+  "reasons": [
+   "Looks new: website registered Oct 2026"
+  ],
+  "round": null,
+  "section": "launched",
+  "summary": "A narrow two-armed robot that cleans construction sites overnight and checks the work against building plans.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "The San Francisco team says it is running pilots with building contractors; the robot is still in development.",
   "x_post": null
  },
  {
@@ -3192,53 +3244,826 @@
   "x_post": null
  },
  {
-  "clue": "New GitHub account",
-  "company": "PlaceAuth Technologies",
+  "clue": "Paper with code or project page",
+  "company": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
   "country": null,
-  "day": "2026-11-29",
+  "day": "2026-12-29",
   "evidence": [
    {
     "checked": true,
-    "label": "placeauth.com",
-    "source": "agent",
-    "url": "https://placeauth.com"
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46019"
    },
    {
     "checked": true,
-    "label": "GitHub",
-    "source": "github",
-    "url": "https://github.com/placeauth-technologies"
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Xinleilijonathan/gripper-cut-audit"
    }
   ],
-  "first_seen": "2026-12-23",
-  "headline": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
-  "id": "placeauthtechnologies",
+  "first_seen": "2026-12-30",
+  "headline": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+  "id": "paper-2612.46019",
   "ids": {
-   "domain": "placeauth.com",
-   "github": "placeauth-technologies"
+   "arxiv": "2612.46019"
   },
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": false,
-  "people": [],
+  "new_today": true,
+  "people": [
+   {
+    "name": "Xinlei Li",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jing Du",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xian Li",
+    "role": null,
+    "url": null
+   }
+  ],
   "proof": [
-   "seen in two independent places"
+   "public code",
+   "paper"
   ],
   "quote": "",
   "reasons": [
-   "Looks new: GitHub account opened Nov 2026",
-   "Evidence: seen in two independent places"
+   "Evidence: public code, paper"
   ],
   "round": null,
-  "section": "about_to_launch",
-  "summary": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
+  "section": "papers",
+  "summary": "Fine-tuning vision-language-action (VLA) policies on teleoperated demonstrations usually starts by removing idle frames, where the arm barely moves. We show that this step can delete what a policy needs to learn when to close or open the gripper. Operators stop the arm before a…",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
   "votes": null,
-  "why": "It has a working early version with a public demo; customers: none found.",
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46283"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/chenkangjie1123/Instant-RUA"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+  "id": "paper-2612.46283",
+  "ids": {
+   "arxiv": "2612.46283"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Kangjie Chen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xiangyu Li",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Boyang Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.47170"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/dongdongbh/selection-regret"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+  "id": "paper-2612.47170",
+  "ids": {
+   "arxiv": "2612.47170"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Dongda Li",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Senem Velipasalar",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Neural Network Programming Across Architectures and Modalities",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46933"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/3800656636/neural-network-programming"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Neural Network Programming Across Architectures and Modalities",
+  "id": "paper-2612.46933",
+  "ids": {
+   "arxiv": "2612.46933"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Mohan Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for…",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45777"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/zhenzhongcao/SurfInst-GS"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+  "id": "paper-2612.45777",
+  "ids": {
+   "arxiv": "2612.45777"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Zhenzhong Cao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Chenyang Zhao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jingtai Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Real-time dense simultaneous localization and mapping (SLAM) with open-vocabulary 3D instance understanding and interactive editability remains challenging. Existing open-vocabulary 3D Gaussian Splatting (3DGS) systems either distill high-dimensional language features onto…",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46056"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://yutoshibata07.github.io/EmbSocialBench/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+  "id": "paper-2612.46056",
+  "ids": {
+   "arxiv": "2612.46056"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yuto Shibata",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Ryo Hachiuma",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yusuke Hirota",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Code-Guided Policy Learning",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46251"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://yutong021.github.io/CGPL"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Code-Guided Policy Learning",
+  "id": "paper-2612.46251",
+  "ids": {
+   "arxiv": "2612.46251"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yaoyutong Shen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Di Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Hongyang Du",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46275"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://jinzijie-bupt.github.io/Deixis/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+  "id": "paper-2612.46275",
+  "ids": {
+   "arxiv": "2612.46275"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Zijie Jin",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Shuai Zhao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jianguo Qiu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Vision-language-action models fine-tuned on robot demonstrations often ignore the instruction. Asked to pick up a ramekin where they were trained to move a bowl, they move the bowl. Deixis, named after words like \"this\" that refer by pointing, passes the instruction to the…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46728"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://erffkoop.github.io"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+  "id": "paper-2612.46728",
+  "ids": {
+   "arxiv": "2612.46728"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Evelyn D'Elia",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Luc Brogat-Motte",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Lorenzo Rosasco",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45830"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://huggingface.co/alexanta/longcheervla-1-base"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+  "id": "paper-2612.45830",
+  "ids": {
+   "arxiv": "2612.45830"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Guozhong Luo",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jun Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Lihui Cheng",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A robot following a single instruction may need to track different spatial relations as it grasps, transports, and places an object. We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.46308"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46308"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://robota-ai.github.io/robota-pd/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+  "id": "paper-2612.46308",
+  "ids": {
+   "arxiv": "2612.46308"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Peiran Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yunze Liu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Han Cai",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From NVIDIA",
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 1,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.47164"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://worv-ai.github.io/worv-0"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "id": "paper-2612.47164",
+  "ids": {
+   "arxiv": "2612.47164"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Suhwan Choi",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Jaeyoon Jung",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yunsung Lee",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+  "country": null,
+  "day": "2026-12-29",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.46225"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://dammongao.github.io/ed-wam/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+  "id": "paper-2612.46225",
+  "ids": {
+   "arxiv": "2612.46225"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Hongbo Gao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Sifan Zhou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Fengyu Yang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "World action models generate action sequences through iterative denoising, but fixed inference budgets do not account for how the imminent actions evolve during refinement. We introduce ED-WAM, an execution-aware adaptive denoising method that accelerates Fast-WAM without…",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
   "x_post": null
  },
  {
@@ -3269,7 +4094,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Honggang Jiang",
@@ -3334,7 +4159,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Dexmal Team",
@@ -3358,6 +4183,149 @@
   ],
   "tracked_investor": null,
   "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Fast Active Reconstruction by Omnidirectional View",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45434"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://github.com/Insta360-Research-Team/FAR"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Fast Active Reconstruction by Omnidirectional View",
+  "id": "paper-2612.45434",
+  "ids": {
+   "arxiv": "2612.45434"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Hao Hu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Boyang Lan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Lu Qi",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "public code",
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: public code, paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "In this work, we explore panoramic vision for fast active reconstruction, leveraging its omnidirectional observations to enable efficient UAV-based 3D scanning beyond existing perspective-based methods that require frequent camera adjustments due to their limited fields of…",
+  "topics": [
+   "Drones"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.44265"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/Gamma-Robot/Gamma-Zero"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.44265"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://gamma0-robotics.github.io/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+  "id": "paper-2612.44265",
+  "ids": {
+   "arxiv": "2612.44265"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Jiakun Zheng",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zehao Yu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xuelong Li",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Gamma Robotics",
+   "Evidence: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 11,
   "why": "",
   "x_post": null
  },
@@ -3389,7 +4357,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lihong Lin",
@@ -3428,6 +4396,84 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.45387"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45387"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://look-ahead-together.github.io"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "id": "paper-2612.45387",
+  "ids": {
+   "arxiv": "2612.45387"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yu-Yang Sheng",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Chang-Hsun Wu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yu-Chiang Frank Wang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From National Taiwan University",
+   "Evidence: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 33,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
   "country": null,
   "day": "2026-12-28",
@@ -3454,7 +4500,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yuanbo Yang",
@@ -3531,7 +4577,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zhuoyu Wu",
@@ -3564,7 +4610,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 0,
+  "votes": 4,
   "why": "",
   "x_post": null
  },
@@ -3596,7 +4642,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yichao Fu",
@@ -3659,7 +4705,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Davide Plozza",
@@ -3723,7 +4769,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Tianyi Gao",
@@ -3787,7 +4833,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yoonyoung Cho",
@@ -3851,7 +4897,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zhiyi Cheng",
@@ -3874,6 +4920,124 @@
   "round": null,
   "section": "papers",
   "summary": "Variable admittance control adjusts collaborative-robot compliance across free motion, contact, and hand-guiding, yet concurrent modulation of virtual stiffness $K_d(t)$ and inertia $M_d(t)$ with fixed-step execution introduces both parameter-variation power and numerical…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45594"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://mertcookimg.github.io/emolo"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+  "id": "paper-2612.45594",
+  "ids": {
+   "arxiv": "2612.45594"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Masato Kobayashi",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45543"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://flashmimic.github.io"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+  "id": "paper-2612.45543",
+  "ids": {
+   "arxiv": "2612.45543"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Zhanxiang Cao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Simiao Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Yue Gao",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates…",
   "topics": [
    "Robotics"
   ],
@@ -3910,7 +5074,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Weirong Chen",
@@ -3974,7 +5138,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Hanjun Kim",
@@ -4012,6 +5176,198 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45578"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://muxin-zhou.github.io/MapNavBench"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+  "id": "paper-2612.45578",
+  "ids": {
+   "arxiv": "2612.45578"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Muxin Zhou",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Lechen Zhang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Dezhen Song",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45358"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://mimicduo.github.io"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+  "id": "paper-2612.45358",
+  "ids": {
+   "arxiv": "2612.45358"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yufei Jia",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Zhanxiang Cao",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Mingrui Yu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45239"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://boss-server-ops.github.io/OmniRUA-Page/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+  "id": "paper-2612.45239",
+  "ids": {
+   "arxiv": "2612.45239"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Yixiang Zhu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Chenxi Xu",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xinyu Chen",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
   "country": null,
   "day": "2026-12-28",
@@ -4038,7 +5394,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yoontae Cho",
@@ -4102,7 +5458,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Primotion Team",
@@ -4140,6 +5496,66 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.45377"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://chongyu-fan.netlify.app/posts/poderua/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+  "id": "paper-2612.45377",
+  "ids": {
+   "arxiv": "2612.45377"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Chongyu Fan",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Gaowen Liu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From OPTML Group @ MSU",
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 3,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
   "country": null,
   "day": "2026-12-28",
@@ -4166,7 +5582,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Chujie Wang",
@@ -4204,6 +5620,58 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
+  "country": null,
+  "day": "2026-12-28",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.45470"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://huggingface.co/datasets/fysical/so101-training-length"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
+  "id": "paper-2612.45470",
+  "ids": {
+   "arxiv": "2612.45470"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "Simon Cowling",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "How do demonstration count and training duration affect closed-loop imitation learning, and how well do the results repeat? We train ACT, SmolVLA and $π_{0.5}$ on nested subsets of 12 to 200 demonstrations of an SO-101 pick-and-place task, at up to five training lengths from…",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
   "country": null,
   "day": "2026-12-27",
@@ -4230,7 +5698,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Amirreza Payandeh",
@@ -4269,6 +5737,83 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+  "country": null,
+  "day": "2026-12-27",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.43752"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/Suchenl/ManyWorlds"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.43752"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://suchenl.github.io/ManyWorlds/"
+   }
+  ],
+  "first_seen": "2026-12-29",
+  "headline": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+  "id": "paper-2612.43752",
+  "ids": {
+   "arxiv": "2612.43752"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yuzhuo Chen",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xinyu Wang",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Weiming Zhang",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 18,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "RIVE: Can Image Editors Learn to Act Across Worlds?",
   "country": null,
   "day": "2026-12-27",
@@ -4295,7 +5840,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Pengfei Wei",
@@ -4355,7 +5900,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Huichan Seo",
@@ -4410,7 +5955,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Simone Ferrari",
@@ -4473,7 +6018,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yibiao Hu",
@@ -4537,7 +6082,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lingwei Dang",
@@ -4575,70 +6120,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-  "country": null,
-  "day": "2026-12-27",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.43752"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://suchenl.github.io/ManyWorlds/"
-   }
-  ],
-  "first_seen": "2026-12-29",
-  "headline": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-  "id": "paper-2612.43752",
-  "ids": {
-   "arxiv": "2612.43752"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": true,
-  "people": [
-   {
-    "name": "Yuzhuo Chen",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xinyu Wang",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Weiming Zhang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
   "country": null,
   "day": "2026-12-27",
@@ -4665,7 +6146,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Dongyoon Hwang",
@@ -4729,7 +6210,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Jiajun Liu",
@@ -4793,7 +6274,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Weijun Dong",
@@ -4857,7 +6338,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Sunny Raj",
@@ -4917,7 +6398,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yaman Yeşilnur",
@@ -4982,7 +6463,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xiao Liu",
@@ -5047,7 +6528,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Ashesh Kaji",
@@ -5100,7 +6581,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Xiangyu Shi",
@@ -5165,7 +6646,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Seongjun Bae",
@@ -5229,7 +6710,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenjing Qiu",
@@ -5293,7 +6774,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Hengyu Shi",
@@ -5357,7 +6838,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Hongming Chen",
@@ -5421,7 +6902,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yunbei Zhang",
@@ -5485,7 +6966,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Lulu Song",
@@ -5523,6 +7004,64 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+  "country": null,
+  "day": "2026-12-26",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.42892"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://daromog.github.io/HOIDIRECTOR/"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+  "id": "paper-2612.42892",
+  "ids": {
+   "arxiv": "2612.42892"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [
+   {
+    "name": "David Romero",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Alexander Pondaven",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "From Mohamed Bin Zayed University of Artificial Intelligence",
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured…",
+  "topics": [],
+  "tracked_investor": null,
+  "votes": 0,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "Code2World2Action: Code-Guided World Action Models",
   "country": null,
   "day": "2026-12-25",
@@ -5549,7 +7088,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenrui Bao",
@@ -5577,7 +7116,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 2,
+  "votes": 6,
   "why": "",
   "x_post": null
  },
@@ -5609,7 +7148,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Junyan Liu",
@@ -5674,7 +7213,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Zeqi Liu",
@@ -5739,7 +7278,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Wenhui Hu",
@@ -5803,7 +7342,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Haozhe Xu",
@@ -5867,7 +7406,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Yongle Zhong",
@@ -5923,7 +7462,7 @@
    }
   ],
   "first_seen": "2026-12-25",
-  "headline": "An AI-generated practice world lets robots train and be tested without tying up real machines.",
+  "headline": "Robots trained on computer-generated practice video succeeded far more often on five real tasks: 66% against 18%.",
   "id": "paper-2612.40964",
   "ids": {
    "arxiv": "2612.40964"
@@ -5956,13 +7495,13 @@
   ],
   "round": null,
   "section": "papers",
-  "summary": "An AI-generated practice world lets robots train and be tested without tying up real machines.",
+  "summary": "Robots trained on computer-generated practice video succeeded far more often on five real tasks: 66% against 18%.",
   "topics": [
    "Robotics"
   ],
   "tracked_investor": null,
   "votes": 21,
-  "why": "Adding its simulated practice lifted average real-robot success on five tasks from 18% to 66%, which could cut training costs.",
+  "why": "It could cut the costly hours of collecting training data on real robots: one demonstration is turned into many practice runs.",
   "x_post": null
  },
  {
@@ -6243,6 +7782,84 @@
   "round": null,
   "section": "papers",
   "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 3,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
+  "company": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+  "country": null,
+  "day": "2026-12-24",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.40603"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "hf_papers",
+    "url": "https://github.com/zhongyingji/gram"
+   },
+   {
+    "checked": true,
+    "label": "arXiv",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.40603"
+   },
+   {
+    "checked": true,
+    "label": "Code or project page",
+    "source": "arxiv",
+    "url": "https://xpeng-robotics.github.io/gram/"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "headline": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+  "id": "paper-2612.40603",
+  "ids": {
+   "arxiv": "2612.40603"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Yingji Zhong",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Xiaoji Zheng",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Dan Xu",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper",
+   "public code"
+  ],
+  "quote": "",
+  "reasons": [
+   "From xpeng-robotics",
+   "Evidence: paper, public code"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial…",
   "topics": [
    "Robotics"
   ],
@@ -6792,70 +8409,6 @@
  },
  {
   "clue": "Paper with code or project page",
-  "company": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-  "country": null,
-  "day": "2026-12-24",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "arXiv",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2612.40603"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "arxiv",
-    "url": "https://xpeng-robotics.github.io/gram/"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "headline": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-  "id": "paper-2612.40603",
-  "ids": {
-   "arxiv": "2612.40603"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Yingji Zhong",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Xiaoji Zheng",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Dan Xu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": null,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
   "company": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
   "country": null,
   "day": "2026-12-24",
@@ -7096,7 +8649,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 11,
+  "votes": 12,
   "why": "",
   "x_post": null
  },
@@ -7619,7 +9172,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Youyuan Long",
@@ -8336,7 +9889,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 30,
+  "votes": 33,
   "why": "In real-robot tests with typed instructions, a Tsinghua team raised success from 24% to 60%, which matters for robots working beside people.",
   "x_post": null
  },
@@ -8577,6 +10130,126 @@
   "tracked_investor": null,
   "votes": null,
   "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "A new system helps a robot change course when you speak up mid-task, instead of having to start over.",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.37610"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "A new system helps a robot change course when you speak up mid-task, instead of having to start over.",
+  "id": "paper-5b85f7100b168b26",
+  "ids": {},
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A new system helps a robot change course when you speak up mid-task, instead of having to start over.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "From Tsinghua University; on a real robot arm it followed changed instructions 60% of the time, against 24% before.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "A robot AI that picks each move in a third of a second, instead of spending minutes reasoning in text.",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.38446"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "A robot AI that picks each move in a third of a second, instead of spending minutes reasoning in text.",
+  "id": "paper-742dcb35f010d725",
+  "ids": {},
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A robot AI that picks each move in a third of a second, instead of spending minutes reasoning in text.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Faster decisions make AI-run robot arms more practical; it did 100 of 120 real tasks without any real-robot training data.",
+  "x_post": null
+ },
+ {
+  "clue": "Found by Claude's web search",
+  "company": "A small robot AI did well by learning to keep only the details that matter for what the robot does next.",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.37438"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "A small robot AI did well by learning to keep only the details that matter for what the robot does next.",
+  "id": "paper-960de99b6ec624b8",
+  "ids": {},
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "A small robot AI did well by learning to keep only the details that matter for what the robot does next.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "Smaller models are cheaper to run on a robot; researchers including Tianjin University report 72% success on real tasks.",
   "x_post": null
  },
  {
@@ -9483,6 +11156,46 @@
   "x_post": null
  },
  {
+  "clue": "Found by Claude's web search",
+  "company": "Software builds 3D objects with working moving parts, so robots can practise on them in a simulator.",
+  "country": null,
+  "day": "2026-12-23",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "huggingface.co",
+    "source": "agent",
+    "url": "https://huggingface.co/papers/2612.39800"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Software builds 3D objects with working moving parts, so robots can practise on them in a simulator.",
+  "id": "paper-ec0a0094fe03e701",
+  "ids": {},
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": true,
+  "people": [],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Software builds 3D objects with working moving parts, so robots can practise on them in a simulator.",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": null,
+  "why": "It could cut the hand work of building practice worlds; a robot trained only in simulation then handled real objects.",
+  "x_post": null
+ },
+ {
   "clue": "Paper with code or project page",
   "company": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
   "country": null,
@@ -9847,7 +11560,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 91,
+  "votes": 93,
   "why": "The authors report up to 30 times faster action generation, which could help robots react quickly. From Tsinghua University and Velabot AI.",
   "x_post": null
  },
@@ -10322,7 +12035,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [
    {
     "name": "Dwip Dalal",
@@ -10351,7 +12064,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 5,
+  "votes": 10,
   "why": "",
   "x_post": null
  },
@@ -10669,7 +12382,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 29,
+  "votes": 30,
   "why": "",
   "x_post": null
  },
@@ -10820,7 +12533,7 @@
   "india": false,
   "lead_only": false,
   "match": "confirmed",
-  "new_today": true,
+  "new_today": false,
   "people": [],
   "proof": [
    "paper"
@@ -12254,7 +13967,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 62,
+  "votes": 64,
   "why": "It solved 98.4% of 1,856 simulated scenes, so new robot skills may need far less hand training. Credited to Amazon's robotics AI lab.",
   "x_post": null
  },
@@ -12506,7 +14219,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 1,
+  "votes": 0,
   "why": "",
   "x_post": null
  },
@@ -14975,7 +16688,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 21,
+  "votes": 22,
   "why": "The authors report it acts 5 to 50 times faster than earlier methods that reason at length before moving.",
   "x_post": null
  },
@@ -15108,7 +16821,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 46,
+  "votes": 48,
   "why": "A large group of university and industry researchers maps the gaps left before robots and headsets can rely on it.",
   "x_post": null
  },
@@ -15663,7 +17376,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 46,
+  "votes": 47,
   "why": "",
   "x_post": null
  },
@@ -16895,7 +18608,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 50,
+  "votes": 51,
   "why": "The National University of Singapore team targets training cost. It was among the week's most upvoted robotics papers.",
   "x_post": null
  },
@@ -17236,7 +18949,7 @@
   "summary": "In a simulated 3D test of loosely described chores, the best AI solved 46% while people solved 88%.",
   "topics": [],
   "tracked_investor": null,
-  "votes": 69,
+  "votes": 71,
   "why": "It shows how far AI still is from working out tasks on its own, especially emergencies, which remain largely unsolved.",
   "x_post": null
  },
@@ -18256,6 +19969,59 @@
  },
  {
   "clue": "Paper with code or project page",
+  "company": "Social Robots and Loneliness: A Meta-Analysis",
+  "country": null,
+  "day": "2026-12-17",
+  "evidence": [
+   {
+    "checked": true,
+    "label": "Hugging Face Papers",
+    "source": "hf_papers",
+    "url": "https://huggingface.co/papers/2612.31372"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "headline": "Social Robots and Loneliness: A Meta-Analysis",
+  "id": "paper-2612.31372",
+  "ids": {
+   "arxiv": "2612.31372"
+  },
+  "india": false,
+  "lead_only": false,
+  "match": "confirmed",
+  "new_today": false,
+  "people": [
+   {
+    "name": "Guy Laban",
+    "role": null,
+    "url": null
+   },
+   {
+    "name": "Dean Ariel",
+    "role": null,
+    "url": null
+   }
+  ],
+  "proof": [
+   "paper"
+  ],
+  "quote": "",
+  "reasons": [
+   "Evidence: paper"
+  ],
+  "round": null,
+  "section": "papers",
+  "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across…",
+  "topics": [
+   "Robotics"
+  ],
+  "tracked_investor": null,
+  "votes": 2,
+  "why": "",
+  "x_post": null
+ },
+ {
+  "clue": "Paper with code or project page",
   "company": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
   "country": null,
   "day": "2026-12-17",
@@ -18829,7 +20595,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 50,
+  "votes": 51,
   "why": "Most robot tests leave people out, yet home and restaurant robots will have to share the kitchen.",
   "x_post": null
  },
@@ -20370,7 +22136,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 47,
+  "votes": 48,
   "why": "",
   "x_post": null
  },
@@ -21019,7 +22785,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 78,
+  "votes": 80,
   "why": "The open-source platform, OpenSauce, reports large success gains without new training, which could make moving skills between machines cheap.",
   "x_post": null
  },
@@ -21080,7 +22846,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 59,
+  "votes": 60,
   "why": "Researchers from Tsinghua University and two companies published it openly, so robots may not need big paid AI services.",
   "x_post": null
  },
@@ -21433,7 +23199,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 46,
+  "votes": 47,
   "why": "",
   "x_post": null
  },
@@ -21554,7 +23320,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 102,
+  "votes": 104,
   "why": "A Peking University group built it as an open model trained only in simulation, which could cut the cost of setting up new robots.",
   "x_post": null
  },
@@ -24301,7 +26067,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 71,
+  "votes": 73,
   "why": "It gives investors a yardstick for claims that a company's robots learn by themselves.",
   "x_post": null
  },
@@ -24712,7 +26478,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 81,
+  "votes": 83,
   "why": "Its makers, MirroS, are releasing it openly, giving buyers and builders a shared way to compare robot AI.",
   "x_post": null
  },
@@ -25015,7 +26781,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 50,
+  "votes": 51,
   "why": "",
   "x_post": null
  },
@@ -25605,7 +27371,7 @@
    "Robotics"
   ],
   "tracked_investor": null,
-  "votes": 48,
+  "votes": 49,
   "why": "",
   "x_post": null
  },
@@ -26738,249 +28504,6 @@
   ],
   "tracked_investor": null,
   "votes": 13,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
-  "country": null,
-  "day": "2026-11-29",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.39431"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
-  "id": "paper-2611.39431",
-  "ids": {
-   "arxiv": "2611.39431"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Jingxiang Guo",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Jiaqi Bai",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From RoboAgentLab",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 14,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
-  "country": null,
-  "day": "2026-11-29",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2609.25498"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/pCwOrM/answerr"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
-  "id": "paper-2609.25498",
-  "ids": {
-   "arxiv": "2609.25498"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Volkan Dagli",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Zerrin Dagli",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From WERR Lab",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 1,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
-  "country": null,
-  "day": "2026-11-29",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.39249"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://github.com/berkegokmen1/contrastive-direction-steering"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
-  "id": "paper-2611.39249",
-  "ids": {
-   "arxiv": "2611.39249"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Ahmet Berke Gokmen",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Atakan Topcu",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "public code",
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From University of California, Berkeley",
-   "Evidence: public code, paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 0,
-  "why": "",
-  "x_post": null
- },
- {
-  "clue": "Paper with code or project page",
-  "company": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
-  "country": null,
-  "day": "2026-11-29",
-  "evidence": [
-   {
-    "checked": true,
-    "label": "Hugging Face Papers",
-    "source": "hf_papers",
-    "url": "https://huggingface.co/papers/2611.39655"
-   },
-   {
-    "checked": true,
-    "label": "Code or project page",
-    "source": "hf_papers",
-    "url": "https://aim-uofa.github.io/EmbodiedBrain/"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "headline": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
-  "id": "paper-2611.39655",
-  "ids": {
-   "arxiv": "2611.39655"
-  },
-  "india": false,
-  "lead_only": false,
-  "match": "confirmed",
-  "new_today": false,
-  "people": [
-   {
-    "name": "Xinze Du",
-    "role": null,
-    "url": null
-   },
-   {
-    "name": "Haokai Zhang",
-    "role": null,
-    "url": null
-   }
-  ],
-  "proof": [
-   "paper"
-  ],
-  "quote": "",
-  "reasons": [
-   "From Zhejiang University",
-   "Evidence: paper"
-  ],
-  "round": null,
-  "section": "papers",
-  "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space…",
-  "topics": [
-   "Robotics"
-  ],
-  "tracked_investor": null,
-  "votes": 26,
   "why": "",
   "x_post": null
  },

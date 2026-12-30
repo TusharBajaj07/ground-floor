@@ -176,6 +176,21 @@
    "votes": null,
    "x_post": "https://x.com/gbtechnologia/status/2133658273190461827"
   },
+  "clarumelectronicsystems": {
+   "clue": "Found by Claude's web search",
+   "company": "Clarum Electronic Systems",
+   "day": "2026-11-30",
+   "ids": {},
+   "links": [
+    "https://militarnyi.com/en/news/mockingbird-vs-russian-intelligence-estonia-clarum-electronic-systems/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Estonian start-up making a device that fakes radar and radio signals to fool enemy scouts.",
+   "votes": null,
+   "x_post": null
+  },
   "deplunai": {
    "clue": "New GitHub account",
    "company": "Deplun.AI",
@@ -379,6 +394,7 @@
    },
    "links": [
     "https://x.com/weiyezha/status/2131087969486348660",
+    "https://www.launchvideo.com/directory/instinct-robotics",
     "https://bsky.app/profile/robotics.biz/post/3n4fwobfans2p",
     "https://doomers.ai/launches/instinct-robotics"
    ],
@@ -440,6 +456,24 @@
    "summary": "Builds quickly set up ports where crewless boats can dock, recharge and communicate.",
    "votes": null,
    "x_post": null
+  },
+  "latentverse": {
+   "clue": "Found by Claude's web search",
+   "company": "LatentVerse",
+   "day": "2026-12-24",
+   "ids": {
+    "domain": "latentversetech.com",
+    "x_status": "2136193004461555810"
+   },
+   "links": [
+    "https://x.com/LatentVerse_AI/status/2136193004461555810"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Beijing start-up releasing robot AI that follows plain-language instructions to steer many kinds of robot arms.",
+   "votes": null,
+   "x_post": "https://x.com/LatentVerse_AI/status/2136193004461555810"
   },
   "latentworlds": {
    "clue": "Found by Claude's web search",
@@ -755,7 +789,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
-   "votes": 81,
+   "votes": 83,
    "x_post": null
   },
   "paper-2612.05701": {
@@ -773,7 +807,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A six-level scale for how well robots improve on the job finds none of 24 reviewed systems has proven it can keep doing so.",
-   "votes": 71,
+   "votes": 73,
    "x_post": null
   },
   "paper-2612.17072": {
@@ -791,7 +825,7 @@
    "quote": "",
    "section": "papers",
    "summary": "What AI assistants learn on one robot can be written down as instructions and reused on a different robot.",
-   "votes": 78,
+   "votes": 80,
    "x_post": null
   },
   "paper-2612.17172": {
@@ -809,7 +843,7 @@
    "quote": "",
    "section": "papers",
    "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
-   "votes": 102,
+   "votes": 104,
    "x_post": null
   },
   "paper-2612.18627": {
@@ -827,7 +861,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
-   "votes": 59,
+   "votes": 60,
    "x_post": null
   },
   "paper-2612.27404": {
@@ -847,7 +881,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A test of whether robots can cook alongside a real person.",
-   "votes": 50,
+   "votes": 51,
    "x_post": null
   },
   "paper-2612.28817": {
@@ -865,7 +899,7 @@
    "quote": "",
    "section": "papers",
    "summary": "In a simulated 3D test of loosely described chores, the best AI solved 46% while people solved 88%.",
-   "votes": 69,
+   "votes": 71,
    "x_post": null
   },
   "paper-2612.29072": {
@@ -884,7 +918,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A cheaper way to train general AI models to control robots.",
-   "votes": 50,
+   "votes": 51,
    "x_post": null
   },
   "paper-2612.35514": {
@@ -903,7 +937,7 @@
    "quote": "",
    "section": "papers",
    "summary": "AI that writes computer code can teach a simulated humanoid robot new movements and learn from its failures.",
-   "votes": 62,
+   "votes": 64,
    "x_post": null
   },
   "paper-2612.37079": {
@@ -921,123 +955,27 @@
    "quote": "",
    "section": "papers",
    "summary": "A software change lets existing robot AI choose its movements much faster, without retraining.",
-   "votes": 91,
+   "votes": 93,
    "x_post": null
   },
-  "paper-2612.37438": {
+  "paper-2612.39173": {
    "clue": "Paper with code or project page",
-   "company": "Roll-JEPA: Compressing the World Without Losing Control",
-   "day": "2026-12-23",
+   "company": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "day": "2026-12-24",
    "ids": {
-    "arxiv": "2612.37438"
+    "arxiv": "2612.39173"
    },
    "links": [
-    "https://huggingface.co/papers/2612.37438",
-    "https://github.com/teee000/Roll-JEPA",
-    "https://arxiv.org/abs/2612.37438",
-    "https://teee000.github.io/Roll-JEPA/"
+    "https://huggingface.co/papers/2612.39173",
+    "https://robbyant-research.github.io/DreamTamer-projpage/",
+    "https://arxiv.org/abs/2612.39173",
+    "https://github.com/robbyant-research/DreamTamer"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation…",
-   "votes": 9,
-   "x_post": null
-  },
-  "paper-2612.37610": {
-   "clue": "Paper with code or project page",
-   "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "day": "2026-12-23",
-   "ids": {
-    "arxiv": "2612.37610"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.37610",
-    "https://arxiv.org/abs/2612.37610",
-    "https://geyi-fan.github.io/Talk2Switch/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic…",
-   "votes": 30,
-   "x_post": null
-  },
-  "paper-2612.38306": {
-   "clue": "Paper with code or project page",
-   "company": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-   "day": "2026-12-23",
-   "ids": {
-    "arxiv": "2612.38306"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.38306",
-    "https://github.com/WURO-AI/WorldRUA",
-    "https://arxiv.org/abs/2612.38306",
-    "https://wuro-ai.github.io/WorldRUA/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A robot that rehearses each move in its own software copy of the scene succeeds more often.",
-   "votes": 31,
-   "x_post": null
-  },
-  "paper-2612.38446": {
-   "clue": "Paper with code or project page",
-   "company": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-   "day": "2026-12-23",
-   "ids": {
-    "arxiv": "2612.38446"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.38446",
-    "https://github.com/AIGeeksGroup/JevBot",
-    "https://arxiv.org/abs/2612.38446",
-    "https://aigeeksgroup.github.io/JevBot/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds…",
-   "votes": 16,
-   "x_post": null
-  },
-  "paper-2612.38897": {
-   "clue": "Paper with code or project page",
-   "company": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-   "day": "2026-12-23",
-   "ids": {
-    "arxiv": "2612.38897"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.38897",
-    "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "AI can follow video more cheaply by using clues already inside video files to decide where to look.",
-   "votes": 33,
-   "x_post": null
-  },
-  "paper-2612.39800": {
-   "clue": "Paper with code or project page",
-   "company": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-   "day": "2026-12-23",
-   "ids": {
-    "arxiv": "2612.39800"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.39800",
-    "https://arxiv.org/abs/2612.39800",
-    "https://yinoqifu00.github.io/parts-to-sim/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but…",
-   "votes": 11,
+   "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully…",
+   "votes": 5,
    "x_post": null
   },
   "paper-2612.40783": {
@@ -1054,7 +992,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed…",
-   "votes": 11,
+   "votes": 12,
    "x_post": null
   },
   "paper-2612.40964": {
@@ -1068,11 +1006,109 @@
     "https://huggingface.co/papers/2612.40964",
     "https://github.com/morphi-ai/MoRA-World"
    ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "An AI-generated practice world lets robots train and be tested without tying up real machines.",
+   "votes": 21,
+   "x_post": null
+  },
+  "paper-2612.42338": {
+   "clue": "Paper with code or project page",
+   "company": "Code2World2Action: Code-Guided World Action Models",
+   "day": "2026-12-25",
+   "ids": {
+    "arxiv": "2612.42338"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.42338",
+    "https://github.com/BWR-hhh/Coding-WAM"
+   ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that…",
-   "votes": 21,
+   "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion…",
+   "votes": 6,
+   "x_post": null
+  },
+  "paper-2612.43752": {
+   "clue": "Paper with code or project page",
+   "company": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "day": "2026-12-27",
+   "ids": {
+    "arxiv": "2612.43752"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.43752",
+    "https://github.com/Suchenl/ManyWorlds",
+    "https://arxiv.org/abs/2612.43752",
+    "https://suchenl.github.io/ManyWorlds/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible…",
+   "votes": 18,
+   "x_post": null
+  },
+  "paper-2612.44071": {
+   "clue": "Paper with code or project page",
+   "company": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "day": "2026-12-28",
+   "ids": {
+    "arxiv": "2612.44071"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.44071",
+    "https://github.com/ReaganWu/TouchOrPose",
+    "https://arxiv.org/abs/2612.44071",
+    "https://reaganwu.github.io/TouchOrPose"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure…",
+   "votes": 4,
+   "x_post": null
+  },
+  "paper-2612.44265": {
+   "clue": "Paper with code or project page",
+   "company": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "day": "2026-12-28",
+   "ids": {
+    "arxiv": "2612.44265"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.44265",
+    "https://github.com/Gamma-Robot/Gamma-Zero",
+    "https://arxiv.org/abs/2612.44265",
+    "https://gamma0-robotics.github.io/"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of…",
+   "votes": 11,
+   "x_post": null
+  },
+  "paper-2612.45387": {
+   "clue": "Paper with code or project page",
+   "company": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "day": "2026-12-28",
+   "ids": {
+    "arxiv": "2612.45387"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.45387",
+    "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+    "https://arxiv.org/abs/2612.45387",
+    "https://look-ahead-together.github.io"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and…",
+   "votes": 33,
    "x_post": null
   },
   "parallaxspace": {
@@ -1099,6 +1135,7 @@
    },
    "links": [
     "https://x.com/leo_chenghui/status/2133232181715796210",
+    "https://www.launchvideo.com/directory/persim-labs",
     "https://doomers.ai/launches/persim-labs"
    ],
    "needs_writing": false,
@@ -1157,42 +1194,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Building robot workers that set up and repair equipment in AI data centres.",
-   "votes": null,
-   "x_post": null
-  },
-  "placeauthtechnologies": {
-   "clue": "New GitHub account",
-   "company": "PlaceAuth Technologies",
-   "day": "2026-11-29",
-   "ids": {
-    "domain": "placeauth.com",
-    "github": "placeauth-technologies"
-   },
-   "links": [
-    "https://placeauth.com",
-    "https://github.com/placeauth-technologies"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Makes software that checks whether a robot is allowed to do a task in a particular part of a building.",
-   "votes": null,
-   "x_post": null
-  },
-  "primotion": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Primotion",
-   "day": "2026-12-24",
-   "ids": {
-    "hf": "primotion-ai"
-   },
-   "links": [
-    "https://huggingface.co/primotion-ai/Paidex"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 1 robotics model, starting with “Paidex”.",
    "votes": null,
    "x_post": null
   },
@@ -1287,21 +1288,22 @@
    "votes": null,
    "x_post": null
   },
-  "roboticslab": {
-   "clue": "Show HN post",
-   "company": "RoboticsLab",
-   "day": "2026-12-27",
+  "roboteratlasresearch": {
+   "clue": "New GitHub account",
+   "company": "RoboterAtlas Research",
+   "day": "2026-12-30",
    "ids": {
-    "domain": "roboticslab.work"
+    "domain": "roboteratlas.com",
+    "github": "roboteratlas-research"
    },
    "links": [
-    "https://news.ycombinator.com/item?id=51071947",
-    "https://roboticslab.work/"
+    "https://github.com/roboteratlas-research",
+    "https://roboteratlas.com"
    ],
    "needs_writing": true,
    "quote": "",
-   "section": "launched",
-   "summary": "Interactive 3D microcontroller workbench in WebGL",
+   "section": "about_to_launch",
+   "summary": "Open research and reproducible checks by RoboterAtlas.",
    "votes": null,
    "x_post": null
   },
@@ -1699,6 +1701,25 @@
    "votes": null,
    "x_post": null
   },
+  "urdfbase": {
+   "clue": "New GitHub account",
+   "company": "urdfbase",
+   "day": "2026-12-28",
+   "ids": {
+    "domain": "urdfbase.com",
+    "github": "urdfbase"
+   },
+   "links": [
+    "https://github.com/urdfbase",
+    "https://urdfbase.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Robot simulation in your browser. Open a robot, repair its file, push it over, teach it to walk.",
+   "votes": null,
+   "x_post": null
+  },
   "vayrolabs": {
    "clue": "New GitHub account",
    "company": "Vayro Labs",
@@ -1715,23 +1736,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Physical AI, made accessible. Understand complex systems. Experiment with real data. Deploy on real hardware.",
-   "votes": null,
-   "x_post": null
-  },
-  "verletrobotics": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Verlet Robotics",
-   "day": "2026-12-27",
-   "ids": {
-    "hf": "verlet-data"
-   },
-   "links": [
-    "https://huggingface.co/datasets/verlet-data/bio-lab-samples"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Bimanual YAM teleoperation of bio lab tasks on a white countertop, recorded by Verlet in December 2026.",
    "votes": null,
    "x_post": null
   },
@@ -1768,6 +1772,23 @@
    "votes": null,
    "x_post": null
   },
+  "verrosrobotics": {
+   "clue": "US fundraise filing",
+   "company": "Verros Robotics, Inc.",
+   "day": "2026-12-29",
+   "ids": {
+    "cik": "2169020"
+   },
+   "links": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169020&type=D"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+   "votes": null,
+   "x_post": null
+  },
   "veylantis": {
    "clue": "New GitHub account",
    "company": "Veylantis",
@@ -1784,25 +1805,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Ukrainian start-up building a four-wheeled robot to find buried landmines while people stay at a distance.",
-   "votes": null,
-   "x_post": null
-  },
-  "vibezoo": {
-   "clue": "New GitHub account",
-   "company": "VibeZoo",
-   "day": "2026-12-26",
-   "ids": {
-    "domain": "vibezoo.world",
-    "github": "vibezoo-world"
-   },
-   "links": [
-    "https://github.com/VibeZoo-World",
-    "https://vibezoo.world"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Explore 3D scenes and build reproducible worlds for embodied AI with VibeZoo.",
    "votes": null,
    "x_post": null
   },
@@ -1862,7 +1864,7 @@
    "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
   }
  },
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",

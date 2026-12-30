@@ -28,6 +28,10 @@
     "named": true,
     "registered": null
    },
+   "DeplunAI": {
+    "named": true,
+    "registered": "2026-12-03"
+   },
    "DigiFred-Labs": {
     "named": false
    },
@@ -173,6 +177,10 @@
     "named": true,
     "registered": "2026-12-02"
    },
+   "roboteratlas-research": {
+    "named": true,
+    "registered": "2026-10-11"
+   },
    "senad-robotics": {
     "named": true,
     "registered": "2025-11-01"
@@ -192,6 +200,10 @@
     "named": true,
     "registered": "2026-12-23"
    },
+   "urdfbase": {
+    "named": true,
+    "registered": "2026-08-06"
+   },
    "vayro-labs": {
     "named": true,
     "registered": "2026-06-19"
@@ -209,11 +221,7 @@
  "hackernews": {},
  "hf_papers": {
   "votes": {
-   "2609.25498": 1,
    "2609.30115": 1,
-   "2611.39249": 0,
-   "2611.39431": 14,
-   "2611.39655": 26,
    "2611.39809": 20,
    "2611.40699": 21,
    "2611.40739": 16,
@@ -239,22 +247,22 @@
    "2612.02194": 1,
    "2612.02290": 30,
    "2612.02530": 2,
-   "2612.02557": 48,
+   "2612.02557": 49,
    "2612.03165": 5,
    "2612.03212": 1,
    "2612.03276": 4,
-   "2612.03411": 50,
+   "2612.03411": 51,
    "2612.03426": 6,
    "2612.03522": 2,
    "2612.03578": 4,
    "2612.03699": 2,
    "2612.04360": 4,
-   "2612.04362": 81,
+   "2612.04362": 83,
    "2612.04415": 7,
    "2612.05163": 43,
    "2612.05284": 18,
    "2612.05699": 11,
-   "2612.05701": 71,
+   "2612.05701": 73,
    "2612.06090": 9,
    "2612.06252": 4,
    "2612.06456": 2,
@@ -298,16 +306,16 @@
    "2612.15996": 19,
    "2612.16508": 2,
    "2612.16918": 37,
-   "2612.17072": 78,
+   "2612.17072": 80,
    "2612.17132": 23,
-   "2612.17172": 102,
+   "2612.17172": 104,
    "2612.17324": 15,
    "2612.17346": 45,
-   "2612.17541": 46,
+   "2612.17541": 47,
    "2612.17766": 6,
    "2612.18043": 3,
    "2612.18396": 6,
-   "2612.18627": 59,
+   "2612.18627": 60,
    "2612.18693": 22,
    "2612.18985": 39,
    "2612.19034": 7,
@@ -320,7 +328,7 @@
    "2612.20218": 2,
    "2612.21000": 4,
    "2612.21677": 19,
-   "2612.21728": 47,
+   "2612.21728": 48,
    "2612.21936": 42,
    "2612.22483": 3,
    "2612.22658": 8,
@@ -340,27 +348,28 @@
    "2612.26213": 9,
    "2612.26425": 6,
    "2612.27229": 2,
-   "2612.27404": 50,
-   "2612.27445": 5,
+   "2612.27404": 51,
+   "2612.27445": 10,
    "2612.28238": 4,
    "2612.28590": 21,
-   "2612.28817": 69,
+   "2612.28817": 71,
    "2612.28879": 22,
    "2612.28983": 14,
    "2612.29037": 21,
-   "2612.29072": 50,
+   "2612.29072": 51,
    "2612.29342": 35,
    "2612.29375": 1,
    "2612.29393": 14,
    "2612.29867": 1,
-   "2612.30173": 46,
+   "2612.30173": 47,
    "2612.30215": 7,
    "2612.30218": 1,
    "2612.31059": 3,
-   "2612.31345": 21,
-   "2612.31362": 46,
+   "2612.31345": 22,
+   "2612.31362": 48,
+   "2612.31372": 2,
    "2612.33569": 8,
-   "2612.33904": 1,
+   "2612.33904": 0,
    "2612.33998": 27,
    "2612.34004": 39,
    "2612.34022": 2,
@@ -370,14 +379,14 @@
    "2612.35130": 4,
    "2612.35146": 17,
    "2612.35234": 38,
-   "2612.35514": 62,
+   "2612.35514": 64,
    "2612.36781": 9,
    "2612.37032": 34,
-   "2612.37079": 91,
+   "2612.37079": 93,
    "2612.37438": 9,
    "2612.37516": 6,
-   "2612.37522": 29,
-   "2612.37610": 30,
+   "2612.37522": 30,
+   "2612.37610": 33,
    "2612.37736": 3,
    "2612.37754": 5,
    "2612.38306": 31,
@@ -386,13 +395,20 @@
    "2612.39173": 5,
    "2612.39800": 11,
    "2612.40532": 4,
-   "2612.40783": 11,
+   "2612.40603": 3,
+   "2612.40783": 12,
    "2612.40954": 3,
    "2612.40964": 21,
    "2612.41052": 0,
    "2612.41448": 3,
-   "2612.42338": 2,
-   "2612.44071": 0
+   "2612.42338": 6,
+   "2612.42892": 0,
+   "2612.43752": 18,
+   "2612.44071": 4,
+   "2612.44265": 11,
+   "2612.45377": 3,
+   "2612.45387": 33,
+   "2612.46308": 1
   }
  },
  "hiring": {},
@@ -400,11 +416,14 @@
   "hf_orgs": {
    "123456cwz": null,
    "1c99": null,
+   "1e12Leon": null,
+   "1saachen": null,
    "2018LZY": null,
    "21givenchy": null,
    "3cda2225": null,
    "4u-79": null,
    "60base": null,
+   "87361Yly": null,
    "8Astral8": null,
    "A2bao": null,
    "AIGeeksGroup": {
@@ -425,6 +444,14 @@
    },
    "AM0212": null,
    "ANANT786": null,
+   "AXERA-TECH": {
+    "_id": "67823765096cf8b47e400a48",
+    "fullname": "AXERA",
+    "numDatasets": 0,
+    "numFollowers": 177,
+    "numModels": 360,
+    "numUsers": 33
+   },
    "Aditharavind": null,
    "Adyansh": null,
    "Agentic-Robotics-Group-28": {
@@ -458,6 +485,7 @@
     "numUsers": 9
    },
    "AndZHONG": null,
+   "AnhChenYunMJ": null,
    "Appendix41": null,
    "Aqua1313": null,
    "Argo-RUA": null,
@@ -557,6 +585,7 @@
    "Chaenn": null,
    "ChenJadeder": null,
    "Chengyao631": null,
+   "Chenu": null,
    "Choiszt": null,
    "ChopinChen": null,
    "Clevin10": null,
@@ -596,6 +625,7 @@
    "DanieleGammelli": null,
    "DarthSoluke": null,
    "Daviw": null,
+   "Demomasterlqx": null,
    "DenRakEiw": null,
    "Dexmal": {
     "_id": "6a71c6696872ed513a27baed",
@@ -636,6 +666,7 @@
     "numModels": 3,
     "numUsers": 2
    },
+   "ECM-153": null,
    "EDuoLong": {
     "_id": "6ae61853451a1a2df7a1e733",
     "fullname": "Rondo",
@@ -701,6 +732,7 @@
     "numUsers": 26
    },
    "FurkanNar": null,
+   "GIGAParviz": null,
    "GS-World": {
     "_id": "6b23c386ba78ca3b33f668fc",
     "fullname": "GS World",
@@ -803,6 +835,14 @@
    "IkariShinji": null,
    "Ilniczak": null,
    "ImagineerFeng": null,
+   "InfRec-Cardinal": {
+    "_id": "6b0ef42c7ef1d9270c83f3fe",
+    "fullname": "InfRec, Cardinal AI Lab",
+    "numDatasets": 0,
+    "numFollowers": 2,
+    "numModels": 2,
+    "numUsers": 1
+   },
    "InspiringWaves": null,
    "Ishaan-codes11": null,
    "Ishtiaqdev": null,
@@ -876,6 +916,7 @@
    "LilMoois": null,
    "LinChou": null,
    "Liu7389": null,
+   "LockOnN": null,
    "LongoCris": null,
    "Louis1283": null,
    "LucaMacesanu": null,
@@ -892,8 +933,10 @@
    "Mario12355": null,
    "MarshCurrant": null,
    "Mauruk": null,
+   "MaxLinggg": null,
    "Maxwell-HSU": null,
    "May62987": null,
+   "MeekyMouse": null,
    "MendelBeans": null,
    "Metacognition-AI": {
     "_id": "6ac5f932ba9d4c19047cc63f",
@@ -954,6 +997,7 @@
     "numUsers": 3
    },
    "OlenaG": null,
+   "Omnibotics-data": null,
    "Onfa": null,
    "OpenDriveLab": {
     "_id": "64e5798f5af55fb4d1f171d5",
@@ -1119,6 +1163,7 @@
     "numUsers": 2
    },
    "SII-ZhangYiFei": null,
+   "SORI-dataset": null,
    "Sakits": null,
    "SamShumChun": null,
    "SamerAyyad": null,
@@ -1168,6 +1213,14 @@
    "Sourish31": null,
    "Sssunset": null,
    "Sta8is": null,
+   "Stanford-Behavior-Humanoid": {
+    "_id": "6a95344bac7d717fe485f434",
+    "fullname": "BEHAVIOR-Humanoid",
+    "numDatasets": 2,
+    "numFollowers": 7,
+    "numModels": 0,
+    "numUsers": 5
+   },
    "StanleyYang": null,
    "StellarEdge": null,
    "SteveNguyen": null,
@@ -1195,6 +1248,7 @@
    "TalHershko": null,
    "Taxaceae": null,
    "Tera-Chiang": null,
+   "Thanksuorry": null,
    "TheRealDickens": null,
    "Thumbpath": {
     "_id": "6b2a72b5f104d90607dc84f1",
@@ -1243,6 +1297,7 @@
     "numModels": 86,
     "numUsers": 4
    },
+   "Virlus": null,
    "VivekSai07": null,
    "WANG-SQ-ROB": null,
    "WANGAndyYucheng": null,
@@ -1288,6 +1343,7 @@
    },
    "Xiaoyu19": null,
    "XingwuZhang": null,
+   "XvKuoMing": null,
    "Xylolabs": {
     "_id": "6af33a730d6761773ddc787f",
     "fullname": "Xylolabs Inc.",
@@ -1352,6 +1408,7 @@
     "numModels": 8,
     "numUsers": 9
    },
+   "aibychethan": null,
    "ailab-sejong": {
     "_id": "6acdf22522e8cc52b1774442",
     "fullname": "AI LAB, Sejong University",
@@ -1396,6 +1453,7 @@
     "numModels": 58,
     "numUsers": 129
    },
+   "ameya1107": null,
    "amphora": null,
    "anatolicvs": null,
    "angkul07": null,
@@ -1473,6 +1531,7 @@
    "chae1346": null,
    "changh95": null,
    "charlilou": null,
+   "chenpin716": null,
    "chihyungwang": null,
    "chingandy": null,
    "chirag-implies": null,
@@ -1487,10 +1546,12 @@
     "numModels": 0,
     "numUsers": 1
    },
+   "claudineNg": null,
    "cnpcshangbo": null,
    "codedaemon1-1": null,
    "colin1842": null,
    "csingh27": null,
+   "cspaliwal": null,
    "cssam": null,
    "cuikq": null,
    "cxy147": null,
@@ -1553,6 +1614,7 @@
    "dts1347": null,
    "ducido": null,
    "dunsqui": null,
+   "edctsq": null,
    "eddykang06": null,
    "eetudigi": null,
    "elan-latif": null,
@@ -1582,6 +1644,14 @@
    "funny-ice": null,
    "fzdarsky": null,
    "gadzhiaskhabaliev": null,
+   "gamza-lab": {
+    "_id": "6b33d073123e888c396833be",
+    "fullname": "Gamza lab",
+    "numDatasets": 1,
+    "numFollowers": 1,
+    "numModels": 1,
+    "numUsers": 1
+   },
    "gatilin": null,
    "generaldeployment": {
     "_id": "6b00b5a29dbcaf9a0f87ee82",
@@ -1619,6 +1689,7 @@
    "helldweller": null,
    "herbertyfreire": null,
    "hershel-robotics": null,
+   "hhgbao": null,
    "hiroshi-y": null,
    "hiwe0305": null,
    "hjqffffffffff": null,
@@ -1698,9 +1769,12 @@
    "jingtaoyu": null,
    "jingxiong": null,
    "jini-yang": null,
+   "jinzijie-bupt": null,
    "jjwilkin": null,
    "jjxjiaxue": null,
    "jlamperez": null,
+   "jnemecek": null,
+   "johnlowe0807": null,
    "johyeongseob": null,
    "jongbob1918": null,
    "josh11234": null,
@@ -1715,6 +1789,7 @@
    "juyil": null,
    "jvpc0d3r": null,
    "k-valentin": null,
+   "k1000dai": null,
    "kakakim": null,
    "kakinotane5": null,
    "kakusanjain": null,
@@ -1736,6 +1811,7 @@
     "numModels": 1,
     "numUsers": 1
    },
+   "kinetix-data": null,
    "kiteml2": {
     "_id": "6a25fe74d1d73520d49baf53",
     "fullname": "KiteML",
@@ -1744,6 +1820,7 @@
     "numModels": 1,
     "numUsers": 2
    },
+   "kivod": null,
    "klcantrell": null,
    "knight7024": null,
    "kob0105": null,
@@ -1827,6 +1904,7 @@
    "liviutacu11": null,
    "liwq229": null,
    "lj24": null,
+   "lpettingill": null,
    "lsalomme": null,
    "lsy2021": null,
    "lucazanett": null,
@@ -1966,6 +2044,14 @@
     "numUsers": 3
    },
    "oPalestrinha": null,
+   "obways": {
+    "_id": "6aa87b2fbb595856597778df",
+    "fullname": "Objectways",
+    "numDatasets": 1,
+    "numFollowers": 3,
+    "numModels": 3,
+    "numUsers": 3
+   },
    "oggata": null,
    "openrob-furg": {
     "_id": "69d5aa06869ebeb0aed890a1",
@@ -2042,6 +2128,7 @@
     "numModels": 1,
     "numUsers": 2
    },
+   "pitrapen": null,
    "pivivi96": null,
    "pkj1702": null,
    "plzsay": null,
@@ -2076,6 +2163,7 @@
    "pt825123": null,
    "pufanyi": null,
    "qjybit": null,
+   "qljjj": null,
    "qualcomm": {
     "_id": "616851aa840fa49535b3d5b2",
     "fullname": "Qualcomm",
@@ -2117,6 +2205,7 @@
    "redherring21": null,
    "rentianfei122": null,
    "ric912": null,
+   "rich-gems": null,
    "rimshidali": null,
    "rishv987": null,
    "rizamohamed": null,
@@ -2142,10 +2231,12 @@
    "roswolf": null,
    "rumezhak": null,
    "rusrakhimov": null,
+   "ryanshuo": null,
    "sadtommy": null,
    "saken6": null,
    "sammyliu": null,
    "samuelajala01": null,
+   "sandip-chaudhari": null,
    "sanfmin": null,
    "sangminkim": null,
    "sanjibpatra5": null,
@@ -2200,6 +2291,7 @@
    },
    "singhh5050": null,
    "siyeon2010": null,
+   "siyuhsu": null,
    "sky-lab-uw": {
     "_id": "6b22ba83b77d45d63544eeb6",
     "fullname": "Sky-Lab",
@@ -2221,6 +2313,14 @@
    },
    "sodaplanet90109": null,
    "soominb": null,
+   "sparrow-decider": {
+    "_id": "6adbf26a8823765e73471ba1",
+    "fullname": "Sparrow Decider",
+    "numDatasets": 0,
+    "numFollowers": 2,
+    "numModels": 8,
+    "numUsers": 1
+   },
    "spinworks-tech": {
     "_id": "6b19f70e7293873c558013a4",
     "fullname": "Spinworks ltd",
@@ -2324,6 +2424,7 @@
    },
    "ugenc": null,
    "urdfbase": null,
+   "usamaahmed123": null,
    "utmRobotics": null,
    "v1vek": null,
    "vasquez-66": null,
@@ -2396,6 +2497,14 @@
    "xiaoleichu": null,
    "xindola91": null,
    "xkqin": null,
+   "xpeng-robotics": {
+    "_id": "69c9fb20951b511f5c41dd0d",
+    "fullname": "xpeng-robotics",
+    "numDatasets": 0,
+    "numFollowers": 16,
+    "numModels": 11,
+    "numUsers": 4
+   },
    "xpuenabler": null,
    "xsdgm": null,
    "xvirobotics": {
@@ -2407,6 +2516,7 @@
     "numUsers": 2
    },
    "xzpAM": null,
+   "y-wng": null,
    "yalesunxiatao": null,
    "yangfy0627": null,
    "yanshi-robotics": {
@@ -2421,6 +2531,7 @@
    "ydaichi": null,
    "yhong96": null,
    "yixiaosz": null,
+   "ylee-sling": null,
    "yobinin": null,
    "yoona1007": null,
    "ysmikey": null,
@@ -2428,9 +2539,11 @@
    "yunjuyoung64": null,
    "yurobo": null,
    "yuyinyang3y": null,
+   "yweslakarep": null,
    "yxgao": null,
    "yyuanuw": null,
    "yzsun2025": null,
+   "zachahmed": null,
    "zbzzbz": null,
    "zd1949": null,
    "zhaoshouzhi": null,
