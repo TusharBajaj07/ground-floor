@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-30",
+ "searches": [
+  "robotics startup emerges from stealth December 29 2026 seed",
+  "\"today we're launching\" OR \"introducing our\" robot startup founder December 29 2026",
+  "Bengaluru startup unveils robot OR drone December 29 2026",
+  "Hyderabad OR Pune OR Mumbai OR Delhi deeptech startup launches first product December 2026 robotics satellite chip",
+  "entrackr December 29 2026 raises seed robotics OR drone OR spacetech OR semiconductor startup",
+  "IIT Guwahati OR IIT Roorkee OR IISc spinout December 2026 startup unveils robot OR drone OR battery",
+  "humanoid OR robot hand startup first demo December 2026 new company \"we've been building\"",
+  "satellite OR space startup emerges from stealth December 29 2026",
+  "defense drone startup out of stealth late December 2026 founders seed",
+  "chip OR battery OR machine tool startup emerges from stealth December 29 2026",
+  "\"out of stealth\" robotics December 2026 pre-seed (linkedin, x)",
+  "\"after months of building\" robot December 2026 startup (linkedin.com, x.com, youtube.com)",
+  "inc42 OR yourstory December 2026 Indian robotics startup founded 2026 pre-seed",
+  "\"founding engineer\" robotics startup stealth December 2026 first engineer drone",
+  "India December 2026 founding engineer robot startup Bengaluru stealth automation",
+  "new spinout December 2026 robotics company spun out of university",
+  "India incubator December 2026 new cohort robotics drone IIT Kanpur IIT Madras ARTPARK",
+  "therobotreport December 2026 startup debuts first robot",
+  "Launch HN robot December 2026",
+  "China embodied AI startup first round December 2026 newly founded",
+  "\"introducing\" first robot startup December 2026 (x.com, linkedin.com, youtube.com)",
+  "\"excited to share\" drone startup India December 2026 first flight (linkedin.com, x.com, youtube.com)",
+  "Indian startup funding December 28 2026 drone defence space robotics seed (entrackr, inc42, yourstory)",
+  "startup unveils first humanoid OR quadruped robot December 29 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Autom Robotics",
+   "section": "launched",
+   "card": null,
+   "what": "A narrow two-armed robot that cleans construction sites overnight and checks the work against building plans.",
+   "why": "The San Francisco team says it is running pilots with building contractors; the robot is still in development.",
+   "published_at": "2026-12-05",
+   "website": "https://automrobotics.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://interestingengineering.com/videos/this-robot-cleans-up-after-construction-crews-then-checks-their-work",
+    "https://automrobotics.com/"
+   ]
+  },
+  {
+   "company": "Moke Robotics",
+   "section": "money",
+   "card": null,
+   "what": "Beijing start-up building AI software that helps robots understand their surroundings and act.",
+   "why": "Founded in April 2026, it has seven investors in its latest round, including CDB Capital and Monolith.",
+   "published_at": "2026-12-25",
+   "website": null,
+   "x_post": null,
+   "country": "China",
+   "raised": {
+    "amount": "Hundreds of millions of yuan",
+    "round_type": "Angel+",
+    "lead": null
+   },
+   "people": [
+    {
+     "name": "Chi Xiaowei",
+     "role": "Co-founder",
+     "url": null
+    },
+    {
+     "name": "Zhang Yuze",
+     "role": "Co-founder",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://aifundingtracker.com/moke-robotics-funding/"
+   ]
+  },
+  {
+   "company": "MoRA-World: A World Robots Can Practice In",
+   "section": "papers",
+   "card": "paper-2612.40964",
+   "what": "Robots trained on computer-generated practice video succeeded far more often on five real tasks: 66% against 18%.",
+   "why": "It could cut the costly hours of collecting training data on real robots: one demonstration is turned into many practice runs.",
+   "published_at": "2026-12-24",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.40964"
+   ]
+  },
+  {
+   "company": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "section": "papers",
+   "card": "paper-2612.37610",
+   "what": "A new system helps a robot change course when you speak up mid-task, instead of having to start over.",
+   "why": "From Tsinghua University; on a real robot arm it followed changed instructions 60% of the time, against 24% before.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.37610"
+   ]
+  },
+  {
+   "company": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "section": "papers",
+   "card": "paper-2612.38446",
+   "what": "A robot AI that picks each move in a third of a second, instead of spending minutes reasoning in text.",
+   "why": "Faster decisions make AI-run robot arms more practical; it did 100 of 120 real tasks without any real-robot training data.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.38446"
+   ]
+  },
+  {
+   "company": "Roll-JEPA: Compressing the World Without Losing Control",
+   "section": "papers",
+   "card": "paper-2612.37438",
+   "what": "A small robot AI did well by learning to keep only the details that matter for what the robot does next.",
+   "why": "Smaller models are cheaper to run on a robot; researchers including Tianjin University report 72% success on real tasks.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.37438"
+   ]
+  },
+  {
+   "company": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+   "section": "papers",
+   "card": "paper-2612.39800",
+   "what": "Software builds 3D objects with working moving parts, so robots can practise on them in a simulator.",
+   "why": "It could cut the hand work of building practice worlds; a robot trained only in simulation then handled real objects.",
+   "published_at": "2026-12-23",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.39800"
+   ]
+  },
+  {
+   "company": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "section": "papers",
+   "card": "paper-2612.40783",
+   "what": "A robot that writes and repairs its own checking tools after each attempt gets better without being retrained.",
+   "why": "From Fudan University; in 15 real-robot trials success was 93%, against 53% for the system it was compared with.",
+   "published_at": "2026-12-24",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://huggingface.co/papers/2612.40783"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Deplun.AI",
+   "reason": "AI service platform and reseller of robot hardware, not a robot maker"
+  },
+  {
+   "company": "LimX Dynamics",
+   "reason": "founded 2022; already raised large rounds"
+  },
+  {
+   "company": "Low Altitude",
+   "reason": "blog for drone developers"
+  },
+  {
+   "company": "RANKRING",
+   "reason": "open-source maths puzzle project, not a robot company"
+  },
+  {
+   "company": "RoboticsLab",
+   "reason": "browser tool for learning electronics, no company shown"
+  },
+  {
+   "company": "Vayro Labs",
+   "reason": "open-source driving tutorials; its web address shows a university course page"
+  },
+  {
+   "company": "VibeZoo",
+   "reason": "library of simulation scenes with no company or team named"
+  },
+  {
+   "company": "Primotion",
+   "reason": "only a model upload; nothing found about a company"
+  },
+  {
+   "company": "PHANES AI",
+   "reason": "launched 14 Oct 2026 (SeePhys Hub data kit)"
+  },
+  {
+   "company": "Verlet Robotics",
+   "reason": "already operating; press coverage from 11 Sep 2026"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "precision metal manufacturer, not robotics or deep tech"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker"
+  },
+  {
+   "company": "Hyprlabs",
+   "reason": "dates to 2020"
+  },
+  {
+   "company": "General Autonomy",
+   "reason": "founded 2023"
+  },
+  {
+   "company": "Drove Aeropower",
+   "reason": "came out of stealth 21 Oct 2026"
+  },
+  {
+   "company": "Soaron Aerospace",
+   "reason": "founded 2019"
+  }
+ ]
+}
