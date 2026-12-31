@@ -1,0 +1,954 @@
+{
+ "cards": [
+  {
+   "clue": "Paper with code or project page",
+   "company": "Air-Ground Cooperative Perception of Off-Road Traversability for GNSS-Denied Environments without Prior Maps",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48133"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/yaxley233/Air-Ground-Cooperative-Perception"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Air-Ground Cooperative Perception of Off-Road Traversability for GNSS-Denied Environments without Prior Maps",
+   "id": "paper-2612.48133",
+   "ids": {
+    "arxiv": "2612.48133"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Minjian Li",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Pengcheng Zheng",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zhang Chen",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "An aerial robot can see a track hidden from a ground robot. We study air-ground cooperative perception without a prior terrain map or reliable satellite positioning. To choose a path, the ground robot must locate the track relative to its wheels. Aerial scans and position…",
+   "topics": [
+    "Robotics",
+    "Space"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48653"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/giogio444/heuristic-learning"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
+   "id": "paper-2612.48653",
+   "ids": {
+    "arxiv": "2612.48653"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Jiachen Zeng",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Xiaoxiao Long",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48625"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/hesd10/HetOpt"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+   "id": "paper-2612.48625",
+   "ids": {
+    "arxiv": "2612.48625"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Sida He",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47947"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/Philip-Niu/OpenMotion"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
+   "id": "paper-2612.47947",
+   "ids": {
+    "arxiv": "2612.47947"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Philip Niu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Xiaofeng Han",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yang Wang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47702"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/NorwegianSmokedSalmon/Second-Nature"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+   "id": "paper-2612.47702",
+   "ids": {
+    "arxiv": "2612.47702"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Lijie Wang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yiming Wang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wei Shan",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Explicit reasoning helps robot-use agents adapt to new instructions, but reasoning before every action makes even familiar tasks slow. We introduce Second Nature, a framework that combines two modes of robotic control in a single model. The agent practices in thinking mode…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.47800"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://github.com/tower-benchmark/TOWER"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+   "id": "paper-2612.47800",
+   "ids": {
+    "arxiv": "2612.47800"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Chak-Wing Mak",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zewen Yang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "From Peking University",
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 4,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48061"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://github.com/ChengenXie/LaGym"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+   "id": "paper-2612.48061",
+   "ids": {
+    "arxiv": "2612.48061"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Chengen Xie",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Haochen Tian",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Andrei Bursuc",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "public code",
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: public code, paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for policy learning. To close this gap, we introduce LaGym, the…",
+   "topics": [],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "AirDive: Selective Corrections for Frozen Robot Policies",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47757"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://modaxiansheng.github.io/AirDive/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "AirDive: Selective Corrections for Frozen Robot Policies",
+   "id": "paper-2612.47757",
+   "ids": {
+    "arxiv": "2612.47757"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Ziying Song",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wanshui Gan",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Chen Lv",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.49157"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://galaxygeneralrobotics.github.io/anthrovla/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+   "id": "paper-2612.49157",
+   "ids": {
+    "arxiv": "2612.49157"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Xuchuan Chen",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zekun Qi",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Li Yi",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI)…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47872"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://basismerge.github.io/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+   "id": "paper-2612.47872",
+   "ids": {
+    "arxiv": "2612.47872"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Weidong Wang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yifan Han",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Wenzhao Lian",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstrations. Under a fixed rank budget, however, each new update can displace directions that earlier…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48815"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://dual-sim-project.github.io/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+   "id": "paper-2612.48815",
+   "ids": {
+    "arxiv": "2612.48815"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Chen Gao",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Ke Jin",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Shuicheng Yan",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48132"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://coowai.github.io/ESD/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+   "id": "paper-2612.48132",
+   "ids": {
+    "arxiv": "2612.48132"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Zixiang Ren",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Dongxin Fu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Hui Xue",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logged scene is supervised primarily by a single executed ego trajectory, leaving spatial context, short-horizon…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47689"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://robotzld-lab.github.io/HoneyBee_Tree"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+   "id": "paper-2612.47689",
+   "ids": {
+    "arxiv": "2612.47689"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Liding Zhang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yijia Chen",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Alois Knoll",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Honeybee colonies continually explore multiple patches across a wide area while recruiting foragers to specific, nectar-rich sites. In continuous, high-dimensional configuration spaces, the randomness of sampling-based motion planning can leave critical regions such as narrow…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "Interject: Measuring the Value of Interrupting a Robot Policy",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.48327"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://modaxiansheng.github.io/Interject-Project/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "Interject: Measuring the Value of Interrupting a Robot Policy",
+   "id": "paper-2612.48327",
+   "ids": {
+    "arxiv": "2612.48327"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Ziying Song",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Zejian Kang",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Chen Lv",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Paper with code or project page",
+   "company": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "arXiv",
+     "source": "arxiv",
+     "url": "https://arxiv.org/abs/2612.47921"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "arxiv",
+     "url": "https://premo-motion.github.io/"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "headline": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+   "id": "paper-2612.47921",
+   "ids": {
+    "arxiv": "2612.47921"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Yizhuo Wu",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Bingxuan Li",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Huan Zhang",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "Vision-language models (VLMs) have recently shown strong promise for robot control, yet existing approaches rely on slow, coarse text-command generation. In this work, we demonstrate that the frozen VLM already encodes the intended arm trajectory in its hidden states prior to…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "",
+   "x_post": null
+  }
+ ],
+ "date": "2026-12-31",
+ "kind": "daily",
+ "note": null
+}
