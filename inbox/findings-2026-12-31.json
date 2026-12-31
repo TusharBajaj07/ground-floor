@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-31",
+ "searches": [
+  "robotics startup comes out of stealth December 30 2026 pre-seed",
+  "\"now taking orders\" OR \"our first robot\" new startup December 2026",
+  "Bengaluru startup launches robot OR drone December 30 2026",
+  "IIT OR IISc spinout satellite OR chip OR humanoid December 2026 Hyderabad Pune Delhi Mumbai",
+  "entrackr December 30 2026 pre-seed OR seed drone OR robotics OR spacetech OR semiconductor",
+  "\"today we're launching\" robot OR drone OR satellite December 2026",
+  "chip OR battery OR factory automation stealth December 30 2026 seed",
+  "\"introducing\" humanoid OR robot hand December 2026 first demo",
+  "defence drone startup out of stealth December 29 30 2026",
+  "\"after months of building\" robot startup India (linkedin.com, x.com, youtube.com)",
+  "\"founding engineer\" stealth robotics OR drone startup December 2026 India",
+  "incubator cohort December 2026 robotics drone India ARTPARK SINE IITM Pravartak",
+  "engineer leaves Waymo OR Skydio OR Unitree OR Figure to start robotics company December 2026",
+  "new university spinout December 2026 robot company",
+  "Indian startup raises seed December 29 30 2026 drone OR robotics OR satellite",
+  "China newly founded humanoid startup first round December 28-30 2026",
+  "Founders Inc Blueprint II demo day December 2026 robotics teams",
+  "Y Combinator December 2026 new robot company launch",
+  "Indian robotics startup founded 2026 unveils robot Chennai OR Ahmedabad OR Kochi OR Jaipur",
+  "December 2026 India first flight OR prototype drone OR satellite OR rocket engine",
+  "\"hiring our first engineer\" robotics OR drone startup December 2026"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "Verros Robotics, Inc.",
+   "section": "launched",
+   "card": "verrosrobotics",
+   "what": "Makes the motorised joints that move robots, built in America as a swap for mostly Chinese-made parts.",
+   "why": "Says over 250 of its joints are already in university labs, including a robot dog built at MIT.",
+   "published_at": "2026-12-03",
+   "website": "https://verrosrobotics.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Chiming Wang",
+     "role": "Co-founder & CEO",
+     "url": null
+    },
+    {
+     "name": "Tarun Malarvasan",
+     "role": "Co-founder & CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://founders.inc/portfolio/verros-robotics/"
+   ]
+  },
+  {
+   "company": "Lucen Robotics",
+   "section": "launched",
+   "card": null,
+   "what": "Sells low-cost robot arms and walking or rolling robots to researchers, with arms from $2,200.",
+   "why": "A two-person team that builds all its robots from one set of motorised joints and reports 11 customer deposits.",
+   "published_at": "2026-12-03",
+   "website": "https://lucenrobotics.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Linyan Fu",
+     "role": "Co-founder & CEO",
+     "url": null
+    },
+    {
+     "name": "Apheth D Almeida",
+     "role": "Co-founder & CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://lucenrobotics.com"
+   ]
+  },
+  {
+   "company": "Pivector Labs",
+   "section": "launched",
+   "card": null,
+   "what": "Builds fast microscopes that check AI memory chips for flaws during manufacturing.",
+   "why": "Its chief previously worked at chip-equipment maker ASML, and the company says it is in talks with ASML, SK hynix and Intel.",
+   "published_at": "2026-12-03",
+   "website": "https://pivectorlabs.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Akshay Harlalka",
+     "role": "Co-founder & CEO",
+     "url": null
+    },
+    {
+     "name": "Annirudh KP",
+     "role": "Co-founder & CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://pivectorlabs.com"
+   ]
+  },
+  {
+   "company": "Orboh",
+   "section": "launched",
+   "card": null,
+   "what": "Develops two-armed robots that pick apart industrial waste by hand-like sorting, charged by hours used.",
+   "why": "Founded in May 2026 by three people from a student rocket team; raised ¥60M in pre-seed money from Incubate Fund.",
+   "published_at": "2026-12-17",
+   "website": "https://orboh.com",
+   "x_post": null,
+   "country": "Japan",
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://thebridge.jp/2026/12/orboh-pre-seed-incubate-fund",
+    "https://orboh.com"
+   ]
+  },
+  {
+   "company": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "section": "papers",
+   "card": "paper-2612.45387",
+   "what": "Several robots can work as a team by sharing one planner that predicts what happens next, while each keeps its own controls.",
+   "why": "From a National Taiwan University group; one robot's controller could be swapped without retraining the whole team.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.45387",
+    "https://huggingface.co/papers/2612.45387"
+   ]
+  },
+  {
+   "company": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "section": "papers",
+   "card": "paper-2612.43752",
+   "what": "AI-edited copies of one robot recording make better training material when videos that no longer match the movements are thrown out.",
+   "why": "Could cut the cost of gathering robot training data; the authors release about 81,000 video examples.",
+   "published_at": "2026-12-27",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.43752",
+    "https://huggingface.co/papers/2612.43752"
+   ]
+  },
+  {
+   "company": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "section": "papers",
+   "card": "paper-2612.40783",
+   "what": "A robot gets better at tasks by writing down lessons and building its own reusable seeing tools after each attempt.",
+   "why": "From a Fudan University group; success rose 40 points on three real-robot tasks without retraining the underlying AI.",
+   "published_at": "2026-12-24",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.40783",
+    "https://huggingface.co/papers/2612.40783"
+   ]
+  },
+  {
+   "company": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "section": "papers",
+   "card": "paper-2612.44265",
+   "what": "A two-legged robot can learn to walk and handle objects at once by studying thousands of hours of video of people's hands.",
+   "why": "From Gamma Robotics with academic co-authors; it uses human video in place of costly whole-body robot demonstrations.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.44265",
+    "https://huggingface.co/papers/2612.44265"
+   ]
+  },
+  {
+   "company": "Code2World2Action: Code-Guided World Action Models",
+   "section": "papers",
+   "card": "paper-2612.42338",
+   "what": "A robot first rehearses a task in a simulated copy of the room, written as software, then copies the successful run for real.",
+   "why": "Could let robots take on new tasks without people filming demonstrations; it placed a new can correctly in 24 of 30 tries.",
+   "published_at": "2026-12-25",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.42338",
+    "https://huggingface.co/papers/2612.42338"
+   ]
+  },
+  {
+   "company": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "section": "papers",
+   "card": "paper-2612.39173",
+   "what": "AI that imagines the outcome of a robot's moves can be trained to give consistent answers instead of lucky guesses.",
+   "why": "Released by Robbyant, Ant Group's robotics unit; reliable imagined results could replace some costly real-robot testing.",
+   "published_at": "2026-12-24",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.39173",
+    "https://huggingface.co/papers/2612.39173"
+   ]
+  },
+  {
+   "company": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "section": "papers",
+   "card": "paper-2612.44071",
+   "what": "AI that claims to judge from video how hard a hand presses is often just reading the hand's shape, a new test shows.",
+   "why": "A check for anyone selling or buying robot training data with touch estimated from video instead of measured by sensors.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.44071",
+    "https://huggingface.co/papers/2612.44071"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Deplun.AI",
+   "reason": "AI service platform and reseller of robot hardware, not a robot maker"
+  },
+  {
+   "company": "LimX Dynamics",
+   "reason": "founded 2022; already raised large rounds"
+  },
+  {
+   "company": "Low Altitude",
+   "reason": "blog for drone developers"
+  },
+  {
+   "company": "PHANES AI",
+   "reason": "launched 14 Oct 2026 (SeePhys Hub data kit)"
+  },
+  {
+   "company": "RANKRING",
+   "reason": "open-source maths puzzle project, not a robot company"
+  },
+  {
+   "company": "RoboterAtlas Research",
+   "reason": "German consumer news and price site about household robots"
+  },
+  {
+   "company": "urdfbase",
+   "reason": "online file tool for robot developers; no company or team named"
+  },
+  {
+   "company": "Vayro Labs",
+   "reason": "open-source driving tutorials; its web address shows a university course page"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "precision metal manufacturer, not robotics or deep tech"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker"
+  },
+  {
+   "company": "Pixiu Systems",
+   "reason": "drones already launched in Nov 2026, more than 30 days ago"
+  }
+ ]
+}
