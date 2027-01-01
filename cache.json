@@ -43,9 +43,17 @@
     "named": true,
     "registered": "2025-07-01"
    },
+   "EncodexLabs": {
+    "named": true,
+    "registered": "2023-12-28"
+   },
    "Graydyne": {
     "named": true,
     "registered": "2026-11-09"
+   },
+   "Hudger": {
+    "named": true,
+    "registered": "2026-12-29"
    },
    "MinRobotics": {
     "named": true,
@@ -117,6 +125,10 @@
    "dyno-lang": {
     "named": true,
     "registered": "2026-12-24"
+   },
+   "envoyrobotics": {
+    "named": true,
+    "registered": "2026-08-06"
    },
    "ergos-world": {
     "named": true,
@@ -223,23 +235,8 @@
   "votes": {
    "2609.30115": 1,
    "2611.39809": 20,
-   "2612.00725": 18,
    "2612.00919": 2,
-   "2612.00957": 12,
-   "2612.00978": 29,
-   "2612.01086": 1,
-   "2612.01153": 19,
-   "2612.01380": 4,
-   "2612.01696": 9,
-   "2612.01730": 6,
-   "2612.01893": 5,
-   "2612.01958": 1,
-   "2612.02012": 14,
-   "2612.02077": 33,
-   "2612.02194": 2,
    "2612.02290": 30,
-   "2612.02530": 2,
-   "2612.02557": 49,
    "2612.03165": 5,
    "2612.03212": 1,
    "2612.03276": 4,
@@ -250,7 +247,6 @@
    "2612.03699": 2,
    "2612.04360": 4,
    "2612.04362": 83,
-   "2612.04415": 7,
    "2612.05163": 43,
    "2612.05284": 18,
    "2612.05699": 11,
@@ -278,7 +274,7 @@
    "2612.11656": 0,
    "2612.11873": 1,
    "2612.12298": 0,
-   "2612.13193": 16,
+   "2612.13193": 17,
    "2612.13495": 2,
    "2612.13532": 18,
    "2612.13611": 6,
@@ -371,6 +367,7 @@
    "2612.35130": 5,
    "2612.35146": 17,
    "2612.35234": 38,
+   "2612.35352": 1,
    "2612.35514": 64,
    "2612.36781": 9,
    "2612.37032": 34,
@@ -393,23 +390,30 @@
    "2612.40964": 21,
    "2612.41052": 0,
    "2612.41448": 3,
+   "2612.41457": 4,
    "2612.42338": 6,
    "2612.42892": 0,
    "2612.43639": 2,
    "2612.43752": 21,
    "2612.44071": 4,
    "2612.44265": 11,
-   "2612.44628": 8,
+   "2612.44304": 6,
+   "2612.44628": 10,
+   "2612.44631": 0,
+   "2612.44926": 1,
    "2612.45377": 4,
    "2612.45387": 36,
    "2612.45578": 2,
-   "2612.46283": 1,
+   "2612.46283": 2,
    "2612.46308": 6,
-   "2612.47164": 67,
-   "2612.47191": 43,
-   "2612.47800": 4,
-   "2612.48085": 2,
-   "2612.48731": 10
+   "2612.47164": 108,
+   "2612.47191": 46,
+   "2612.47699": 4,
+   "2612.47800": 5,
+   "2612.47935": 10,
+   "2612.48085": 11,
+   "2612.48731": 14,
+   "2612.51192": 23
   }
  },
  "hiring": {},
@@ -428,6 +432,14 @@
    "87361Yly": null,
    "8Astral8": null,
    "A2bao": null,
+   "AI2Robotics-XLab": {
+    "_id": "6b371262e0f35e3fe33f8915",
+    "fullname": "XLab, AI² Robotics",
+    "numDatasets": 2,
+    "numFollowers": 1,
+    "numModels": 3,
+    "numUsers": 1
+   },
    "AIGeeksGroup": {
     "_id": "686804a93cd67b3369df8182",
     "fullname": "AI Geeks",
@@ -492,6 +504,7 @@
    "Appendix41": null,
    "Aqua1313": null,
    "Argo-RUA": null,
+   "Assakar": null,
    "Atisbo-ai": {
     "_id": "6b278ee4fff8ed61596e2680",
     "fullname": "Atisbo.ai",
@@ -657,6 +670,14 @@
    "DiegoACorreia": null,
    "Dimios45": null,
    "DinoDitto": null,
+   "DirghaAI": {
+    "_id": "6b2f3408984588056691fc98",
+    "fullname": "Dirgha AI",
+    "numDatasets": 0,
+    "numFollowers": 1,
+    "numModels": 1,
+    "numUsers": 1
+   },
    "Donghyun1228": null,
    "Dongkkka": null,
    "Duck2151": null,
@@ -694,6 +715,7 @@
     "numModels": 0,
     "numUsers": 4
    },
+   "EasssySlzzzp": null,
    "Edm8ker": null,
    "ElessarA7040": null,
    "Embodal": {
@@ -717,6 +739,7 @@
    "Epelt": null,
    "Eric-Hong": null,
    "Eric8899": null,
+   "Eriximander": null,
    "EunhaPark": null,
    "Eurong2": null,
    "EvoPhys-AI": {
@@ -881,6 +904,7 @@
    "Ka5en": null,
    "Kai9987kai": null,
    "KaiLxxxxx": null,
+   "KangLiao": null,
    "KevinGeng3": null,
    "KineforgeLab": {
     "_id": "6b07cdaa9d385cc139227b35",
@@ -1008,7 +1032,9 @@
    },
    "NOLOVR": null,
    "NguyenHuuChi": null,
+   "NijiTasogare123": null,
    "NoWayJose02": null,
+   "Noctis12138": null,
    "Noir218": null,
    "OSMIA": null,
    "Official-Space-AI": {
@@ -1227,6 +1253,14 @@
     "numUsers": 1
    },
    "ShaoqiDong": null,
+   "Sharpa-Robotics": {
+    "_id": "6a58469becd05fb1e19e71f3",
+    "fullname": "Sharpa",
+    "numDatasets": 3,
+    "numFollowers": 29,
+    "numModels": 2,
+    "numUsers": 1
+   },
    "ShaunAtInclusive": null,
    "ShayManor": null,
    "ShiroAkiyama": null,
@@ -1252,7 +1286,16 @@
     "numModels": 1,
     "numUsers": 3
    },
+   "SnakeVLA": {
+    "_id": "6b3629452a23c0dd1312cbd8",
+    "fullname": "SnakeVLA",
+    "numDatasets": 1,
+    "numFollowers": 2,
+    "numModels": 2,
+    "numUsers": 2
+   },
    "Sofice": null,
+   "Soumojit048": null,
    "Sourish31": null,
    "Sssunset": null,
    "Sta8is": null,
@@ -1268,7 +1311,16 @@
    "StellarEdge": null,
    "SteveNguyen": null,
    "SuLvXiangXin": null,
+   "SuhangXia": null,
    "Sunnyshineshow": null,
+   "SurgVLA-Foundry": {
+    "_id": "6a1faa47d4812a0b13fa88d3",
+    "fullname": "Surgical VLA",
+    "numDatasets": 0,
+    "numFollowers": 2,
+    "numModels": 3,
+    "numUsers": 2
+   },
    "TAPTIC": {
     "_id": "6aabedf340d2ebbc6310cafa",
     "fullname": "TAPTIC",
@@ -1313,6 +1365,7 @@
    },
    "ToonH128": null,
    "TrainThemAI": null,
+   "TristanWong": null,
    "TuWaveGod": null,
    "UFACTORY": {
     "_id": "66bdc034499365465ad32d74",
@@ -1405,6 +1458,14 @@
    "YuYangSheng": null,
    "YusJade": null,
    "Z30G0D": null,
+   "ZYT-AI": {
+    "_id": "6a5f72f7b7c45d18e2953d6e",
+    "fullname": "ZYT AI Team",
+    "numDatasets": 1,
+    "numFollowers": 28,
+    "numModels": 10,
+    "numUsers": 22
+   },
    "Zephyr271828": null,
    "ZeyuanHE": null,
    "ZhihaoLI": null,
@@ -1423,6 +1484,7 @@
    },
    "ZollerJ": null,
    "Zy-AGI": null,
+   "Zzz0918": null,
    "aaroncaozj": null,
    "abhishek072": null,
    "abiesssssss": null,
@@ -1499,11 +1561,21 @@
     "numModels": 58,
     "numUsers": 129
    },
+   "ambient-intelligence-labs": {
+    "_id": "6a105adbfbc9027fabdcffd9",
+    "fullname": "Ambient Intelligence",
+    "numDatasets": 4,
+    "numFollowers": 5,
+    "numModels": 5,
+    "numUsers": 2
+   },
    "ameya1107": null,
    "amphora": null,
    "anatolicvs": null,
    "angkul07": null,
+   "ann1208": null,
    "annkols": null,
+   "antrikshhh": null,
    "ar-mine": null,
    "arena-rosnav": {
     "_id": "6a2ec3f83994a73cfbe556d9",
@@ -1549,8 +1621,10 @@
    "bbalasub": null,
    "beiyurobotics": null,
    "beltranrubo": null,
+   "bene-411": null,
    "best-junyu": null,
    "bitZhou": null,
+   "bitsandscraps": null,
    "blazerapter": null,
    "bling": null,
    "bluepanda": null,
@@ -1597,12 +1671,21 @@
    "cnpcshangbo": null,
    "codedaemon1-1": null,
    "colin1842": null,
+   "configinc": {
+    "_id": "6a44f5f91ae70bd9c1e84fae",
+    "fullname": "Config",
+    "numDatasets": 2,
+    "numFollowers": 8,
+    "numModels": 0,
+    "numUsers": 6
+   },
    "csingh27": null,
    "cspaliwal": null,
    "cssam": null,
    "cuikq": null,
    "cxy147": null,
    "dadadadaadaiiii": null,
+   "dadudu": null,
    "dafrost22": null,
    "dailyyang": null,
    "daiyunwei1998": null,
@@ -1645,6 +1728,7 @@
    "diparic": null,
    "diwank": null,
    "dobei": null,
+   "doeu": null,
    "doganay-sirintuna": null,
    "dongjin630": null,
    "dorii22": null,
@@ -1668,6 +1752,7 @@
    "elan-latif": null,
    "elif-yildiz": null,
    "enheiiiiii": null,
+   "epistemedeus": null,
    "ethanCSL": null,
    "eugene123tw": null,
    "euniejeon": null,
@@ -1717,6 +1802,7 @@
    "glannuzel": null,
    "gloriaHM": null,
    "glory-hyeok": null,
+   "glowingspirits": null,
    "goodfellovv": null,
    "grasplineai": {
     "_id": "6b28fbb7ffb3bfa4cd3ad95c",
@@ -1727,6 +1813,7 @@
     "numUsers": 1
    },
    "groenlandy": null,
+   "guanguan12138": null,
    "gulucaptain": null,
    "guswjdddd": null,
    "haldunbalim": null,
@@ -1759,6 +1846,8 @@
    "huiwon": null,
    "hungden": null,
    "huyonger": null,
+   "hwi12": null,
+   "hwk0809": null,
    "hxma": null,
    "hyzac": null,
    "iFaz": null,
@@ -2016,6 +2105,7 @@
    "mongster7": null,
    "montero858": null,
    "morgcb": null,
+   "mosmith3": null,
    "moxin-org": {
     "_id": "66215d534c8f2b96a3efaa13",
     "fullname": "Moxin Organization",
@@ -2155,6 +2245,7 @@
    "palontologist": null,
    "pandas-studio": null,
    "paulpacaud": null,
+   "paxini": null,
    "phammminhhieu": null,
    "phoebe777777": null,
    "physical-ai-g3": {
@@ -2195,6 +2286,7 @@
    "plzsay": null,
    "podolinsky": null,
    "poi24865": null,
+   "polaris314": null,
    "pollen-robotics": {
     "_id": "64b7a35727e9345eafcf593e",
     "fullname": "Pollen Robotics",
@@ -2474,9 +2566,11 @@
    },
    "trossenai": null,
    "trshen925": null,
+   "tshiamor": null,
    "tt1225": null,
    "tungluu2203": null,
    "turling": null,
+   "tushgaurav": null,
    "tvhhai": null,
    "twanghcmut": null,
    "twin2ryo": null,

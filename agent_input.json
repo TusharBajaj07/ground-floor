@@ -263,6 +263,25 @@
    "votes": null,
    "x_post": null
   },
+  "envoy": {
+   "clue": "New GitHub account",
+   "company": "envoy",
+   "day": "2026-12-31",
+   "ids": {
+    "domain": "envoyai.tech",
+    "github": "envoyrobotics"
+   },
+   "links": [
+    "https://github.com/envoyrobotics",
+    "https://envoyai.tech"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "robotics for the future",
+   "votes": null,
+   "x_post": null
+  },
   "evophysai": {
    "clue": "Shared robotics data on Hugging Face",
    "company": "EvoPhys AI",
@@ -352,6 +371,25 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Ankara start-up selling a desktop robot arm and pay-per-use AI software that moves it.",
+   "votes": null,
+   "x_post": null
+  },
+  "hudger": {
+   "clue": "New GitHub account",
+   "company": "Hudger",
+   "day": "2026-12-30",
+   "ids": {
+    "domain": "hudger.com",
+    "github": "hudger"
+   },
+   "links": [
+    "https://github.com/Hudger",
+    "https://hudger.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Building the future of landscaping through AI, robotics, and spatial intelligence. From 3D property mapping to autonomous field operations.",
    "votes": null,
    "x_post": null
   },
@@ -540,6 +578,23 @@
    "quote": "",
    "section": "launched",
    "summary": "Building spacecraft to carry other people's instruments to Mars and relay their data home.",
+   "votes": null,
+   "x_post": null
+  },
+  "lucenrobotics": {
+   "clue": "Found by Claude's web search",
+   "company": "Lucen Robotics",
+   "day": "2026-12-03",
+   "ids": {
+    "domain": "lucenrobotics.com"
+   },
+   "links": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "launched",
+   "summary": "Sells low-cost robot arms and walking or rolling robots to researchers, with arms from $2,200.",
    "votes": null,
    "x_post": null
   },
@@ -742,22 +797,21 @@
    "votes": null,
    "x_post": null
   },
-  "paper-2612.04362": {
-   "clue": "Paper with code or project page",
-   "company": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-   "day": "2026-12-02",
+  "orboh": {
+   "clue": "Found by Claude's web search",
+   "company": "Orboh",
+   "day": "2026-12-17",
    "ids": {
-    "arxiv": "2612.04362"
+    "domain": "orboh.com"
    },
    "links": [
-    "https://huggingface.co/papers/2612.04362",
-    "https://github.com/MirroS-Lab/EmbodiVerse"
+    "https://orboh.com"
    ],
    "needs_writing": false,
    "quote": "",
-   "section": "papers",
-   "summary": "A test of 1,000 tasks on 143 robot bodies finds AI can often identify an unfamiliar body but struggles to act reliably.",
-   "votes": 83,
+   "section": "launched",
+   "summary": "Develops two-armed robots that pick apart industrial waste by hand-like sorting, charged by hours used.",
+   "votes": null,
    "x_post": null
   },
   "paper-2612.05701": {
@@ -830,6 +884,26 @@
    "section": "papers",
    "summary": "A small robot AI trained only in software practice can control real robots quickly enough to work in real time.",
    "votes": 60,
+   "x_post": null
+  },
+  "paper-2612.27404": {
+   "clue": "Paper with code or project page",
+   "company": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "day": "2026-12-16",
+   "ids": {
+    "arxiv": "2612.27404"
+   },
+   "links": [
+    "https://arxiv.org/abs/2612.27404",
+    "https://huggingface.co/papers/2612.27404",
+    "https://github.com/worv-ai/COOK-E",
+    "https://worv-ai.github.io/COOK-E/"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "A test of whether robots can cook alongside a real person.",
+   "votes": 51,
    "x_post": null
   },
   "paper-2612.28817": {
@@ -914,15 +988,15 @@
     "arxiv": "2612.43752"
    },
    "links": [
+    "https://arxiv.org/abs/2612.43752",
     "https://huggingface.co/papers/2612.43752",
     "https://github.com/Suchenl/ManyWorlds",
-    "https://arxiv.org/abs/2612.43752",
     "https://suchenl.github.io/ManyWorlds/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible…",
+   "summary": "AI-edited copies of one robot recording make better training material when videos that no longer match the movements are thrown out.",
    "votes": 21,
    "x_post": null
   },
@@ -934,33 +1008,16 @@
     "arxiv": "2612.44265"
    },
    "links": [
+    "https://arxiv.org/abs/2612.44265",
     "https://huggingface.co/papers/2612.44265",
     "https://github.com/Gamma-Robot/Gamma-Zero",
-    "https://arxiv.org/abs/2612.44265",
     "https://gamma0-robotics.github.io/"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of…",
+   "summary": "A two-legged robot can learn to walk and handle objects at once by studying thousands of hours of video of people's hands.",
    "votes": 11,
-   "x_post": null
-  },
-  "paper-2612.44628": {
-   "clue": "Paper with code or project page",
-   "company": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-   "day": "2026-12-28",
-   "ids": {
-    "arxiv": "2612.44628"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.44628"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited…",
-   "votes": 8,
    "x_post": null
   },
   "paper-2612.45387": {
@@ -971,35 +1028,16 @@
     "arxiv": "2612.45387"
    },
    "links": [
+    "https://arxiv.org/abs/2612.45387",
     "https://huggingface.co/papers/2612.45387",
     "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
-    "https://arxiv.org/abs/2612.45387",
     "https://look-ahead-together.github.io"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and…",
+   "summary": "Several robots can work as a team by sharing one planner that predicts what happens next, while each keeps its own controls.",
    "votes": 36,
-   "x_post": null
-  },
-  "paper-2612.46308": {
-   "clue": "Paper with code or project page",
-   "company": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-   "day": "2026-12-29",
-   "ids": {
-    "arxiv": "2612.46308"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.46308",
-    "https://arxiv.org/abs/2612.46308",
-    "https://robota-ai.github.io/robota-pd/"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "papers",
-   "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and…",
-   "votes": 6,
    "x_post": null
   },
   "paper-2612.47164": {
@@ -1019,7 +1057,7 @@
    "quote": "",
    "section": "papers",
    "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we…",
-   "votes": 67,
+   "votes": 108,
    "x_post": null
   },
   "paper-2612.47191": {
@@ -1037,7 +1075,26 @@
    "quote": "",
    "section": "papers",
    "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits…",
-   "votes": 43,
+   "votes": 46,
+   "x_post": null
+  },
+  "paper-2612.48085": {
+   "clue": "Paper with code or project page",
+   "company": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+   "day": "2026-12-30",
+   "ids": {
+    "arxiv": "2612.48085"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.48085",
+    "https://guanjiechen118.github.io/WeaveWAM/",
+    "https://arxiv.org/abs/2612.48085"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus…",
+   "votes": 11,
    "x_post": null
   },
   "paper-2612.48731": {
@@ -1054,7 +1111,25 @@
    "quote": "",
    "section": "papers",
    "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical…",
-   "votes": 10,
+   "votes": 14,
+   "x_post": null
+  },
+  "paper-2612.51192": {
+   "clue": "Paper with code or project page",
+   "company": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "day": "2026-12-31",
+   "ids": {
+    "arxiv": "2612.51192"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.51192",
+    "https://github.com/jyzhang1208/DreamOne"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "papers",
+   "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting…",
+   "votes": 23,
    "x_post": null
   },
   "parallaxspace": {
@@ -1126,24 +1201,22 @@
    "votes": null,
    "x_post": null
   },
-  "proception": {
-   "clue": "Launch post on X",
-   "company": "Proception",
-   "day": "2026-12-01",
+  "pivectorlabs": {
+   "clue": "Found by Claude's web search",
+   "company": "Pivector Labs",
+   "day": "2026-12-03",
    "ids": {
-    "x_status": "2127810082020954478"
+    "domain": "pivectorlabs.com"
    },
    "links": [
-    "https://x.com/JayLiStanford/status/2127810082020954478",
-    "https://www.launchvideo.com/directory/proception",
-    "https://doomers.ai/launches/proception"
+    "https://www.eomag.io/article/founders-inc-blueprint-ii"
    ],
    "needs_writing": false,
-   "quote": "Five months ago, we shipped our first ProHands. The #1 question since: \"Love the hands. Can we get them on a robot?\" Meet Pro-1. A two-armed robot built around what matters most: the hands.",
+   "quote": "",
    "section": "launched",
-   "summary": "Sells a two-armed robot built around its own human-like hands.",
+   "summary": "Builds fast microscopes that check AI memory chips for flaws during manufacturing.",
    "votes": null,
-   "x_post": "https://x.com/JayLiStanford/status/2127810082020954478"
+   "x_post": null
   },
   "reflectionrobotics": {
    "clue": "Reported leaving stealth",
@@ -1177,25 +1250,6 @@
    "quote": "",
    "section": "about_to_launch",
    "summary": "Is testing whether lab-grown human brain cells can help teach robots new tasks with less trial and error.",
-   "votes": null,
-   "x_post": null
-  },
-  "roboteratlasresearch": {
-   "clue": "New GitHub account",
-   "company": "RoboterAtlas Research",
-   "day": "2026-12-30",
-   "ids": {
-    "domain": "roboteratlas.com",
-    "github": "roboteratlas-research"
-   },
-   "links": [
-    "https://github.com/roboteratlas-research",
-    "https://roboteratlas.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Open research and reproducible checks by RoboterAtlas.",
    "votes": null,
    "x_post": null
   },
@@ -1390,24 +1444,6 @@
    "votes": null,
    "x_post": null
   },
-  "round-terrafirma": {
-   "clue": "Found by Claude's web search",
-   "company": "TerraFirma",
-   "day": "2026-12-01",
-   "ids": {
-    "x_status": "2127803329870807143"
-   },
-   "links": [
-    "https://theaiinsider.tech/2026/12/02/terrafirma-raises-290m-series-b-to-expand-robotic-construction-operations/",
-    "https://doomers.ai/launches/terrafirma-series-b"
-   ],
-   "needs_writing": false,
-   "quote": "Today, TerraFirma is announcing a $290M Series B at a $2.9B valuation, led by @felicis. This is not a science experiment. Robotic construction is already working at scale: - 80+ robotic machines deployed, with 100+ more on the way - 18+ contracts completed or underway across…",
-   "section": "money",
-   "summary": "Digs and moves earth on building sites with robot-driven machines.",
-   "votes": null,
-   "x_post": "https://x.com/noah_schochet/status/2127803329870807143"
-  },
   "round-unmannd": {
    "clue": "Funding news",
    "company": "Unmannd",
@@ -1557,54 +1593,22 @@
    "votes": null,
    "x_post": null
   },
-  "urdfbase": {
-   "clue": "New GitHub account",
-   "company": "urdfbase",
-   "day": "2026-12-28",
+  "verrosrobotics": {
+   "clue": "Found by Claude's web search",
+   "company": "Verros Robotics, Inc.",
+   "day": "2026-12-03",
    "ids": {
-    "domain": "urdfbase.com",
-    "github": "urdfbase"
+    "cik": "2169020",
+    "domain": "verrosrobotics.com"
    },
    "links": [
-    "https://github.com/urdfbase",
-    "https://urdfbase.com"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Robot simulation in your browser. Open a robot, repair its file, push it over, teach it to walk.",
-   "votes": null,
-   "x_post": null
-  },
-  "verraspace": {
-   "clue": "Found by Claude's web search",
-   "company": "Verra Space",
-   "day": "2026-12-01",
-   "ids": {},
-   "links": [
-    "https://www.eurekalert.org/news-releases/1154390"
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169020&type=D"
    ],
    "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "Makes AI that works out what objects in orbit are and whether they risk hitting satellites.",
-   "votes": null,
-   "x_post": null
-  },
-  "verrosrobotics": {
-   "clue": "US fundraise filing",
-   "company": "Verros Robotics, Inc.",
-   "day": "2026-12-29",
-   "ids": {
-    "cik": "2169020"
-   },
-   "links": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169020&type=D"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
+   "summary": "Makes the motorised joints that move robots, built in America as a swap for mostly Chinese-made parts.",
    "votes": null,
    "x_post": null
   },
@@ -1683,7 +1687,7 @@
    "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
   }
  },
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "raised_recently": [
   "Five Lasercut",
   "Hocco",
@@ -1716,8 +1720,6 @@
   "Beacon Photonics",
   "Ceres",
   "Loombotic",
-  "Zero Industries",
-  "TerraFirma",
-  "Verra Space"
+  "Zero Industries"
  ]
 }
