@@ -1,0 +1,276 @@
+{
+ "date": "2027-01-01",
+ "searches": [
+  "robotics startup out of stealth December 31 2026",
+  "\"excited to share what we've been building\" OR \"today we're launching\" new robot startup late December 2026",
+  "Bengaluru startup unveils first robot OR drone OR humanoid December 31 2026",
+  "Hyderabad OR Pune OR Mumbai OR Delhi new deeptech startup launches satellite OR chip OR battery December 2026 founders pre-seed",
+  "entrackr OR inc42 December 31 2026 raises pre-seed robotics OR drone OR spacetech OR semiconductor startup",
+  "IIT OR IISc incubated startup introduces prototype robot OR drone December 2026 spinout announcement",
+  "\"we left our jobs to build\" OR \"our first robot\" startup founder post December 2026 (linkedin.com, x.com, youtube.com)",
+  "drone OR satellite startup India \"introducing\" first product December 2026 founder (linkedin.com, x.com, youtube.com)",
+  "defence tech OR space startup emerges from stealth December 30 2026 seed founders",
+  "chip OR battery OR machine tool startup emerges from stealth week of December 28 2026",
+  "humanoid OR robot hand new startup now taking orders December 2026 first demo",
+  "Launch video robot company Y Combinator December 2026 factory automation \"introducing\"",
+  "India drone OR robotics startup raises seed December 30 31 2026",
+  "therobotreport December 2026 young startup launches first product agriculture OR construction OR underwater robot",
+  "robot training data startup launches December 2026 India founders",
+  "new robotics drone startup India pre-seed announced December 30 2026 Chennai OR Ahmedabad OR Kochi OR Bengaluru first prototype",
+  "\"founding engineer\" robotics OR drone stealth startup India posted December 2026",
+  "\"founding engineer\" stealth robot startup job December 2026 hiring first engineer",
+  "leaves lab to start robotics company December 2026 former researcher new venture",
+  "IIT Madras OR IIT Kanpur OR ARTPARK new cohort OR spinout December 2026 robotics drones incubator intake",
+  "new university spinout robotics company announced December 2026",
+  "Show HN OR Launch HN robot arm OR drone hardware startup December 2026",
+  "Hacker News \"Who is hiring\" December 2026 founding engineer robotics seed startup"
+ ],
+ "note": null,
+ "items": [
+  {
+   "company": "TensorWorld",
+   "section": "launched",
+   "card": "tensorworld",
+   "what": "Builds AI software that simulates real-world physics, for engineers designing robots, chips and vehicles.",
+   "why": "Its founders' team includes authors of well-known AI research, and it is reported to have raised $105M in seed money.",
+   "published_at": "2026-12-22",
+   "website": "https://www.tensorworld.com",
+   "x_post": "https://x.com/TensorWorldAI/status/2135460456202739830",
+   "country": "China",
+   "raised": {
+    "amount": "$105M",
+    "round_type": "Seed",
+    "lead": null
+   },
+   "people": [
+    {
+     "name": "Haixu Wu",
+     "role": "Co-founder & CEO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.launchvideo.com/directory/tensorworld-2",
+    "https://www.tensorworld.com"
+   ]
+  },
+  {
+   "company": "Verros Robotics, Inc.",
+   "section": "launched",
+   "card": "verrosrobotics",
+   "what": "Makes the motorised joints that move robots, built in America as a swap for mostly Chinese-made parts.",
+   "why": "Says over 250 of its joints are already in university labs, including a robot dog built at MIT.",
+   "published_at": "2026-12-03",
+   "website": "https://verrosrobotics.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": null,
+   "people": [
+    {
+     "name": "Chiming Wang",
+     "role": "Co-founder & CEO",
+     "url": null
+    },
+    {
+     "name": "Tarun Malarvasan",
+     "role": "Co-founder & CTO",
+     "url": null
+    }
+   ],
+   "evidence": [
+    "https://www.eomag.io/article/founders-inc-blueprint-ii",
+    "https://founders.inc/portfolio/verros-robotics/"
+   ]
+  },
+  {
+   "company": "OpenGraph Labs",
+   "section": "money",
+   "card": null,
+   "what": "Sells sensor gloves and cameras that record how people's hands work, to teach robot hands.",
+   "why": "Founded in December 2025, it raised a pre-seed round led by Pear VC, with Naver's investment arm taking part.",
+   "published_at": "2026-12-29",
+   "website": "https://opengraphlabs.com",
+   "x_post": null,
+   "country": "United States",
+   "raised": {
+    "amount": "$3.25M",
+    "round_type": "Pre-seed",
+    "lead": "Pear VC"
+   },
+   "people": [],
+   "evidence": [
+    "https://robosignal.ai/news/opengraph-labs-pear-pre-seed",
+    "https://www.unicornfactory.co.kr/article/2026122911120647483",
+    "https://opengraphlabs.com"
+   ]
+  },
+  {
+   "company": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "section": "papers",
+   "card": "paper-2612.47164",
+   "what": "A fairly small AI taught only in practice simulations can control robots on tasks that need memory and reasoning.",
+   "why": "From Korean company MAUM.AI and universities; it needed about 1/82 of the training computing of a leading rival method.",
+   "published_at": "2026-12-29",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.47164",
+    "https://huggingface.co/papers/2612.47164",
+    "https://worv-ai.github.io/worv-0"
+   ]
+  },
+  {
+   "company": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "section": "papers",
+   "card": "paper-2612.47191",
+   "what": "AI image makers can put objects exactly where asked if they first draw a box for each one and then fill the boxes.",
+   "why": "Could make AI design and photo-editing tools more exact; from researchers including Adobe and a Hong Kong university.",
+   "published_at": "2026-12-29",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.47191",
+    "https://huggingface.co/papers/2612.47191"
+   ]
+  },
+  {
+   "company": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "section": "papers",
+   "card": "paper-2612.45387",
+   "what": "Several robots can work as a team by sharing one planner that predicts what happens next, while each keeps its own controls.",
+   "why": "From a National Taiwan University group; one robot's controller could be swapped without retraining the whole team.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.45387",
+    "https://huggingface.co/papers/2612.45387"
+   ]
+  },
+  {
+   "company": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "section": "papers",
+   "card": "paper-2612.43752",
+   "what": "AI-edited copies of one robot recording make better training material when videos that no longer match the movements are thrown out.",
+   "why": "Could cut the cost of gathering robot training data; the authors release about 81,000 video examples.",
+   "published_at": "2026-12-27",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.43752",
+    "https://huggingface.co/papers/2612.43752"
+   ]
+  },
+  {
+   "company": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "section": "papers",
+   "card": "paper-2612.44265",
+   "what": "A two-legged robot can learn to walk and handle objects at once by studying thousands of hours of video of people's hands.",
+   "why": "From Gamma Robotics with academic co-authors; it uses human video in place of costly whole-body robot demonstrations.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.44265",
+    "https://huggingface.co/papers/2612.44265"
+   ]
+  },
+  {
+   "company": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "section": "papers",
+   "card": "paper-2612.48731",
+   "what": "AI gets better at understanding physical objects by rebuilding them from video as working computer simulations.",
+   "why": "It learned without human labels or robot recordings, yet scored slightly higher on practice robot tasks.",
+   "published_at": "2026-12-30",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.48731",
+    "https://huggingface.co/papers/2612.48731"
+   ]
+  },
+  {
+   "company": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+   "section": "papers",
+   "card": "paper-2612.44628",
+   "what": "Robot AI improves faster when practice time goes to tasks it has not mastered and it gets coaching where it keeps failing.",
+   "why": "Could cut the computing bill for training robots; the authors report reaching a 92% success mark five times faster.",
+   "published_at": "2026-12-28",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.44628",
+    "https://huggingface.co/papers/2612.44628"
+   ]
+  },
+  {
+   "company": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "section": "papers",
+   "card": "paper-2612.46308",
+   "what": "A robot AI learns to think more briefly, and train more cheaply, by comparing itself with a better-informed teacher.",
+   "why": "An NVIDIA method: one version used about 2.5 times less text to think per step while succeeding more often.",
+   "published_at": "2026-12-29",
+   "website": null,
+   "x_post": null,
+   "country": null,
+   "raised": null,
+   "people": [],
+   "evidence": [
+    "https://arxiv.org/abs/2612.46308",
+    "https://huggingface.co/papers/2612.46308",
+    "https://robota-ai.github.io/robota-pd/"
+   ]
+  }
+ ],
+ "dismissed": [
+  {
+   "company": "Bigwaverobotics",
+   "reason": "robot software firm founded 2020"
+  },
+  {
+   "company": "INCEPTION ROBOTICS, INC.",
+   "reason": "founded 2021; its medicine-sorting robot was already shown in December 2025"
+  },
+  {
+   "company": "NC AI Corp.",
+   "reason": "AI arm of the large games company NCSoft"
+  },
+  {
+   "company": "RoboterAtlas Research",
+   "reason": "German consumer news and price site about household robots"
+  },
+  {
+   "company": "urdfbase",
+   "reason": "online file tool for robot developers; no company or team named"
+  },
+  {
+   "company": "Five Lasercut",
+   "reason": "precision metal manufacturer, not robotics or deep tech"
+  },
+  {
+   "company": "Hocco",
+   "reason": "ice cream maker"
+  }
+ ]
+}
