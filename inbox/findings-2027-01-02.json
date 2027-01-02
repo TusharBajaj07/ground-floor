@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-02",
+  "searches": [
+    "robotics startup out of stealth January 1 2027",
+    "\"today we're launching\" robot startup founder December 2026",
+    "Bengaluru startup unveils robot OR drone January 2027",
+    "Hyderabad OR Pune OR Mumbai OR Delhi deeptech startup first product launch drone satellite robot",
+    "entrackr January 1 2027 seed robotics OR drone OR spacetech OR semiconductor",
+    "IIT Bombay OR IIT Delhi OR IIT Hyderabad spinout unveils robot OR chip December 2026",
+    "\"after months of building\" OR \"we left our jobs to build\" robot OR drone (linkedin.com, x.com, youtube.com)",
+    "\"introducing\" first humanoid OR robot hand now taking orders December 2026",
+    "satellite OR rocket startup emerges from stealth late December 2026",
+    "defence drone startup emerges from stealth December 2026 pre-seed",
+    "chip OR battery OR machine tool OR factory automation startup out of stealth December 31 2026",
+    "robotics launch video December 2026 factory robots startup",
+    "Indian robotics startup excited to share first demo December 2026 (linkedin.com, x.com, youtube.com)",
+    "Show HN OR Launch HN robot startup December 2026",
+    "raises pre-seed robotics startup December 31 2026",
+    "\"founding engineer\" stealth drone OR robotics startup India December 2026",
+    "\"first engineer\" robotics startup hiring December 2026",
+    "leaves to found new robotics company December 2026",
+    "IISc ARTPARK OR IIT Madras incubator new robotics startups December 2026",
+    "university spinout robot company December 2026 first prototype seed",
+    "Indian startup emerges from stealth December 2026 robot Bengaluru first product",
+    "India December 2026 startup unveils prototype battery OR chip pre-seed",
+    "Indian founders launch drone OR robot company December 2026 (linkedin.com, x.com, youtube.com)",
+    "IIT Kanpur OR IIT Madras OR IISc student founders robot startup December 2026"
+  ],
+  "note": null,
+  "items": [
+    {
+      "company": "TensorWorld",
+      "section": "launched",
+      "card": "tensorworld",
+      "what": "Builds AI software that simulates real-world physics, for engineers designing robots, chips and vehicles.",
+      "why": "Its founders' team includes authors of well-known AI research, and it is reported to have raised $105M in seed money.",
+      "published_at": "2026-12-22",
+      "website": "https://www.tensorworld.com",
+      "x_post": "https://x.com/TensorWorldAI/status/2135460456202739830",
+      "country": "China",
+      "raised": {
+        "amount": "$105M",
+        "round_type": "Seed",
+        "lead": null
+      },
+      "people": [
+        {
+          "name": "Haixu Wu",
+          "role": "Co-founder & CEO",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://www.launchvideo.com/directory/tensorworld-2",
+        "https://www.tensorworld.com"
+      ]
+    },
+    {
+      "company": "envoy",
+      "section": "about_to_launch",
+      "card": "envoy",
+      "what": "Builds wheeled robot bases with swappable tops, plus robotics courses, for labs, colleges and companies.",
+      "why": "The Bengaluru company says it has already built and deployed more than 30 robots for industry and research.",
+      "published_at": "2026-12-31",
+      "website": "https://envoyai.tech",
+      "x_post": null,
+      "country": "India",
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://envoyai.tech",
+        "https://github.com/envoyrobotics"
+      ]
+    },
+    {
+      "company": "Polarity Surgical",
+      "section": "money",
+      "card": null,
+      "what": "Makes remote-controlled robots that let doctors take samples and destroy small tumours inside an MRI scanner.",
+      "why": "Raised seed money from investors including Founders Fund to seek US approval for a robot that works under live scans.",
+      "published_at": "2026-12-15",
+      "website": null,
+      "x_post": null,
+      "country": "United States",
+      "raised": {
+        "amount": "$10.5M",
+        "round_type": "Seed",
+        "lead": null
+      },
+      "people": [
+        {
+          "name": "Sam Frishman",
+          "role": "Founder & CEO",
+          "url": null
+        }
+      ],
+      "evidence": [
+        "https://pulse2.com/polarity-surgical-raises-10-5-million-seed-for-mri-guided-surgical-robotics/"
+      ]
+    },
+    {
+      "company": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "section": "papers",
+      "card": "paper-2612.47164",
+      "what": "A fairly small AI model trained only in a simulator can steer robots through tasks that require remembering and reasoning.",
+      "why": "It used far less computing than a rival method; from MAUM.AI, Seoul National University, KAIST and ETH Zurich.",
+      "published_at": "2026-12-29",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.47164",
+        "https://arxiv.org/abs/2612.47164"
+      ]
+    },
+    {
+      "company": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "section": "papers",
+      "card": "paper-2612.47191",
+      "what": "AI image makers can put objects exactly where asked if they first draw a box for each one and then fill the boxes.",
+      "why": "Could make AI design and photo-editing tools more exact; from researchers including Adobe and a Hong Kong university.",
+      "published_at": "2026-12-29",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.47191",
+        "https://github.com/luo0207/PreciseGen"
+      ]
+    },
+    {
+      "company": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "section": "papers",
+      "card": "paper-2612.51192",
+      "what": "Robot AI can get better at new tasks by imagining videos of itself doing them and learning from the ones that succeed.",
+      "why": "Could cut the cost of teaching robots new jobs; researchers include teams at Stanford, Princeton and Amazon.",
+      "published_at": "2026-12-31",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.51192"
+      ]
+    },
+    {
+      "company": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "section": "papers",
+      "card": "paper-2612.48731",
+      "what": "AI learns how objects work better by rebuilding them from video as computer programs and testing them in a simulator.",
+      "why": "The method also raised robot task success by up to 5 points while using less computing to reason.",
+      "published_at": "2026-12-30",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.48731"
+      ]
+    },
+    {
+      "company": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "section": "papers",
+      "card": "paper-2612.48085",
+      "what": "A robot AI trained only on freely available videos of people and robots matched or beat rivals in tests.",
+      "why": "Suggests strong robot software may not need private data; it ran on a single high-end consumer graphics card.",
+      "published_at": "2026-12-30",
+      "website": null,
+      "x_post": null,
+      "country": null,
+      "raised": null,
+      "people": [],
+      "evidence": [
+        "https://huggingface.co/papers/2612.48085",
+        "https://guanjiechen118.github.io/WeaveWAM/"
+      ]
+    }
+  ],
+  "dismissed": [
+    {
+      "company": "Bigwaverobotics",
+      "reason": "robot software firm founded 2020"
+    },
+    {
+      "company": "Hudger",
+      "reason": "only a stated goal on a one-page site; no product or prototype shown"
+    },
+    {
+      "company": "INCEPTION ROBOTICS, INC.",
+      "reason": "founded 2021"
+    },
+    {
+      "company": "NC AI Corp.",
+      "reason": "AI arm of the large games company NCSoft"
+    },
+    {
+      "company": "Five Lasercut",
+      "reason": "founded 2022 metal parts and trailer maker, not robotics or deep tech"
+    },
+    {
+      "company": "Hocco",
+      "reason": "ice cream maker"
+    },
+    {
+      "company": "Strider Robotics",
+      "reason": "founded 2024; had shown four-legged robots before, INDUS is a new model"
+    }
+  ]
+}
