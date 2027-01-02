@@ -157,23 +157,6 @@
    "votes": null,
    "x_post": null
   },
-  "bigwaverobotics": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "Bigwaverobotics",
-   "day": "2026-12-31",
-   "ids": {
-    "hf": "bigwaverobotics"
-   },
-   "links": [
-    "https://huggingface.co/Bigwaverobotics/lerobot_diffusion_pack_parcels_into_small_box"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 1 robotics model, starting with “lerobot diffusion pack parcels into small box”.",
-   "votes": null,
-   "x_post": null
-  },
   "ceres": {
    "clue": "Found by Claude's web search",
    "company": "Ceres",
@@ -405,23 +388,6 @@
    "quote": "",
    "section": "launched",
    "summary": "Makes robot hands, moved by cable-like tendons, for companies building robots.",
-   "votes": null,
-   "x_post": null
-  },
-  "inceptionrobotics": {
-   "clue": "US fundraise filing",
-   "company": "INCEPTION ROBOTICS, INC.",
-   "day": "2026-12-30",
-   "ids": {
-    "cik": "2172433"
-   },
-   "links": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172433&type=D"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Filed a Form D with the US regulator, the notice companies give after raising money privately.",
    "votes": null,
    "x_post": null
   },
@@ -688,6 +654,25 @@
    "votes": null,
    "x_post": null
   },
+  "mirapgl": {
+   "clue": "New GitHub account",
+   "company": "MiraPGL",
+   "day": "2027-01-01",
+   "ids": {
+    "domain": "mirapgl.com",
+    "github": "mirapgl"
+   },
+   "links": [
+    "https://github.com/mirapgl",
+    "https://mirapgl.com"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "Open-source safety-first programming language for robotics, AI agents, and IoT.",
+   "votes": null,
+   "x_post": null
+  },
   "mirdainsystems": {
    "clue": "Launch post on X",
    "company": "Mirdain Systems",
@@ -740,23 +725,6 @@
    "votes": null,
    "x_post": null
   },
-  "ncai": {
-   "clue": "Shared robotics data on Hugging Face",
-   "company": "NC AI Corp.",
-   "day": "2026-12-30",
-   "ids": {
-    "hf": "ncai-official"
-   },
-   "links": [
-    "https://huggingface.co/datasets/ncai-official/Everyday-Household-Human-Motion-Capture"
-   ],
-   "needs_writing": true,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Uploaded 1 robotics dataset, starting with “Everyday Household Human Motion Capture”.",
-   "votes": null,
-   "x_post": null
-  },
   "neocambrianai": {
    "clue": "Launch post on X",
    "company": "Neocambrian AI",
@@ -779,24 +747,6 @@
    "votes": null,
    "x_post": "https://x.com/NeocambrianAI/status/2132897908630638860"
   },
-  "nutationresearch": {
-   "clue": "Added to YC's directory",
-   "company": "Nutation Research",
-   "day": "2026-12-02",
-   "ids": {
-    "domain": "nutationresearch.com",
-    "yc": "nutation-research"
-   },
-   "links": [
-    "https://www.ycombinator.com/companies/nutation-research"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "launched",
-   "summary": "Building robot AI that is meant to learn the way people do.",
-   "votes": null,
-   "x_post": null
-  },
   "orboh": {
    "clue": "Found by Claude's web search",
    "company": "Orboh",
@@ -812,24 +762,6 @@
    "section": "launched",
    "summary": "Develops two-armed robots that pick apart industrial waste by hand-like sorting, charged by hours used.",
    "votes": null,
-   "x_post": null
-  },
-  "paper-2612.05701": {
-   "clue": "Paper with code or project page",
-   "company": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-   "day": "2026-12-03",
-   "ids": {
-    "arxiv": "2612.05701"
-   },
-   "links": [
-    "https://huggingface.co/papers/2612.05701",
-    "https://github.com/Roban-AI/levels-of-embodied-intelligence"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A six-level scale for how well robots improve on the job finds none of 24 reviewed systems has proven it can keep doing so.",
-   "votes": 73,
    "x_post": null
   },
   "paper-2612.17072": {
@@ -865,7 +797,7 @@
    "quote": "",
    "section": "papers",
    "summary": "An AI that controls robots by writing computer code answers in about a second and handles a robot it never saw.",
-   "votes": 104,
+   "votes": 111,
    "x_post": null
   },
   "paper-2612.18627": {
@@ -943,6 +875,24 @@
    "votes": 51,
    "x_post": null
   },
+  "paper-2612.31362": {
+   "clue": "Paper with code or project page",
+   "company": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "day": "2026-12-18",
+   "ids": {
+    "arxiv": "2612.31362"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.31362",
+    "https://github.com/spatial-agi/awesome-spatial-intelligence"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "A long review sets out how AI can learn to understand and act in three-dimensional space.",
+   "votes": 50,
+   "x_post": null
+  },
   "paper-2612.35514": {
    "clue": "Paper with code or project page",
    "company": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
@@ -977,7 +927,7 @@
    "quote": "",
    "section": "papers",
    "summary": "A software change lets existing robot AI choose its movements much faster, without retraining.",
-   "votes": 93,
+   "votes": 106,
    "x_post": null
   },
   "paper-2612.43752": {
@@ -998,26 +948,6 @@
    "section": "papers",
    "summary": "AI-edited copies of one robot recording make better training material when videos that no longer match the movements are thrown out.",
    "votes": 21,
-   "x_post": null
-  },
-  "paper-2612.44265": {
-   "clue": "Paper with code or project page",
-   "company": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-   "day": "2026-12-28",
-   "ids": {
-    "arxiv": "2612.44265"
-   },
-   "links": [
-    "https://arxiv.org/abs/2612.44265",
-    "https://huggingface.co/papers/2612.44265",
-    "https://github.com/Gamma-Robot/Gamma-Zero",
-    "https://gamma0-robotics.github.io/"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "papers",
-   "summary": "A two-legged robot can learn to walk and handle objects at once by studying thousands of hours of video of people's hands.",
-   "votes": 11,
    "x_post": null
   },
   "paper-2612.45387": {
@@ -1048,16 +978,16 @@
     "arxiv": "2612.47164"
    },
    "links": [
+    "https://arxiv.org/abs/2612.47164",
     "https://huggingface.co/papers/2612.47164",
     "https://github.com/worv-ai/WoRV-0",
-    "https://arxiv.org/abs/2612.47164",
     "https://worv-ai.github.io/worv-0"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we…",
-   "votes": 108,
+   "summary": "A fairly small AI taught only in practice simulations can control robots on tasks that need memory and reasoning.",
+   "votes": 119,
    "x_post": null
   },
   "paper-2612.47191": {
@@ -1068,33 +998,32 @@
     "arxiv": "2612.47191"
    },
    "links": [
+    "https://arxiv.org/abs/2612.47191",
     "https://huggingface.co/papers/2612.47191",
     "https://github.com/luo0207/PreciseGen"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "papers",
-   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits…",
-   "votes": 46,
+   "summary": "AI image makers can put objects exactly where asked if they first draw a box for each one and then fill the boxes.",
+   "votes": 48,
    "x_post": null
   },
-  "paper-2612.48085": {
+  "paper-2612.47935": {
    "clue": "Paper with code or project page",
-   "company": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+   "company": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
    "day": "2026-12-30",
    "ids": {
-    "arxiv": "2612.48085"
+    "arxiv": "2612.47935"
    },
    "links": [
-    "https://huggingface.co/papers/2612.48085",
-    "https://guanjiechen118.github.io/WeaveWAM/",
-    "https://arxiv.org/abs/2612.48085"
+    "https://huggingface.co/papers/2612.47935"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus…",
-   "votes": 11,
+   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1)…",
+   "votes": 13,
    "x_post": null
   },
   "paper-2612.48731": {
@@ -1105,13 +1034,32 @@
     "arxiv": "2612.48731"
    },
    "links": [
+    "https://arxiv.org/abs/2612.48731",
     "https://huggingface.co/papers/2612.48731"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "papers",
+   "summary": "AI gets better at understanding physical objects by rebuilding them from video as working computer simulations.",
+   "votes": 15,
+   "x_post": null
+  },
+  "paper-2612.51119": {
+   "clue": "Paper with code or project page",
+   "company": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "day": "2026-12-31",
+   "ids": {
+    "arxiv": "2612.51119"
+   },
+   "links": [
+    "https://huggingface.co/papers/2612.51119",
+    "https://wozengyi.github.io/RoboITT/"
    ],
    "needs_writing": true,
    "quote": "",
    "section": "papers",
-   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical…",
-   "votes": 14,
+   "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error…",
+   "votes": 22,
    "x_post": null
   },
   "paper-2612.51192": {
@@ -1129,7 +1077,7 @@
    "quote": "",
    "section": "papers",
    "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting…",
-   "votes": 23,
+   "votes": 38,
    "x_post": null
   },
   "parallaxspace": {
@@ -1232,24 +1180,6 @@
    "quote": "",
    "section": "launched",
    "summary": "Teaches the robot arms factories already own a new assembly job from one demonstration.",
-   "votes": null,
-   "x_post": null
-  },
-  "robooi": {
-   "clue": "Hiring early staff",
-   "company": "Robo OI",
-   "day": "2026-12-02",
-   "ids": {
-    "domain": "robooi.bio"
-   },
-   "links": [
-    "https://robooi.bio",
-    "https://news.ycombinator.com/item?id=50723980"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "about_to_launch",
-   "summary": "Is testing whether lab-grown human brain cells can help teach robots new tasks with less trial and error.",
    "votes": null,
    "x_post": null
   },
@@ -1412,6 +1342,23 @@
    "votes": null,
    "x_post": null
   },
+  "round-opengraphlabs": {
+   "clue": "Found by Claude's web search",
+   "company": "OpenGraph Labs",
+   "day": "2026-12-29",
+   "ids": {
+    "domain": "opengraphlabs.com"
+   },
+   "links": [
+    "https://robosignal.ai/news/opengraph-labs-pear-pre-seed"
+   ],
+   "needs_writing": false,
+   "quote": "",
+   "section": "money",
+   "summary": "Sells sensor gloves and cameras that record how people's hands work, to teach robot hands.",
+   "votes": null,
+   "x_post": null
+  },
   "round-primeminute": {
    "clue": "Funding news",
    "company": "Prime Minute",
@@ -1491,23 +1438,6 @@
    "votes": null,
    "x_post": null
   },
-  "round-zeroindustries": {
-   "clue": "Found by Claude's web search",
-   "company": "Zero Industries",
-   "day": "2026-12-02",
-   "ids": {
-    "domain": "zeroindustries.eu"
-   },
-   "links": [
-    "https://itbrief.co.uk/story/zero-industries-raises-3-2-million-for-gps-free-drones"
-   ],
-   "needs_writing": false,
-   "quote": "",
-   "section": "money",
-   "summary": "Makes a camera-based system that lets military drones find their way when satellite positioning is jammed.",
-   "votes": null,
-   "x_post": null
-  },
   "somana": {
    "clue": "Hiring early staff",
    "company": "Somana",
@@ -1564,15 +1494,17 @@
    "company": "TensorWorld",
    "day": "2026-12-22",
    "ids": {
+    "domain": "tensorworld.com",
     "x_status": "2135460456202739830"
    },
    "links": [
+    "https://x.com/TensorWorldAI/status/2135460456202739830",
     "https://www.launchvideo.com/directory/tensorworld-2"
    ],
-   "needs_writing": true,
+   "needs_writing": false,
    "quote": "",
    "section": "launched",
-   "summary": "One physics model simulating robotics, semiconductors, race cars, and subsurface exploration",
+   "summary": "Builds AI software that simulates real-world physics, for engineers designing robots, chips and vehicles.",
    "votes": null,
    "x_post": "https://x.com/TensorWorldAI/status/2135460456202739830"
   },
@@ -1590,6 +1522,23 @@
    "quote": "",
    "section": "launched",
    "summary": "Turns American coal into synthetic graphite, a material used in batteries and defence equipment.",
+   "votes": null,
+   "x_post": null
+  },
+  "trustamai": {
+   "clue": "Shared robotics data on Hugging Face",
+   "company": "TrustAm Ai",
+   "day": "2027-01-02",
+   "ids": {
+    "hf": "trustamaidata"
+   },
+   "links": [
+    "https://huggingface.co/datasets/TrustAmAIData/first-person-trade-sample-1h"
+   ],
+   "needs_writing": true,
+   "quote": "",
+   "section": "about_to_launch",
+   "summary": "TrustAm First-Person Trade Video: 1-hour evaluation sample 59.3 minutes of first-person, head-mounted video of tradespeople doing real paid work in Nigeria, with both hands in frame nearly all the time.",
    "votes": null,
    "x_post": null
   },
@@ -1687,10 +1636,12 @@
    "x_post": "https://x.com/XVIRobotics/status/2136484712487289317"
   }
  },
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "raised_recently": [
+  "OpenGraph Labs",
   "Five Lasercut",
   "Hocco",
+  "TensorWorld",
   "Epicure Robotics",
   "Ardent",
   "Autofac",
@@ -1719,7 +1670,6 @@
   "Mecka",
   "Beacon Photonics",
   "Ceres",
-  "Loombotic",
-  "Zero Industries"
+  "Loombotic"
  ]
 }

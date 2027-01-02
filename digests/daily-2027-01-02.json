@@ -1,0 +1,106 @@
+{
+ "cards": [
+  {
+   "clue": "Paper with code or project page",
+   "company": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "country": null,
+   "day": "2026-12-31",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "Hugging Face Papers",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2612.51119"
+    },
+    {
+     "checked": true,
+     "label": "Code or project page",
+     "source": "hf_papers",
+     "url": "https://wozengyi.github.io/RoboITT/"
+    }
+   ],
+   "first_seen": "2027-01-02",
+   "headline": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "id": "paper-2612.51119",
+   "ids": {
+    "arxiv": "2612.51119"
+   },
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [
+    {
+     "name": "Zengyi Wo",
+     "role": null,
+     "url": null
+    },
+    {
+     "name": "Yukang Cao",
+     "role": null,
+     "url": null
+    }
+   ],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error…",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": 22,
+   "why": "",
+   "x_post": null
+  },
+  {
+   "clue": "Found by Claude's web search",
+   "company": "A robot AI trained only on freely available videos of people and robots matched or beat rivals in tests.",
+   "country": null,
+   "day": "2026-12-30",
+   "evidence": [
+    {
+     "checked": true,
+     "label": "huggingface.co",
+     "source": "agent",
+     "url": "https://huggingface.co/papers/2612.48085"
+    }
+   ],
+   "first_seen": "2027-01-02",
+   "headline": "A robot AI trained only on freely available videos of people and robots matched or beat rivals in tests.",
+   "id": "paper-93a8e800d805ff6a",
+   "ids": {},
+   "india": false,
+   "lead_only": false,
+   "match": "confirmed",
+   "new_today": true,
+   "people": [],
+   "proof": [
+    "paper"
+   ],
+   "quote": "",
+   "reasons": [
+    "Evidence: paper"
+   ],
+   "round": null,
+   "section": "papers",
+   "summary": "A robot AI trained only on freely available videos of people and robots matched or beat rivals in tests.",
+   "topics": [
+    "Robotics"
+   ],
+   "tracked_investor": null,
+   "votes": null,
+   "why": "Suggests strong robot software may not need private data; it ran on a single high-end consumer graphics card.",
+   "x_post": null
+  }
+ ],
+ "date": "2027-01-02",
+ "kind": "daily",
+ "note": null
+}
